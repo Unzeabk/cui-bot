@@ -1264,5 +1264,29 @@
   ],
   "message_id": 281,
   "slot": "2026-11-28 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-11-29T00:42:50.152151+03:00",
+  "time": "29.11 00:42",
+  "rubric": "newmarkets",
+  "form": "абсурд как явление",
+  "layout": "от развязки",
+  "optics": [
+   "предел физики",
+   "обменник"
+  ],
+  "topic_key": "japan-copper-thefts-ai-boom",
+  "headline": "Бум искусственного интеллекта лишает японские храмы крыш",
+  "fly": "Патина на вынос",
+  "subhead": "Всплеск краж металла из-за скачка цен заставляет святилища менять канонический облик.",
+  "final": "",
+  "actor": "ft",
+  "main_title": "🌫#медь #ии \nВ Японии начали воровать медные крыши храмов из-за бума ИИ — FT \n\nCopper thieves prey on Japan’s ancient shrines in AI…",
+  "sources": [
+   "https://t.me/markettwits/395194",
+   "https://theins.ru/news/300107"
+  ],
+  "message_id": 282,
+  "slot": "2026-11-29 37 21 * * *"
  }
 ]
