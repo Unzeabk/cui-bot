@@ -1,5 +1,239 @@
 [
  {
+  "kind": "analysis",
+  "time_iso": "2026-11-29T18:34:14.182272+03:00",
+  "rubric": "",
+  "fly": "Предел прочности",
+  "headline": "Тарифы на коммуналку растут в регионах с дефицитом бензина",
+  "subhead": "С 1 июля 2027 года плата за ЖКХ подскочит на 11–20,5%, пока на АЗС вводят лимиты в 30 литров.",
+  "paragraphs": [
+   "К десяти вечера на заправочных станциях Санкт-Петербурга гаснут информационные табло с ценами на популярный АИ-95. Водители вынуждены объезжать по пять заправок «Лукойла» подряд, где в наличии остается только дизель, или стоять в очередях на «Роснефти», где установлены лимиты — не более [30 литров бензина](https://theins.ru/news/300115) и 50 литров дизеля в одни руки. По данным городского мониторинга, уровень доступности 95-го бензина в Петербурге просел до [69%](https://www.bfm.ru/news/625353), а на отпуск топлива в канистры сохраняются лимиты.",
+   "На отдельных коммерческих АЗС цена АИ-95 доходит до 90 рублей за литр, а премиальные марки продаются по 155 рублей. Напряжение на заправках перестало быть локальным эпизодом Северо-Запада: ограничения на отпуск топлива и очереди фиксируются в Тамбовской, Нижегородской, Пензенской областях и Красноярском краях. Внезапное исчезновение топлива по вечерам с его появлением к утру указывает на жесткое нормирование остатков на базах.",
+   "Топливный дефицит совпал с решениями, которые изменят структуру расходов российских семей на ближайшие годы. Выпадающие доходы переработки и растущие затраты на поддержание региональной инфраструктуры перекладываются на конечного потребителя. Капитальный ремонт коммунальных сетей и поддержание топливного снабжения требуют ресурсов, которые изымаются через тарифное регулирование и розничный рынок.",
+   "Этот материал отвечает на три ключевых вопроса. Кто именно оплачивает восстановление промышленной и коммунальной инфраструктуры в условиях сжатия ресурсов? Почему топливный кризис в регионах неизбежно совпадает с ускоренным ростом платежей за ЖКХ? И где находится физический предел финансовой выносливости граждан, у которых расходы одновременно растут на заправках и в квитанциях?",
+   "Пока российские автовладельцы сталкиваются с новыми лимитами на заправках, правительство утверждает решения, формирующие финансовую нагрузку на бытовые бюджеты на годы вперед. Премьер-министр Михаил Мишустин подписал распоряжение об индексации коммунальных тарифов с 1 июля 2027 года. В среднем по всей стране плата за услуги ЖКХ увеличится более чем на [11%](https://theins.ru/news/300120). Эту планку Минэкономразвития предварительно закладывало в свой сентябрьский прогноз социально-экономического развития России. Тем самым регулятор официально фиксирует двузначные темпы удорожания базовых жизненных потребностей.",
+   "Утвержденные региональные индексы показывают глубокий разрыв между субъектами федерации и концентрируют главное финансовое давление на южных и сибирских территориях. Верхнюю строчку в правительственном документе занимает Северная Осетия, где предельный индекс роста коммунальных тарифов зафиксирован на уровне [20,5%](https://theins.ru/news/300120). Второй результат показал Дагестан с планкой в [19,7%](https://theins.ru/news/300120), а на третьем месте оказалась Новосибирская область, где повышение достигнет [19%](https://theins.ru/news/300120). В этих регионах изношенность сетей и бюджетный дефицит вынуждают перекладывать модернизацию инфраструктуры прямо в платежки населения.",
+   "Особый порядок установлен и для приграничных территорий, хотя новые регионы в распоряжении вовсе не упоминаются. В аннексированном Севастополе допускается скачок тарифов на [18,5%](https://theins.ru/news/300120), в то время как для Крыма установлен индекс [11,9%](https://theins.ru/news/300120). При этом Донецкая, Луганская, Херсонская и Запорожская области Украины в правительственном документе отсутствуют полностью. Такое решение выводит инфраструктурные расходы на этих территориях в отдельный, непубличный контур бюджетного финансирования.",
+   "Крупнейшие городские агломерации также столкнутся с существенным удорожанием коммунальных услуг, опережающим целевой уровень инфляции. В Санкт-Петербурге тарифный индекс составит [15%](https://theins.ru/news/300120), а в соседней Ленинградской области планка поднята до [17,7%](https://theins.ru/news/300120). Для Московской области установлена цифра [14,9%](https://theins.ru/news/300120), тогда как в самой Москве предельный показатель определен в [13%](https://theins.ru/news/300120). Впрочем, распоряжение мэра Сергея Собянина предполагает рост платежей в столице в среднем на [10%](https://theins.ru/news/300120).",
+   "Причина повторных сбоев в топливном снабжении автозаправочных станций лежит в уязвимости российской нефтепереработки и резком усложнении логистических цепочек. Губернатор Ленинградской области Александр Дрозденко прямо признал, что сентябрьская волна дефицита бензина в регионе вызвана непрерывными атаками беспилотников на перерабатывающие предприятия. Ключевым фактором стала атака БПЛА 30 августа на крупный НПЗ [«КИНЕФ»](https://theins.ru/news/300115), после которой предприятие временно приостанавливало работу. Внутренний рынок топливных продуктов мгновенно отреагировал на выпадение перерабатывающих мощностей, создав каскадный дефицит в региональных сетях.",
+   "Экономическая адаптация розничных сетей к нехватке сырья разделила топливный рынок на две противоположные модели работы. Вертикально интегрированные компании удерживают ценник за счет жесткого нормирования отпуска: на АЗС «Роснефти» 95-й бензин стоит 76,40–76,60 рубля за литр, но купить его можно только с лимитом в [30 литров](https://theins.ru/news/300115) бензина и 50 литров дизеля в одни руки. В свою очередь, частные заправки отменяют ограничения, но перекладывают риски в стоимость: на станциях «Татнефти» бензин продается около [90 рублей](https://www.bfm.ru/news/625353), а высокооктановый АИ-100 на станциях Teboil достигает [155 рублей](https://www.bfm.ru/news/625353) за литр.",
+   "И на топливном рынке, и в сфере жилищно-коммунального хозяйства действует одинаковый механизм перекладывания структурных издержек на конечного потребителя. Расходы на ремонт поврежденной инфраструктуры НПЗ, удорожание транспортировки и охрану объектов компенсируются за счет розничной маржи или прямого подтягивания розничных цен. Точно так же износ коммунальных сетей и дефицит региональных бюджетов закрываются через июльскую индексацию коммунальных платежей, перекладывая бремя латания инфраструктурных дыр на домохозяйства.",
+   "В результате потребитель оказывается в ситуации двоякого финансового давления, когда рост издержек бизнеса нивелируется государственным тарифным администрированием. В условиях ограничения бюджетных субсидий регулятор разрешает поставщикам ресурсов компенсировать убытки за счет населения, превращая бытовые платежи в главный источник финансирования ремонтов. Розничные ценники на АЗС и коммунальные квитанции работают как единый сообщающийся сосуд, изымающий ресурсы у граждан ради поддержания работоспособности ключевых отраслей.",
+   "Официальные заявления региональных властей пытаются сгладить масштаб сбоев, уверяя рынок в полной управляемости процессов. Губернатор Ленинградской области Александр Дрозденко назвал ситуацию с топливом «практически стабильной», однако нормативные решения на местах доказывают противоположное. В Пензенской области ввели прямые ограничения — не более 50 литров бензина и 200 литров дизеля в одни руки. При этом сообщения о нехватке топлива и очереди продолжают поступать из Тамбовской, Нижегородской, Томской и Новосибирской областей, Бурятии, а также Забайкальского и Красноярского краев.",
+   "Административные попытки обособить топливный кризис от регулярной индексации коммунальных платежей упираются в единую экономическую реальность. Повышение тарифов ЖКХ в Санкт-Петербурге на 15%, а в Москве — на 10–13% описывается чиновниками как плановая индексация инфраструктурных затрат. Однако для кошелька частного потребителя эта тарифная нагрузка синхронно накладывается на издержки топливного дефицита, вынуждающие либо тратить время в ночных очередях, либо покупать коммерческое топливо по завышенным ценам.",
+   "Конструкция, в которой регулятор одновременно нормирует продажу бензина и поднимает сборы за жилищно-коммунальные услуги, быстро упирается в предел физики ресурсов. Изъятие доходов населения через тарифное администрирование неспособно бесконечно компенсировать просевшие объемы производства и рост инфраструктурных издержек. Финансовая емкость домохозяйств ограничена, и удорожание обязательных коммунальных услуг неизбежно снижает их способность адаптироваться к росту цен на заправках.",
+   "Попытка закрыть дыры в коммунальном хозяйстве и переработке за счет конечного потребителя наталкивается на фундаментальное ограничение: бумажные индексы не создают физических активов. Увеличение сумм в платежках не восстанавливает выбывшие мощности нефтеперерабатывающих заводов и не снижает износ магистральных сетей. Государство перекладывает бремя содержания инфраструктуры на граждан, оставляя их перед фактом растущих чеков и пустеющих колонок.",
+   "Ситуация на региональном топливном рынке не выглядит одинаково критической на абсолютно всех заправках, что оставляет чиновникам пространство для оптимистичных отчётов. В Воронеже и Челябинске премиальные марки топлива вроде АИ-98 или АИ-100 на отдельных АЗС сетей Teboil и «Газпром нефть» сохраняются в свободной продаже без многокилометровых очередей. Однако эта локальная доступность достигается исключительно за счёт ценников до 155 рублей за литр, отсекающих массового автомобилиста от заправочного пистолета. Для большинства же водителей, чьи поездки зависят от базового АИ-95 по стандартной цене, дефицит остаётся ежедневным фактором планирования.",
+   "Разброс розничной стоимости бензина от 66 до 90 рублей за литр ходового 95-го демонстрирует реальный масштаб фрагментации всей топливной системы. Попытки сгладить возникшие дисбалансы через лимиты в 30 литров и растянутые индексы ЖКХ лишь оттягивают момент проявления накопленных инфраструктурных издержек. Бюджетная система перекладывает риски на плечи домохозяйств, заставляя граждан оплачивать ремонт сетей и подорожание переработки из собственного кармана. В итоге экономика потребления перестраивается под модель, где привычная стабильность базовых услуг уступает место нормированию и подтягиванию ценников.",
+   "Пока в распоряжениях правительства прописываются рекордные региональные индексы коммунальных платежей до 20,5%, очереди на АЗС остаются наглядной иллюстрацией платы за инфраструктурный сдвиг. И когда утром бензин появляется на колонках снова, потребитель расплачивается за него не только рублём, но и снижающейся устойчивостью собственного бюджета."
+  ],
+  "final": "",
+  "topic_key": "economy",
+  "message_id": 288,
+  "cover": "cover-analysis-20261129-1830.jpg",
+  "telegraph": "https://cuibono.press/p/2026-11-29-economy",
+  "place": {
+   "name": "Санкт-Петербург",
+   "lat": 59.93,
+   "lon": 30.31,
+   "scale": "city"
+  },
+  "seo_title": "Тарифы ЖКХ вырастут на 11-20,5% в 2027 году на фоне дефицита бензина",
+  "seo_description": "С 1 июля 2027 года плата за ЖКХ в России подскочит на 11–20,5% на фоне дефицита топлива и лимитов на АЗС в регионах.",
+  "entities": [
+   {
+    "name": "Михаил Мишустин",
+    "type": "person"
+   },
+   {
+    "name": "Минэкономразвития",
+    "type": "org"
+   },
+   {
+    "name": "Санкт-Петербург",
+    "type": "place"
+   },
+   {
+    "name": "Роснефть",
+    "type": "org"
+   },
+   {
+    "name": "коммунальные тарифы",
+    "type": "instrument"
+   }
+  ],
+  "visuals": {
+   "blocks": [
+    {
+     "title": "Предельный рост коммунальных тарифов по регионам",
+     "unit": "%",
+     "points": [
+      [
+       "Северная Осетия",
+       20.5
+      ],
+      [
+       "Дагестан",
+       19.7
+      ],
+      [
+       "Новосибирская область",
+       19.0
+      ],
+      [
+       "Севастополь",
+       18.5
+      ],
+      [
+       "Ленинградская область",
+       17.7
+      ],
+      [
+       "Санкт-Петербург",
+       15.0
+      ]
+     ],
+     "highlight": 0,
+     "type": "compare",
+     "para": 5,
+     "source": "Правительственное распоряжение"
+    },
+    {
+     "title": "модели адаптации розничных сетей",
+     "wins": [
+      {
+       "name": "Частные заправки",
+       "why": "продают топливо без лимитов, перекладывая риски в цену до 155 рублей"
+      }
+     ],
+     "pays": [
+      {
+       "name": "Вертикально интегрированные компании",
+       "why": "удерживают ценник за счет жесткого нормирования отпуска до 30 литров"
+      }
+     ],
+     "type": "players",
+     "para": 9,
+     "source": ""
+    },
+    {
+     "quote": "Изъятие доходов населения через тарифное администрирование неспособно бесконечно компенсировать просевшие объемы производства",
+     "type": "pull",
+     "para": 14,
+     "source": ""
+    }
+   ],
+   "place": {
+    "name": "САНКТ-ПЕТЕРБУРГ",
+    "lat": 59.9343,
+    "lon": 30.3351,
+    "scale": "city",
+    "region": "Санкт-Петербург, Россия",
+    "title": "Санкт-Петербург"
+   },
+   "v": 11,
+   "r": 6
+  },
+  "en": {
+   "title": "Utility tariffs rise in regions facing petrol shortages",
+   "subtitle": "From 1 July 2027, utility bills will surge by 11–20.5%, while petrol stations introduce 30-litre purchase limits.",
+   "description": "Russian utility tariffs are set to jump up to 20.5% from July 2027 as regional petrol shortages prompt rationing and price spikes.",
+   "paragraphs": [
+    "By 10pm at filling stations in St Petersburg, display boards showing prices for popular 95-octane petrol switch off. Drivers must visit five consecutive Lukoil stations where only diesel remains available, or queue at Rosneft, where purchase limits of no more than [30 litres of petrol](https://theins.ru/news/300115) and 50 litres of diesel per customer have been set. According to municipal monitoring data, the availability level of 95-octane petrol in St Petersburg has dropped to [69%](https://www.bfm.ru/news/625353), while restrictions on filling jerrycans remain.",
+    "At some independent filling stations, the price of 95-octane petrol reaches 90 roubles per litre, while premium grades sell for 155 roubles. Tension at forecourts is no longer isolated to the North-West. Fuel rationing and queues have been recorded in the Tambov, Nizhny Novgorod and Penza regions, as well as Krasnoyarsk Territory. The sudden evening disappearance of fuel followed by its morning return indicates strict rationing of depot reserves.",
+    "The fuel shortage coincides with decisions that will alter the expenditure structure of Russian households for years to come. Lost refining revenues and rising costs to maintain regional infrastructure are being shifted onto the end consumer. Overhauling utility networks and maintaining fuel supplies require resources extracted through tariff regulation and the retail market.",
+    "This article answers three key questions. Who pays for the restoration of industrial and utility infrastructure under resource constraints? Why does the regional fuel crisis coincide with accelerated utility bill increases? And where is the physical limit of financial endurance for citizens whose costs are rising simultaneously at petrol stations and on utility bills?",
+    "As Russian motorists face new forecourt limits, the government is approving decisions that will shape household spending for years to come. Prime Minister Mikhail Mishustin signed a decree indexing utility tariffs from 1 July 2027. Nationwide, utility bills will rise by an average of more than [11%](https://theins.ru/news/300120). The Ministry of Economic Development previously included this figure in its September socio-economic forecast. The regulator is officially locking in double-digit inflation for basic necessities.",
+    "Approved regional indices reveal a deep divide between federal subjects, concentrating financial pressure on southern and Siberian territories. North Ossetia tops the government document with a ceiling tariff growth index of [20.5%](https://theins.ru/news/300120). Dagestan ranks second at [19.7%](https://theins.ru/news/300120), followed by the Novosibirsk region at [19%](https://theins.ru/news/300120). In these regions, dilapidated utility networks and budget deficits force infrastructure modernisation costs directly onto household bills.",
+    "Special arrangements apply to border territories, though the new regions are omitted from the decree entirely. In annexed Sevastopol, tariffs may jump by [18.5%](https://theins.ru/news/300120), compared with an index of [11.9%](https://theins.ru/news/300120) for Crimea. The Donetsk, Luhansk, Kherson and Zaporizhia regions of Ukraine are completely absent from the government document. This moves infrastructure expenditure in those territories into a separate, off-budget circuit.",
+    "Major urban agglomerations will also face substantial utility bill increases outstripping target inflation. In St Petersburg, the tariff index will reach [15%](https://theins.ru/news/300120), while in the neighbouring Leningrad region it is set at [17.7%](https://theins.ru/news/300120). For the Moscow region, the figure is set at [14.9%](https://theins.ru/news/300120), while in Moscow itself the ceiling is set at [13%](https://theins.ru/news/300120). Mayor Sergei Sobyanin's decree, however, envisages average capital payment increases of [10%](https://theins.ru/news/300120).",
+    "The reason for recurring disruptions at filling stations lies in the vulnerability of Russian oil refining and severe logistical supply-chain strain. Alexander Drosdenko, the governor of the Leningrad region, explicitly acknowledged that September's wave of regional petrol shortages stemmed from continuous drone strikes on refineries. A key factor was an August 30 UAV attack on the major [KINEF](https://theins.ru/news/300115) refinery, which temporarily suspended operations. The domestic fuel market reacted instantly to the loss of refining capacity, triggering a cascading deficit across regional retail networks.",
+    "Retail networks have adapted to raw-material shortages in two contrasting ways. Vertically integrated companies keep prices down through strict rationing: at Rosneft stations, 95-octane petrol costs 76.40–76.60 roubles per litre, but purchases are capped at [30 litres](https://theins.ru/news/300115) of petrol and 50 litres of diesel per customer. Independent stations lift purchase limits but pass risks onto consumers: Tatneft stations sell petrol for around [90 roubles](https://www.bfm.ru/news/625353), while high-octane AI-100 at Teboil reaches [155 roubles](https://www.bfm.ru/news/625353) per litre.",
+    "The fuel market and the utility sector rely on the same mechanism to shift structural costs onto the end consumer. Repairs to damaged refinery infrastructure, higher transport costs and site security are offset through retail margins or direct retail price increases. Similarly, deteriorating utility networks and regional budget deficits are covered by July's utility tariff indexation, passing the burden of plugging infrastructure gaps onto households.",
+    "Consumers face dual financial pressure as rising business costs are smoothed by state tariff administration. With budget subsidies constrained, the regulator allows utility providers to recoup losses from the public, turning household bills into the primary source of repair funding. Retail fuel prices and utility bills act as communicating vessels, extracting resources from citizens to keep critical industries functioning.",
+    "Regional authorities are attempting to downplay the scale of disruptions, reassuring the market that the situation is fully under control. Mr Drosdenko called the regional fuel situation \"virtually stable\", but local regulations prove otherwise. The Penza region introduced explicit restrictions: no more than 50 litres of petrol and 200 litres of diesel per customer. Reports of fuel shortages and queues continue to emerge from the Tambov, Nizhny Novgorod, Tomsk and Novosibirsk regions, Buryatia, and the Zabaykalsky and Krasnoyarsk territories.",
+    "Official attempts to isolate the fuel crisis from routine utility indexation collide with a single economic reality. Officials describe utility tariff hikes of 15% in St Petersburg and 10–13% in Moscow as planned indexation of infrastructure spending. For householders, however, this tariff burden coincides with the costs of fuel shortages, forcing them either to waste time in midnight queues or buy commercial fuel at inflated prices.",
+    "A framework where regulators ration petrol sales while raising utility charges quickly runs into physical resource constraints. Siphoning household income through tariff administration cannot indefinitely offset falling output and rising infrastructure costs. Household financial capacity is finite; rising utility bills inevitably reduce the ability to absorb higher petrol prices.",
+    "Relying on end consumers to plug gaps in utility systems and oil refining hits a fundamental boundary: index numbers on paper do not create physical assets. Higher utility bills do not restore lost refining capacity nor reduce wear on trunk networks. The state shifts the burden of maintaining infrastructure onto citizens, leaving them with mounting bills and emptying fuel pumps.",
+    "The regional fuel market is not uniformly critical across all forecourts, giving officials room for optimistic reports. In Voronezh and Chelyabinsk, premium grades such as AI-98 or AI-100 remain available at select Teboil and Gazprom Neft stations without long queues. Yet this local availability comes solely from prices of up to 155 roubles per litre, which price out average drivers. For most motorists reliant on standard 95-octane petrol at regular prices, shortages remain a daily reality.",
+    "Retail price spreads ranging from 66 to 90 roubles per litre for standard 95-octane petrol reveal the true extent of fragmentation across the fuel system. Attempts to smooth imbalances through 30-litre purchase limits and staggered utility indices merely delay the reckoning for accumulated infrastructure costs. The fiscal system shifts risks onto households, forcing citizens to fund network repairs and costlier refining out of pocket. Consequently, consumer economics is adapting to a model where the usual stability of basic services yields to rationing and rising price tags.",
+    "While government decrees codify record regional utility index increases of up to 20.5%, queues at filling stations offer a vivid illustration of the cost of this infrastructure shift. When petrol reappears at pumps in the morning, consumers pay for it not only in roubles, but with the diminishing resilience of their household budgets."
+   ],
+   "model": "gemini-3.6-flash",
+   "visuals": {
+    "blocks": [
+     {
+      "title": "Cap on utility tariff increases by region",
+      "unit": "%",
+      "points": [
+       [
+        "North Ossetia",
+        20.5
+       ],
+       [
+        "Dagestan",
+        19.7
+       ],
+       [
+        "Novosibirsk region",
+        19.0
+       ],
+       [
+        "Sevastopol",
+        18.5
+       ],
+       [
+        "Leningrad region",
+        17.7
+       ],
+       [
+        "St Petersburg",
+        15.0
+       ]
+      ],
+      "highlight": 0,
+      "type": "compare",
+      "para": 5,
+      "source": "Government decree"
+     },
+     {
+      "title": "retail network adaptation models",
+      "wins": [
+       {
+        "name": "Independent filling stations",
+        "why": "sell fuel without limits, passing risks on to prices of up to ₽155"
+       }
+      ],
+      "pays": [
+       {
+        "name": "Vertically integrated companies",
+        "why": "hold down prices through strict rationing of up to 30 litres"
+       }
+      ],
+      "type": "players",
+      "para": 9,
+      "source": ""
+     },
+     {
+      "quote": "Squeezing household incomes through tariff administration cannot indefinitely offset plunging output",
+      "type": "pull",
+      "para": 14,
+      "source": ""
+     }
+    ],
+    "place": {
+     "name": "САНКТ-ПЕТЕРБУРГ",
+     "lat": 59.9343,
+     "lon": 30.3351,
+     "scale": "city",
+     "region": "St Petersburg, Russia",
+     "title": "St Petersburg"
+    }
+   },
+   "vis_key": "[[{\"highlight\": 0, \"para\": 5, \"points\": [[\"Северная Осетия\", 20.5], [\"Дагестан\", 19.7], [\"Новосибирская область\", 19.0], [\"Севастополь\", 18.5], [\"Ленинградская область\", 17.7], [\"Санкт-Петербург\", 15.0]], \"source\": \"Правительственное распоряжение\", \"title\": \"Предельный рост коммунальных тарифов по регионам\", \"type\": \"compare\", \"unit\": \"%\"}, {\"para\": 9, \"pays\": [{\"name\": \"Вертикально интегрированные компании\", \"why\": \"удерживают ценник за счет жесткого нормирования отпуска до 30 литров\"}], \"source\": \"\", \"title\": \"модели адаптации розничных сетей\", \"type\": \"players\", \"wins\": [{\"name\": \"Частные заправки\", \"why\": \"продают топливо без лимитов, перекладывая риски в цену до 155 рублей\"}]}, {\"para\": 14, \"quote\": \"Изъятие доходов населения через тарифное администрирование неспособно бесконечно компенсировать просевшие объемы производства\", \"source\": \"\", \"type\": \"pull\"}], {\"lat\": 59.9343, \"lon\": 30.3351, \"name\": \"САНКТ-ПЕТЕРБУРГ\", \"region\": \"Санкт-Петербург, Россия\", \"scale\": \"city\", \"title\": \"Санкт-Петербург\"}]"
+  }
+ },
+ {
   "kind": "position",
   "time_iso": "2026-11-29T13:58:12.870106+03:00",
   "rubric": "",
@@ -11052,37 +11286,37 @@
    "blocks": [],
    "places": [
     {
-     "name": "GEORGE TOWN",
-     "lat": 19.3133,
-     "lon": -81.2546,
+     "name": "НАССАУ",
+     "lat": 25.048,
+     "lon": -77.3554,
      "scale": "country"
     },
     {
-     "name": "BELGRADE",
+     "name": "БЕЛГРАД",
      "lat": 44.7866,
      "lon": 20.4489,
      "scale": "country"
     },
     {
-     "name": "NIZHNY NOVGOROD",
+     "name": "НИЖНИЙ НОВГОРОД",
      "lat": 56.3269,
      "lon": 44.0059,
      "scale": "country"
     },
     {
-     "name": "MOSCOW",
+     "name": "МОСКВА",
      "lat": 55.7558,
      "lon": 37.6173,
      "scale": "country"
     },
     {
-     "name": "TASHKENT",
+     "name": "ТАШКЕНТ",
      "lat": 41.2995,
      "lon": 69.2401,
      "scale": "country"
     },
     {
-     "name": "ANKARA",
+     "name": "АНКАРА",
      "lat": 39.9334,
      "lon": 32.8597,
      "scale": "country"
