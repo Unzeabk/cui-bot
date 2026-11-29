@@ -1359,5 +1359,29 @@
   ],
   "message_id": 285,
   "slot": "2026-11-29 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-11-29T12:42:19.220065+03:00",
+  "time": "29.11 12:42",
+  "rubric": "abroad",
+  "form": "портрет",
+  "layout": "от предмета",
+  "optics": [
+   "теневой двойник",
+   "разумные по одному"
+  ],
+  "topic_key": "tether-kaspersky-bezrodnykh-stake",
+  "headline": "Бывший топ-менеджер Касперского оказался тайным совладельцем Tether",
+  "fly": "Вне зоны видимости",
+  "subhead": "Его фонд вместе с эмитентом USDT вкладывается в разработчиков инфраструктуры для биткоина.",
+  "final": "",
+  "actor": "tether",
+  "main_title": "Бывший топ-менеджер «Касперского» оказался владельцем тайной доли в компании, управляющей крупнейшим в мире стейблкоином",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/11/29/byvshiy-top-menedzher-kasperskogo-okazalsya-vladelcem-taynoy-doli-v-kompanii-a813187",
+   "https://t.me/banksta/106436"
+  ],
+  "message_id": 286,
+  "slot": "2026-11-29 37 9 * * *"
  }
 ]
