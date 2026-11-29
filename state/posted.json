@@ -1335,5 +1335,29 @@
   ],
   "message_id": 284,
   "slot": "2026-11-29 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-11-29T10:42:29.172684+03:00",
+  "time": "29.11 10:42",
+  "rubric": "europe",
+  "form": "итог срока",
+  "layout": "от цифры",
+  "optics": [
+   "сдвиг горизонта",
+   "разумные по одному"
+  ],
+  "topic_key": "eu-budget-pandemic-debt-rollover-2026",
+  "headline": "Брюссель переносит выплату пандемийных долгов ради бюджета",
+  "fly": "Долг платежом красив",
+  "subhead": "Только на проценты по ковидным займам в 2028–2034 годах уйдет свыше 150 миллиардов евро. Без переноса выплат придется резать субсидии",
+  "final": "",
+  "actor": "ec",
+  "main_title": "EU weighs rollover of pandemic-era debt to secure budget deal",
+  "sources": [
+   "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a?syn-25a6b1a6=1",
+   "https://www.vedomosti.ru/economics/articles/2026/11/27/1416024-byudzhet-es"
+  ],
+  "message_id": 285,
+  "slot": "2026-11-29 37 7 * * *"
  }
 ]
