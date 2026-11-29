@@ -1474,5 +1474,30 @@
   ],
   "message_id": 290,
   "slot": "2026-11-29 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-11-30T00:40:48.581516+03:00",
+  "time": "30.11 00:40",
+  "rubric": "world",
+  "form": "конец явления",
+  "layout": "от предмета",
+  "optics": [
+   "спектакль",
+   "предел физики"
+  ],
+  "topic_key": "opec-plus-quota-freeze-2027",
+  "headline": "Эпоха ежемесячных квот ОПЕК+ подошла к концу",
+  "fly": "Квота доверия",
+  "subhead": "Утверждение новых лимитов добычи отложили до лета 2027 года.",
+  "final": "",
+  "actor": "opec+",
+  "main_title": "Альянс меняет режим // Семерка ОПЕК+ прекращает ежемесячное утверждение квот",
+  "sources": [
+   "https://www.kommersant.ru/doc/9145395",
+   "https://ru.themoscowtimes.com/2026/11/29/opek-ne-opredelilsya-s-urovnem-dobychi-na-nachalo-27g-a813196",
+   "http://government.ru/news/60594/"
+  ],
+  "message_id": 291,
+  "slot": "2026-11-30 37 21 * * *"
  }
 ]
