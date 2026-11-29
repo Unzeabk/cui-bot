@@ -1423,5 +1423,31 @@
   ],
   "message_id": 288,
   "slot": "2026-11-29 22 15 * * *"
+ },
+ {
+  "time_iso": "2026-11-29T19:47:07.278704+03:00",
+  "time": "29.11 19:47",
+  "rubric": "tech",
+  "form": "вопрос",
+  "layout": "от цифры",
+  "optics": [
+   "предел физики",
+   "обменник"
+  ],
+  "topic_key": "starlink-iran-pentagon-2026",
+  "headline": "Как Иран использовал терминалы Starlink против американских военных",
+  "fly": "Святная связь",
+  "subhead": "Пентагон использовал наземные тарифы для дронов, пока Илон Маск искал дыры в системе.",
+  "final": "",
+  "actor": "spacex",
+  "main_title": "WP: Иран использовал Starlink для атак по США. Маск пришел в ярость и ужесточил правила доступа к системе",
+  "sources": [
+   "https://novayagazeta.eu/articles/2026/11/29/wp-iran-ispolzoval-starlink-dlia-atak-po-ssha-mask-prishel-v-iarost-i-uzhestochil-pravila-dostupa-k-sisteme-news",
+   "https://www.bfm.ru/news/625354",
+   "https://meduza.io/news/2026/11/29/the-washington-post-iran-ispolzoval-starlink-ilona-maska-dlya-koordinatsii-udarov-po-amerikanskim-voennym-ob-ektam-na-blizhnem-vostoke",
+   "https://theins.ru/news/300119"
+  ],
+  "message_id": 289,
+  "slot": "2026-11-29 37 16 * * *"
  }
 ]
