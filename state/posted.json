@@ -1383,5 +1383,23 @@
   ],
   "message_id": 286,
   "slot": "2026-11-29 37 9 * * *"
+ },
+ {
+  "time_iso": "2026-11-29T13:58:13.734483+03:00",
+  "time": "29.11 13:58",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "budget",
+  "headline": "Повышение тарифов ЖКХ не спасёт коммунальную инфраструктуру",
+  "fly": "Труба дело",
+  "final": "",
+  "main_title": "Коммунальные тарифы прибавят от 7,9% до 20,5% в 2027 году: правительство утвердило предельные индексы повышения тарифов ЖКХ. В Москве…",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
+   "https://t.me/banksta/106442"
+  ],
+  "message_id": 287,
+  "slot": "2026-11-29 52 10 * * *"
  }
 ]
