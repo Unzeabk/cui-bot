@@ -1,5 +1,244 @@
 [
  {
+  "kind": "analysis",
+  "time_iso": "2026-11-30T11:52:33.028461+03:00",
+  "rubric": "",
+  "fly": "Тайное становится государственным",
+  "headline": "Пекин пообещал спасти биржу и тут же выключил табло",
+  "subhead": "Государственные фонды получили неограниченный чек на покупку акций. Теперь инвесторам запретили видеть, сколько они тратят.",
+  "paragraphs": [
+   "30 ноября 2026 года [Шэньчжэньская фондовая биржа](https://www.bloomberg.com/news/articles/2026-11-30/china-halts-real-time-etf-flow-data-that-tracked-state-buying) приняла решение полностью заблокировать публикацию [четырех ключевых индикаторов подписок и погашений](https://t.me/markettwits/395291) биржевых фондов (ETF) в режиме реального времени. Инвесторы и аналитики в одну секунду лишились последней прямой метрики, позволявшей отслеживать внутридневные притоки средств и оценивать точные объемы скупки бумаг государственными структурами. Биржевые мониторы, на которых участники рынка годами видели присутствие казенного капитала, в одно мгновение погасли. Регулятор лишил рынок привычного ориентира, по которому оценивался реальный масштаб интервенций.",
+   "Это решение вышло в тот же день, когда крупные международные институты попытались внушить инвесторам уверенность в завтрашнем дне. Аналитики [Morgan Stanley](https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-calls-bottom-for-china-stocks-on-beijing-support) выпустили обзор, где констатировали: китайские акции прошли свое дно и готовятся к ближнесрочному отскоку благодаря решительным шагам властей. Главной причиной для оптимизма аналитики назвали готовность Пекина действовать силовыми методами и напрямую вливать деньги в падающий рынок. Участникам торгов предложили поверить в прочность государственной линии поддержки на фоне убранных счетчиков.",
+   "Отключение биржевой статистики знаменует собой переломный момент в экономическом курсе страны. Прямые покупки ценных бумаг со стороны регулятора и госкомпаний перестают быть экстренным ответом на обвал и превращаются в постоянную, но невидимую институциональную конструкцию. Пекину больше не нужен открытый цифровой счетчик интервенций, чтобы требовать от рынка лояльности и доверия к финансовой системе.",
+   "Этот сдвиг ставит инвесторов перед новой реальностью, где истинные объемы финансовой помощи теперь угадываются только по итоговым косвенным отчетам. В этом материале редакция разбирает внутреннее устройство нового финансового каркаса КНР и механизмы скупки активов. Ниже показано, как распределяются государственные миллиарды, какую цену платят коммерческие банки и почему казенные интервенции упираются в технологический кризис.",
+   "За решением о засекречивании статистики стоит необходимость удержать рынок после прямого вмешательства властей. 27 ноября на заседании Госсовета КНР под председательством премьера Ли Цяна [впервые в истории официальных коммюнике](https://www.intellinews.com/china-puts-state-cash-behind-battered-stock-market-489247/) правительство прямым текстом потребовало от «национальной сборной» инвесторов активнее поддерживать котировки. Государственный фонд Central Huijin Investment получил официальный мандат на расширение функций квази-фонда стабилизации и гарантированную ликвидность. Кабинет министров одновременно призвал публичные компании увеличить дивиденды и объемы обратного выкупа акций, что спровоцировало в тот же день скачок индекса Shanghai Composite на 3,73% до 3606,5 пункта.",
+   "Однако этот выплеск оптимизма быстро наткнулся на масштабный спад в технологическом секторе. К 26 ноября биржевой индекс высокотехнологичных предприятий [STAR 50 обвалился на 47%](https://www.intellinews.com/china-puts-state-cash-behind-battered-stock-market-489247/) по сравнению с уровнем закрытия 30 июня. Даже с учетом подъема 27 ноября сводный индекс Shanghai Composite находился на 15% ниже своего майского пика и показывал минус 9,13% с начала года.",
+   "Публичные заверения правительства создают видимость прочной защиты, но механика интервенций обнаруживает свою ограниченность. Покупки «национальной сборной» способны сформировать условный пол для широкого индекса за счет выкупа тяжеловесных традиционных активов, но бессильны против распродаж в секторе искусственного интеллекта и полупроводников. Власти превратили случайные финансовые инъекции в постоянное обещание поддержки, но предпочитают отключить счетчик: закрытые intraday-данные по ETF не позволят инвесторам увидеть, насколько слабо казенные деньги помогают тонущему техсектору.",
+   "Финансовый механизм поддержки фондового рынка опирается на прямые денежные вливания регулятора в банковский сектор и брокерские структуры. Народный банк Китая снизил ставку по программе выкупного рефинансирования и провел свежую своп-операцию, собрав заявки на сумму [более 100 млрд юаней](https://www.intellinews.com/china-puts-state-cash-behind-battered-stock-market-489247/) ($15 млрд). Параллельно центробанк [снизил минимальный порог](https://www.scmp.com/economy/china-economy/article/3376253/chinas-pboc-bolsters-long-term-bank-funding-vows-guard-against-financial-blow-ups) для выпуска крупных депозитных сертификатов коммерческих банков. Эти деньги призваны создать устойчивую ликвидность, чтобы гарантировать бесперебойный выкуп активов через аккредитованные структуры.",
+   "Главным исполнителем государственного заказа выступает Central Huijin Investment — инвестиционное подразделение суверенного фонда China Investment Corp. Снабженный полномочиями квази-фонда стабилизации, Huijin выкупает доли в ETF непосредственно в течение торговой сессии. Однако решение Шэньчжэньской биржи [отключить четыре индикатора](https://www.bloomberg.com/news/articles/2026-11-30/china-halts-real-time-etf-flow-data-that-tracked-state-buying) подписок и погашений в реальном времени лишает частных участников возможности следить за этими операциями. Теперь рынок видит лишь итоговый результат движения индексов и не может оценить соотношение реального спроса и государственных траншей в общем объеме.",
+   "Скрытие данных в режиме реального времени позволяет властям управлять ожиданиями участников без раскрытия фактического размера затрат. Когда трейдеры отслеживали внутридневные потоки в ETF, любая интервенция мгновенно становилась сигналом для спекулянтов продавать активы в казенную ликвидность. Закрытие [четырех биржевых счетчиков](https://t.me/markettwits/395291) устраняет эту прозрачность и вынуждает инвесторов ориентироваться на словесные интервенции. Государственный фонд получает возможность экономнее расходовать ресурсы, создавая ощущение глубокой поддержки при минимальных реальных покупках.",
+   "Попытка купировать биржевую панику казенным капиталом вышла за рамки единичного решения Пекина и стала общим региональным трендом. В Южной Корее пять крупнейших финансовых групп взвешивают увеличение взносов в фонд стабилизации фондового рынка до 2 трлн вон каждая, что удвоит его объем примерно до 20 трлн вон ($15 млрд). Масштаб интервенций диктуется бегством капитала: за ноябрь иностранные инвесторы вывели из корейских акций 16,4 трлн вон. Однако даже обновленный фонд составит лишь около 0,5% капитализации индекса Kospi и работает по капитал-коллам, давя на нормативы коммерческих банков еще до фактического расходования средств.",
+   "Дальше всех в регулировании зашел Тайвань, уполномочивший 6 ноября Национальный фонд финансовой стабилизации с лимитом 500 млрд тайваньских долларов ($15,2 млрд) выйти на торги. Тайбэй не только подтвердил проведение выкупа, но и запретил короткие продажи бумаг, закрывшихся ниже предыдущей сессии. Тем не менее к 27 ноября индекс Taiex упал более чем на 21% от своего октябрьского пика. Азиатский опыт показывает: интервенции способны на время задержать падение котировок, но не ликвидируют причины массового оттока средств.",
+   "В Китае выкуп акций «национальной сборной» создает психотерапевтический пол для широкого рынка, но упирается в предел физики. Распродажи в бумагах разработчиков чипов и искусственного интеллекта спровоцированы американскими экспортными ограничениями и пересмотром оценок ИИ-сектора — факторами, которые Пекин не контролирует. Государственные фонды сдерживают просадку Shanghai Composite за счет тяжеловесов, но бессильны перед технологическими санкциями Вашингтона. Отключение биржевых счетчиков лишь маскирует тот факт, что казенные триллионы неспособны компенсировать потерю внешних рынков.",
+   "Попытка перекрыть биржевой спад государственным ресурсом неизбежно упирается в прочность самой банковской системы. В отчете о финансовой стабильности за 2026 год Народный банк Китая прямо зафиксировал обязательство предотвратить финансовые «взрывы» и удержать черту перед системными рисками в рамках подготовки к 15-й пятилетке. Снижение минимального порога по крупным депозитным сертификатам призвано привлечь стабильное долгосрочное финансирование для коммерческих банков. Однако регулятор фактически заставляет кредитные организации гарантировать ликвидность в условиях, когда казенные ресурсы уходят на выкуп падающих акций.",
+   "Перенос рыночного давления на банковские балансы превращает биржевой спад в долгосрочный структурный риск. Заставляя суверенный фонд и ведущие финансовые группы выступать гарантом ликвидности, власти перекладывают убытки частного рынка на государственные институты. Если интервенции затянутся, поддержание цен на акции начнет сжигать основной капитал банков точно так же, как в Южной Корее, где обещания на 20 трлн вон уже давят на нормативы финансовых групп. В попытке защитить котировки Пекин лишь перемещает напряжение из биржевых стаканов на балансы центробанка и крупнейших кредиторов.",
+   "Превратив спасательные операции из экстренной меры в постоянное правило, Пекин окончательно избавился от цифрового счетчика. Частным инвесторам предлагается верить в огневое могущество фонда Central Huijin на слово, без возможности проверить реальные объемы выкупа. Тёмные экраны мониторов Шэньчжэньской биржи, где больше не видны внутридневные потоки казенных денег, становятся главной иллюстрацией нового порядка на китайском рынке. Государство берет на себя роль единственного гаранта, но предпочитает действовать в полной темноте."
+  ],
+  "final": "",
+  "topic_key": "china",
+  "message_id": 297,
+  "cover": "cover-analysis-20261130-1148.jpg",
+  "telegraph": "https://cuibono.press/p/2026-11-30-china",
+  "place": {
+   "name": "Шэньчжэнь",
+   "lat": 22.54,
+   "lon": 114.05,
+   "scale": "city"
+  },
+  "seo_title": "Пекин засекретил статистику Шэньчжэньской биржи в 2026 году",
+  "seo_description": "Шэньчжэньская биржа заблокировала ключевые индикаторы ETF на фоне интервенций гоСФондов на 15 млрд долларов, скрыв масштабы поддержки рынка.",
+  "entities": [
+   {
+    "name": "Китай",
+    "type": "place"
+   },
+   {
+    "name": "Шэньчжэньская фондовая биржа",
+    "type": "org"
+   },
+   {
+    "name": "Central Huijin Investment",
+    "type": "org"
+   },
+   {
+    "name": "Госсовет КНР",
+    "type": "org"
+   },
+   {
+    "name": "Morgan Stanley",
+    "type": "org"
+   }
+  ],
+  "visuals": {
+   "blocks": [
+    {
+     "title": "Народный банк Китая и банки",
+     "steps": [
+      {
+       "name": "Народный банк Китая",
+       "amount": "",
+       "label": ""
+      },
+      {
+       "name": "Банки и брокеры",
+       "amount": "100 млрд юаней",
+       "label": "рефинансирование и своп"
+      },
+      {
+       "name": "Central Huijin Investment",
+       "amount": "",
+       "label": ""
+      }
+     ],
+     "type": "flow",
+     "para": 7,
+     "source": "Народный банк Китая"
+    },
+    {
+     "title": "Масштаб стабилизационных фондов Азии",
+     "unit": "млрд $",
+     "points": [
+      [
+       "Китай",
+       15.0
+      ],
+      [
+       "Южная Корея",
+       15.0
+      ],
+      [
+       "Тайвань",
+       15.2
+      ]
+     ],
+     "highlight": 2,
+     "type": "compare",
+     "para": 11,
+     "source": "Народный банк Китая"
+    },
+    {
+     "title": "Кто платит за поддержку рынка",
+     "wins": [
+      {
+       "name": "Central Huijin Investment",
+       "why": "получает мандат квази-фонда стабилизации"
+      },
+      {
+       "name": "Пекин",
+       "why": "управляет ожиданиями рынка в темноте"
+      }
+     ],
+     "pays": [
+      {
+       "name": "Коммерческие банки",
+       "why": "гарантируют ликвидность и несут нагрузку на балансы"
+      },
+      {
+       "name": "Частные инвесторы",
+       "why": "лишены биржевых индикаторов и реальных данных"
+      }
+     ],
+     "type": "players",
+     "para": 14,
+     "source": ""
+    }
+   ],
+   "v": 11,
+   "r": 6
+  },
+  "en": {
+   "title": "Beijing promised to save the stock market, then turned off the scoreboard",
+   "subtitle": "State funds received a blank cheque to buy shares. Now investors are barred from seeing how much they are spending.",
+   "description": "China has instructed state funds to prop up falling shares while hiding real-time ETF data, obscuring the true cost of market intervention.",
+   "paragraphs": [
+    "On 30 November 2026, the [Shenzhen Stock Exchange](https://www.bloomberg.com/news/articles/2026-11-30/china-halts-real-time-etf-flow-data-that-tracked-state-buying) decided to block fully the real-time publication of [four key subscription and redemption metrics](https://t.me/markettwits/395291) for exchange-traded funds (ETFs). Investors and analysts instantly lost the last direct metric for tracking intraday capital inflows and assessing the precise volume of share purchases by state entities. Trading screens that had shown the presence of state capital for years went dark in a moment. Regulators deprived the market of its usual benchmark for gauging the true scale of intervention.",
+    "The decision came on the same day major international institutions attempted to instil confidence. Analysts at [Morgan Stanley](https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-calls-bottom-for-china-stocks-on-beijing-support) published a note stating that Chinese equities had reached their bottom and were preparing for a near-term rebound, thanks to decisive government action. They cited Beijing’s readiness to use muscle and inject funds directly into the falling market as the main reason for optimism. Traders were asked to trust the strength of state support even as the monitors were pulled.",
+    "Blacking out market statistics marks a turning point in the country's economic policy. Direct security purchases by regulators and state-owned enterprises are shifting from an emergency response to market crashes into a permanent, invisible institutional fixture. Beijing no longer needs a transparent digital tally of its interventions to demand market loyalty and trust in the financial system.",
+    "The shift leaves investors facing a new reality in which the true scale of state support can only be deduced from indirect summary reports. This article examines the inner workings of China’s new financial structure and asset-buying mechanisms. It sets out how state billions are allocated, the price paid by commercial banks, and why official interventions are running into a technological wall.",
+    "Behind the decision to classify the statistics lies the need to hold up the market following direct government intervention. On 27 November, at a meeting of the State Council chaired by Premier Li Qiang, the government explicitly demanded—[for the first time in an official communiqué](https://www.intellinews.com/china-puts-state-cash-behind-battered-stock-market-489247/)—that the \"national team\" of investors support share prices more actively. Central Huijin Investment, a state fund, received an official mandate to expand its functions as a quasi-stabilisation fund, backed by guaranteed liquidity. The cabinet simultaneously urged listed companies to raise dividends and share buy-backs, prompting the Shanghai Composite index to jump by 3.73% to 3,606.5 points on the same day.",
+    "Yet this burst of optimism soon collided with a deep slump in the tech sector. By 26 November, the tech-focused [STAR 50 index had dropped by 47%](https://www.intellinews.com/china-puts-state-cash-behind-battered-stock-market-489247/) from its close on 30 June. Even with the rally on 27 November, the composite Shanghai Composite index remained 15% below its May peak and was down 9.13% year-to-date.",
+    "Public assurances from the government project an image of robust protection, but the mechanics of intervention reveal clear limits. Purchases by the \"national team\" can create a temporary floor for the broader index by buying up heavy-weight traditional assets, but they are powerless against sell-offs in artificial intelligence and semiconductors. The authorities have turned occasional financial injections into a permanent promise of support, but prefer to switch off the counter: hiding intraday ETF data prevents investors from seeing how little state money helps the sinking tech sector.",
+    "The financial mechanism behind the stock market support relies on direct injections by the central bank into commercial banks and brokerages. The People's Bank of China lowered the rate on its repurchase refinancing facility and conducted a fresh swap operation, collecting bids worth [over 100bn yuan](https://www.intellinews.com/china-puts-state-cash-behind-battered-stock-market-489247/) ($15bn). In tandem, the central bank [lowered the minimum threshold](https://www.scmp.com/economy/china-economy/article/3376253/chinas-pboc-bolsters-long-term-bank-funding-vows-guard-against-financial-blow-ups) for commercial banks to issue large certificates of deposit. This funding aims to build durable liquidity to ensure uninterrupted asset purchases through accredited entities.",
+    "Central Huijin Investment, the investment arm of the sovereign wealth fund China Investment Corp, serves as the main agent of state policy. Equipped with the mandate of a quasi-stabilisation fund, Huijin buys ETF shares directly during the trading session. However, the Shenzhen exchange's decision to [turn off four metrics](https://www.bloomberg.com/news/articles/2026-11-30/china-halts-real-time-etf-flow-data-that-tracked-state-buying) tracking real-time subscriptions and redemptions denies private participants the ability to monitor these trades. The market now sees only the final movement of the indices, unable to gauge the balance between genuine market demand and state intervention.",
+    "Suppressing real-time data allows the authorities to manage market expectations without disclosing the actual cost. When traders tracked intraday ETF flows, any intervention served as an immediate signal for speculators to dump assets into state-provided liquidity. Blinding the [four exchange counters](https://t.me/markettwits/395291) removes this transparency, forcing investors to rely on verbal interventions. The state fund can conserve resources, creating the impression of strong support with minimal actual buying.",
+    "The attempt to stem market panic with state capital extends beyond Beijing, reflecting a broader regional trend. In South Korea, the five largest financial groups are considering increasing their contributions to a stock market stabilization fund to 2trn won each, doubling its size to roughly 20trn won ($15bn). The scale of intervention is driven by capital flight: foreign investors pulled 16.4trn won from Korean equities in November. Yet even the expanded fund will represent only about 0.5% of the Kospi index's market capitalisation, operating through capital calls that strain bank capital ratios before funds are spent.",
+    "Taiwan has taken regulation furthest, authorising its National Financial Stabilization Fund, capped at NT$500bn ($15.2bn), to enter the market on 6 November. Taipei not only confirmed state buy-backs but also banned short-selling of stocks that closed below their previous session level. Nevertheless, by 27 November the Taiex index had fallen by more than 21% from its October peak. Asian experience shows that interventions can briefly delay falling prices, but cannot eliminate the causes of massive capital outflows.",
+    "In China, asset purchases by the \"national team\" create a psychological floor for the broader market, but hit physical limits. The sell-off in chipmakers and AI firms stems from American export controls and revised AI valuations—factors Beijing cannot control. State funds buffer the decline in the Shanghai Composite through heavy-weights, but remain powerless against Washington's tech sanctions. Switching off market counters merely masks the reality that trillions in state funds cannot offset the loss of foreign markets.",
+    "The effort to offset a stock market decline with state resources inevitably strains the banking system itself. In its financial stability report for 2026, the People's Bank of China explicitly committed to preventing financial \"blow-ups\" and holding the line on systemic risks as it prepares for the 15th Five-Year Plan. Lowering the minimum threshold for large certificates of deposit aims to attract stable, long-term funding for commercial banks. Yet regulators are effectively forcing lenders to backstop liquidity at a time when public funds are being spent to prop up falling equities.",
+    "Shifting market pressure onto bank balance-sheets converts stock market weakness into a long-term structural risk. By compelling the sovereign wealth fund and leading financial groups to act as liquidity providers, the government transfers private losses onto state institutions. If interventions drag on, propping up share prices will burn through bank capital, much like in South Korea, where 20trn won in commitments is already weighing on capital adequacy ratios. In attempting to defend equity prices, Beijing is merely moving stress from order books onto the balance-sheets of the central bank and major lenders.",
+    "By turning rescue operations from an emergency measure into a standing rule, Beijing has done away with the digital scoreboard. Private investors must take the firepower of Central Huijin on trust, without the ability to verify actual purchase volumes. The dark screens of the Shenzhen exchange, no longer displaying intraday flows of state capital, serve as the defining image of the new order in Chinese markets. The state has assumed the role of sole guarantor, but prefers to operate entirely in the dark."
+   ],
+   "model": "gemini-3.6-flash",
+   "visuals": {
+    "blocks": [
+     {
+      "title": "People's Bank of China and banks",
+      "steps": [
+       {
+        "name": "People's Bank of China",
+        "amount": "",
+        "label": ""
+       },
+       {
+        "name": "Banks and brokers",
+        "amount": "Y100bn",
+        "label": "refinancing and swap"
+       },
+       {
+        "name": "Central Huijin Investment",
+        "amount": "",
+        "label": ""
+       }
+      ],
+      "type": "flow",
+      "para": 7,
+      "source": "People's Bank of China"
+     },
+     {
+      "title": "Scale of Asian stabilization funds",
+      "unit": "$bn",
+      "points": [
+       [
+        "China",
+        15.0
+       ],
+       [
+        "South Korea",
+        15.0
+       ],
+       [
+        "Taiwan",
+        15.2
+       ]
+      ],
+      "highlight": 2,
+      "type": "compare",
+      "para": 11,
+      "source": "People's Bank of China"
+     },
+     {
+      "title": "Who pays for market support",
+      "wins": [
+       {
+        "name": "Central Huijin Investment",
+        "why": "receives a quasi-stabilization fund mandate"
+       },
+       {
+        "name": "Beijing",
+        "why": "manages market expectations in the dark"
+       }
+      ],
+      "pays": [
+       {
+        "name": "Commercial banks",
+        "why": "guarantee liquidity and bear balance-sheet burdens"
+       },
+       {
+        "name": "Private investors",
+        "why": "deprived of exchange indicators and real data"
+       }
+      ],
+      "type": "players",
+      "para": 14,
+      "source": ""
+     }
+    ],
+    "place": null
+   },
+   "vis_key": "[[{\"para\": 7, \"source\": \"Народный банк Китая\", \"steps\": [{\"amount\": \"\", \"label\": \"\", \"name\": \"Народный банк Китая\"}, {\"amount\": \"100 млрд юаней\", \"label\": \"рефинансирование и своп\", \"name\": \"Банки и брокеры\"}, {\"amount\": \"\", \"label\": \"\", \"name\": \"Central Huijin Investment\"}], \"title\": \"Народный банк Китая и банки\", \"type\": \"flow\"}, {\"highlight\": 2, \"para\": 11, \"points\": [[\"Китай\", 15.0], [\"Южная Корея\", 15.0], [\"Тайвань\", 15.2]], \"source\": \"Народный банк Китая\", \"title\": \"Масштаб стабилизационных фондов Азии\", \"type\": \"compare\", \"unit\": \"млрд $\"}, {\"para\": 14, \"pays\": [{\"name\": \"Коммерческие банки\", \"why\": \"гарантируют ликвидность и несут нагрузку на балансы\"}, {\"name\": \"Частные инвесторы\", \"why\": \"лишены биржевых индикаторов и реальных данных\"}], \"source\": \"\", \"title\": \"Кто платит за поддержку рынка\", \"type\": \"players\", \"wins\": [{\"name\": \"Central Huijin Investment\", \"why\": \"получает мандат квази-фонда стабилизации\"}, {\"name\": \"Пекин\", \"why\": \"управляет ожиданиями рынка в темноте\"}]}], null]"
+  }
+ },
+ {
   "kind": "note",
   "time_iso": "2026-11-30T10:40:06.988917+03:00",
   "rubric": "newmarkets",
@@ -11732,9 +11971,9 @@
    "blocks": [],
    "places": [
     {
-     "name": "ГОНКОНГ",
-     "lat": 22.3193,
-     "lon": 114.1694,
+     "name": "НАССАУ",
+     "lat": 25.048,
+     "lon": -77.3554,
      "scale": "country"
     },
     {

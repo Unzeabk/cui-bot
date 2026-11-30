@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://cuibono.press/</loc><lastmod>2026-11-30</lastmod></url>
-<url><loc>https://cuibono.press/r/analysis</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://cuibono.press/r/analysis</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://cuibono.press/r/position</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://cuibono.press/r/week</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://cuibono.press/r/russia</loc><lastmod>2026-11-26</lastmod></url>
@@ -26,6 +26,7 @@
 <url><loc>https://cuibono.press/r/defense</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://cuibono.press/r/culture</loc><lastmod>2026-11-07</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-11</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://cuibono.press/t/kitay</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://cuibono.press/t/yuzhnaya-koreya</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://cuibono.press/t/rossiya</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://cuibono.press/t/pravitelstvo</loc><lastmod>2026-11-30</lastmod></url>
@@ -64,7 +65,6 @@
 <url><loc>https://cuibono.press/t/lukoyl</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/minfin-ssha</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/belyy-dom</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://cuibono.press/t/kitay</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/npz</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/gosduma</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/ndfl</loc><lastmod>2026-11-25</lastmod></url>
@@ -74,6 +74,7 @@
 <url><loc>https://cuibono.press/t/binance</loc><lastmod>2026-11-09</lastmod></url>
 <url><loc>https://cuibono.press/t/benzin</loc><lastmod>2026-11-09</lastmod></url>
 <url><loc>https://cuibono.press/t/nizhegorodskaya-oblast</loc><lastmod>2026-11-02</lastmod></url>
+<url><loc>https://cuibono.press/p/2026-11-30-china</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-11-30-eksport-uglya-v-yuzhnuyu-koreyu-2026</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-11-30-snizhenie-limitov-electroenergii-tarify</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-11-30-japan-tobacco-imperial-us-russia</loc><lastmod>2026-11-30</lastmod></url>
@@ -254,6 +255,7 @@
 <url><loc>https://cuibono.press/data/indeks-mosbirzhi</loc></url>
 <url><loc>https://cuibono.press/data/zoloto</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://cuibono.press/data</loc></url>
+<url><loc>https://cuibono.press/en/2026-11-30-china</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://cuibono.press/en/2026-11-29-economy</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://cuibono.press/en/2026-11-28-economy</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://cuibono.press/en/2026-11-27-finance-2</loc><lastmod>2026-11-27</lastmod></url>
@@ -267,7 +269,7 @@
 <url><loc>https://cuibono.press/en/2026-11-05-usa</loc><lastmod>2026-11-05</lastmod></url>
 <url><loc>https://cuibono.press/en/2026-11-03-usa</loc><lastmod>2026-11-03</lastmod></url>
 <url><loc>https://cuibono.press/en/2026-11-02-tech</loc><lastmod>2026-11-02</lastmod></url>
-<url><loc>https://cuibono.press/en/</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://cuibono.press/en/</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://cuibono.press/data/igra</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://cuibono.press/perepechatka</loc></url>
 <url><loc>https://cuibono.press/data/zhestkost-cb</loc><lastmod>2026-11-05</lastmod></url>
