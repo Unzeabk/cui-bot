@@ -1643,5 +1643,30 @@
   ],
   "message_id": 297,
   "slot": "2026-11-30 22 8 * * *"
+ },
+ {
+  "time_iso": "2026-11-30T12:42:30.315447+03:00",
+  "time": "30.11 12:42",
+  "rubric": "regulation",
+  "form": "вопрос",
+  "layout": "от развязки",
+  "optics": [
+   "жертвенная бухгалтерия",
+   "предел физики"
+  ],
+  "topic_key": "vk-yandex-tax-deferral-data-centers",
+  "headline": "Кто заплатит за восстановление дата-центров Яндекса?",
+  "fly": "Облака с отсрочкой",
+  "subhead": "Минцифры предлагает перенести налоговые платежи IT-гигантов на 110 миллиардов рублей.",
+  "final": "",
+  "actor": "mintsifry",
+  "main_title": "VK и \"Яндекс\" после атак на ЦОДы могут получить отсрочку по уплате налогов",
+  "sources": [
+   "https://www.interfax.ru/business/1132252",
+   "https://www.rbc.ru/technology_and_media/20/10/2026/6ad77fba8598b41cf2d77f6e",
+   "https://t.me/markettwits/395295"
+  ],
+  "message_id": 298,
+  "slot": "2026-11-30 37 9 * * *"
  }
 ]
