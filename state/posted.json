@@ -1595,5 +1595,29 @@
   ],
   "message_id": 295,
   "slot": "2026-11-30 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-11-30T10:54:27.895392+03:00",
+  "time": "30.11 10:54",
+  "rubric": "indicators",
+  "form": "показатели",
+  "optics": [],
+  "topic_key": "pokazateli-2026-48",
+  "headline": "Цифра недели — Золото, грамм",
+  "fly": "",
+  "final": "",
+  "main_title": "",
+  "sources": [
+   "https://meduza.io/news/2026/11/30/pravitelstvo-utverdilo-ocherednoe-povyshenie-tarifov-zhkh-v-moskve-kommunalnye-platezhi-vyrastut-na-13-v-peterburge-na-15",
+   "https://t.me/banksta/106488",
+   "https://t.me/markettwits/395282",
+   "https://www.cbr.ru/currency_base/daily/",
+   "https://www.cbr.ru/hd_base/KeyRate/",
+   "https://www.cbr.ru/hd_base/metall/metall_base_new/",
+   "https://www.kommersant.ru/doc/9145404",
+   "https://www.kommersant.ru/doc/9145437"
+  ],
+  "message_id": 296,
+  "slot": "2026-11-30 52 7 * * 1"
  }
 ]
