@@ -1619,5 +1619,29 @@
   ],
   "message_id": 296,
   "slot": "2026-11-30 52 7 * * 1"
+ },
+ {
+  "time_iso": "2026-11-30T11:52:34.220090+03:00",
+  "time": "30.11 11:52",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Спектакль",
+   "Теневой двойник"
+  ],
+  "topic_key": "china",
+  "headline": "Пекин пообещал спасти биржу и тут же выключил табло",
+  "fly": "Тайное становится государственным",
+  "final": "",
+  "main_title": "❗️🇨🇳#акции #интервенции #китай",
+  "sources": [
+   "https://www.intellinews.com/china-puts-state-cash-behind-battered-stock-market-489247/",
+   "https://t.me/markettwits/395291",
+   "https://www.scmp.com/economy/china-economy/article/3376253/chinas-pboc-bolsters-long-term-bank-funding-vows-guard-against-financial-blow-ups",
+   "https://www.bloomberg.com/news/articles/2026-11-30/china-halts-real-time-etf-flow-data-that-tracked-state-buying",
+   "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-calls-bottom-for-china-stocks-on-beijing-support"
+  ],
+  "message_id": 297,
+  "slot": "2026-11-30 22 8 * * *"
  }
 ]
