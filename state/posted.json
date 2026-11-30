@@ -1676,5 +1676,31 @@
   ],
   "message_id": 300,
   "slot": "2026-11-30 37 16 * * *"
+ },
+ {
+  "time_iso": "2026-11-30T22:09:49.868171+03:00",
+  "time": "30.11 22:09",
+  "rubric": "budget",
+  "form": "вопрос",
+  "layout": "от развязки",
+  "optics": [
+   "сдвиг горизонта",
+   "обменник"
+  ],
+  "topic_key": "putin-podpisal-zakon-o-biudzhete-2027-2029",
+  "headline": "Как триллионный дефицит бюджета уперся в базовую цену нефти",
+  "fly": "Конец эпохи дефицита",
+  "subhead": "Минфин закладывает в новые расчеты сорок восемь триллионов расходов и неизменную планку в пятьдесят долларов за баррель",
+  "final": "",
+  "actor": "minfin",
+  "main_title": "Путин подписал закон о федеральном бюджете на 2027 год",
+  "sources": [
+   "https://tass.ru/ekonomika/28370217",
+   "https://rg.ru/2026/11/30/putin-podpisal-zakon-o-biudzhete-na-2027-2029-gody.html",
+   "https://www.kommersant.ru/doc/9146414",
+   "https://rg.ru/2026/11/30/putin-utverdil-novyj-biudzhet-socfonda-kak-vyrastut-pensii-i-posobiia.html"
+  ],
+  "message_id": 301,
+  "slot": "2026-11-30 7 19 * * *"
  }
 ]
