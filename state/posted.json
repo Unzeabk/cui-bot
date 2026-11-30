@@ -1,47 +1,5 @@
 [
  {
-  "time_iso": "2026-11-23T13:14:24.911729+03:00",
-  "time": "23.11 13:14",
-  "rubric": "budget",
-  "form": "сухой тренд",
-  "layout": "от развязки",
-  "optics": [
-   "лестница власти",
-   "предел физики"
-  ],
-  "topic_key": "zamorozka-cen-udobreniya-fas",
-  "headline": "Заморозку цен на удобрения для внутреннего рынка продлили",
-  "fly": "Заморозить и не пущать",
-  "subhead": "Мировые котировки падают вслед за спросом, а бюджет закрепляет скидку для полей",
-  "final": "",
-  "actor": "fas",
-  "main_title": "❗️🇷🇺#удобрения #россия",
-  "sources": [
-   "https://t.me/markettwits/394432",
-   "https://www.kommersant.ru/doc/9127376"
-  ],
-  "message_id": 227,
-  "slot": ""
- },
- {
-  "time_iso": "2026-11-23T13:58:17.776967+03:00",
-  "time": "23.11 13:58",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "budget",
-  "headline": "Рост налоговых сборов не означает оздоровления бюджета",
-  "fly": "Все ходы записаны",
-  "final": "",
-  "main_title": "Путин отметил увеличение налоговых поступлений в бюджет",
-  "sources": [
-   "https://ria.ru/20261123/putin-2133390883.html",
-   "https://ria.ru/20261123/putin-2133390630.html"
-  ],
-  "message_id": 228,
-  "slot": "2026-11-23 52 10 * * *"
- },
- {
   "time_iso": "2026-11-23T22:11:07.183440+03:00",
   "time": "23.11 22:11",
   "rubric": "property",
@@ -1668,5 +1626,31 @@
   ],
   "message_id": 298,
   "slot": "2026-11-30 37 9 * * *"
+ },
+ {
+  "time_iso": "2026-11-30T17:15:19.011661+03:00",
+  "time": "30.11 17:15",
+  "rubric": "sanctions",
+  "form": "портрет",
+  "layout": "от предмета",
+  "optics": [
+   "спектакль",
+   "обменник"
+  ],
+  "topic_key": "estonia-russia-border-closure-2026",
+  "headline": "Последний день работы КПП в Нарве остался без очередей",
+  "fly": "Отрезанный ломоть",
+  "subhead": "Таллин закрывает наземную границу, оставляя открытым лишь последний железнодорожный переход",
+  "final": "",
+  "actor": "estonian government",
+  "main_title": "Эстония допустила закрытие железнодорожной границы с Россией",
+  "sources": [
+   "https://www.kommersant.ru/doc/9146096",
+   "https://www.rbc.ru/politics/27/11/2026/6b08b05ca96e79184186b5b0",
+   "https://www.bfm.ru/news/625431",
+   "https://novayagazeta.eu/articles/2026/11/30/segodnia-poslednii-den-raboty-pogranperekhodov-mezhdu-estoniei-i-rossiei-na-granitse-propali-ocheredi-news"
+  ],
+  "message_id": 299,
+  "slot": "2026-11-30 7 14 * * *"
  }
 ]
