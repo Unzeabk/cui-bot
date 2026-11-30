@@ -1524,5 +1524,29 @@
   ],
   "message_id": 292,
   "slot": "2026-11-30 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-11-30T05:12:14.247662+03:00",
+  "time": "30.11 05:12",
+  "rubric": "business",
+  "form": "странная мелочь",
+  "layout": "от предмета",
+  "optics": [
+   "обменник",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "japan-tobacco-imperial-us-russia",
+  "headline": "Japan Tobacco меняет сигаретные фабрики России на американские",
+  "fly": "Смена караула",
+  "subhead": "Ради разворота на Запад компании придётся размыть долю собственного государства-акционера",
+  "final": "",
+  "actor": "japan tobacco",
+  "main_title": "Japan Tobacco eyes Imperial's US business to replace lost Russian profits",
+  "sources": [
+   "https://www.intellinews.com/japan-tobacco-eyes-imperial-s-us-business-to-replace-lost-russian-profits-489253/",
+   "https://novayagazeta.eu/articles/2026/11/29/serzh-tankian-protiv-sistemy"
+  ],
+  "message_id": 293,
+  "slot": "2026-11-30 7 2 * * *"
  }
 ]
