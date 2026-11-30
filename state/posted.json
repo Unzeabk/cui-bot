@@ -1652,5 +1652,29 @@
   ],
   "message_id": 299,
   "slot": "2026-11-30 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-11-30T19:41:19.708759+03:00",
+  "time": "30.11 19:41",
+  "rubric": "finance",
+  "form": "сухой тренд",
+  "layout": "от цифры",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "birzhevye-torgi-kriptovalyutoy-rossiya",
+  "headline": "Российские биржи запускают торги криптовалютой без кошельков",
+  "fly": "Кошелек без депозита",
+  "subhead": "Сделки с цифровыми активами пойдут через брокеров",
+  "final": "",
+  "actor": "moex",
+  "main_title": "Биржевые торги криптовалютой запустят 1 декабря. Что нужно знать?",
+  "sources": [
+   "https://rg.ru/2026/11/30/birzhevye-torgi-kriptovaliutoj-zapustiat-1-dekabria-chto-nuzhno-znat.html",
+   "https://frankmedia.ru/318813"
+  ],
+  "message_id": 300,
+  "slot": "2026-11-30 37 16 * * *"
  }
 ]
