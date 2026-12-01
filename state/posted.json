@@ -1,53 +1,5 @@
 [
  {
-  "time_iso": "2026-11-24T02:41:04.428842+03:00",
-  "time": "24.11 02:41",
-  "rubric": "sanctions",
-  "form": "вопрос",
-  "layout": "от предмета",
-  "optics": [
-   "теневой двойник",
-   "предел физики"
-  ],
-  "topic_key": "22-paket-sanktsii-ec-swift-crypto",
-  "headline": "Зачем Еврокомиссии отключать от SWIFT еще шестьдесят банков?",
-  "fly": "Чистая формальность",
-  "subhead": "Брюссель закрывает каналы, по которым международные расчёты давно не ходят.",
-  "final": "",
-  "actor": "evrokomissiya",
-  "main_title": "Еврокомиссия предложила отключить от SWIFT еще около 60 российских банков",
-  "sources": [
-   "https://frankmedia.ru/317644",
-   "https://novayagazeta.eu/articles/2026/11/23/evrokomissiia-predstavila-22-i-paket-sanktsii-protiv-rossii-chinovniki-predlozhili-ne-davat-vizy-uchastnikam-voiny-v-ukraine-news"
-  ],
-  "message_id": 231,
-  "slot": "2026-11-24 37 23 * * *"
- },
- {
-  "time_iso": "2026-11-24T05:15:48.123565+03:00",
-  "time": "24.11 05:15",
-  "rubric": "labour",
-  "form": "странная мелочь",
-  "layout": "от цифры",
-  "optics": [
-   "метрика-оборотень",
-   "предел физики"
-  ],
-  "topic_key": "samozanyatye-kriterii-platformennoy-zanyatosti",
-  "headline": "Лимит доходов самозанятых упёрлся в инфляцию семи лет",
-  "fly": "За скобками штата",
-  "subhead": "Профсоюзы просят правительство утвердить правила платформенной работы и сохранить льготные ставки после 2028 года.",
-  "final": "",
-  "actor": "obshchestvo samozanyatykh",
-  "main_title": "Правительство просят разделить трудовые отношения и платформенную занятость",
-  "sources": [
-   "https://www.finmarket.ru/main/article/6755444",
-   "https://www.vedomosti.ru/economics/articles/2026/11/23/1414103-samozanyatie-prosyat-kabmin"
-  ],
-  "message_id": 232,
-  "slot": "2026-11-24 7 2 * * *"
- },
- {
   "time_iso": "2026-11-24T08:39:41.151452+03:00",
   "time": "24.11 08:39",
   "rubric": "regulation",
@@ -1700,5 +1652,28 @@
   ],
   "message_id": 303,
   "slot": "2026-12-01 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-01T08:45:42.054177+03:00",
+  "time": "01.12 08:45",
+  "rubric": "finance",
+  "form": "странная мелочь",
+  "layout": "от предмета",
+  "optics": [
+   "обратный эффект",
+   "метрика-оборотень"
+  ],
+  "topic_key": "ipoteka-bpla-strahovanie-sber",
+  "headline": "Строчка про осколки ПВО стала обязательным условием ипотеки",
+  "fly": "Залоговое небо",
+  "subhead": "Доля госбанка в 71% делает требование стандартом для рынка, но защита не сработает при теракте.",
+  "final": "",
+  "actor": "vtb",
+  "main_title": "В ипотеку прилетели БПЛА // Банки расширяют требования к страховому покрытию новых рисков",
+  "sources": [
+   "https://www.kommersant.ru/doc/9146252"
+  ],
+  "message_id": 304,
+  "slot": "2026-12-01 37 5 * * *"
  }
 ]
