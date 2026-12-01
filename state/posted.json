@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-11-24T22:26:08.432638+03:00",
-  "time": "24.11 22:26",
-  "rubric": "world",
-  "form": "чему учит",
-  "layout": "от развязки",
-  "optics": [
-   "предел физики",
-   "жертвенная бухгалтерия"
-  ],
-  "topic_key": "venezuela-debt-restructuring",
-  "headline": "Чему Каракас учит скупщиков безнадёжных суверенных долгов",
-  "fly": "Сухой остаток",
-  "subhead": "Венесуэла впервые за годы раскрыла масштаб госдолга, рассчитывая на реструктуризацию через рост нефтяной отрасли.",
-  "final": "",
-  "actor": "venezuela",
-  "main_title": "Венесуэла оценила долг государства и госкомпаний в $237,5 млрд",
-  "sources": [
-   "https://www.bfm.ru/news/624895",
-   "https://theins.ru/news/299962",
-   "https://www.ft.com/content/5975ac9e-20a2-4c20-a0e8-805892253272?syn-25a6b1a6=1"
-  ],
-  "message_id": 239,
-  "slot": "2026-11-24 7 19 * * *"
- },
- {
   "time_iso": "2026-11-25T00:45:46.159489+03:00",
   "time": "25.11 00:45",
   "rubric": "business",
@@ -1705,5 +1680,29 @@
   ],
   "message_id": 311,
   "slot": "2026-12-01 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-12-02T00:45:17.283820+03:00",
+  "time": "02.12 00:45",
+  "rubric": "property",
+  "form": "невозможный факт",
+  "layout": "от развязки",
+  "optics": [
+   "лестница власти",
+   "предел физики"
+  ],
+  "topic_key": "konfiskaciya-patentov-na-lekarstva",
+  "headline": "Бизнес предложил передать Роспатенту права на иностранные лекарства",
+  "fly": "Без срока годности",
+  "subhead": "Инициатива затронет патенты фармкомпаний, не уходивших из России",
+  "final": "",
+  "actor": "delovaya rossiya",
+  "main_title": "Путину предложили конфисковать права на лекарства из «недружественных» стран",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/01/putinu-predlozhili-konfiskovat-prava-na-lekarstva-iz-nedruzhestvennyh-stran-a813387",
+   "https://t.me/thebell_io/40095"
+  ],
+  "message_id": 312,
+  "slot": "2026-12-02 37 21 * * *"
  }
 ]
