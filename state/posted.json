@@ -1,54 +1,5 @@
 [
  {
-  "time_iso": "2026-11-24T10:45:34.331209+03:00",
-  "time": "24.11 10:45",
-  "rubric": "postsoviet",
-  "form": "вопрос",
-  "layout": "от развязки",
-  "optics": [
-   "лестница власти",
-   "предел физики"
-  ],
-  "topic_key": "tajikistan-icc-withdrawal",
-  "headline": "Таджикистан запускает выход из Международного уголовного суда",
-  "fly": "Дипломатический иммунитет",
-  "subhead": "Душанбе покидает Римский статут, но Гаага сохранит право расследовать дела за период членства",
-  "final": "",
-  "actor": "tajikistan",
-  "main_title": "Tajikistan Is Leaving the ICC",
-  "sources": [
-   "https://thediplomat.com/2026/11/tajikistan-is-leaving-the-icc/"
-  ],
-  "message_id": 234,
-  "slot": "2026-11-24 37 7 * * *"
- },
- {
-  "time_iso": "2026-11-24T11:56:50.867048+03:00",
-  "time": "24.11 11:56",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Жертвенная бухгалтерия",
-   "Лестница власти"
-  ],
-  "topic_key": "business",
-  "headline": "Белый дом вернул главу Nvidia ради триллиона долларов",
-  "fly": "Незаменимых у нас есть",
-  "final": "",
-  "main_title": "Nvidia восстановила Дженсена Хуанга в должности главы компании",
-  "sources": [
-   "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-governance.html",
-   "https://www.marketwatch.com/story/nvidias-stock-is-surging-again-what-to-know-before-chasing-the-ai-rally-226688d7?mod=mw_rss_topstories",
-   "https://www.wsj.com/finance/stocks/asian-equities-rebound-as-huang-reinstatement-sparks-ai-stock-rally-515acdd2?mod=rss_markets_main",
-   "https://news.am/ru/news/1076772",
-   "https://kun.uz/ru/news/2026/11/24/nvidia-vosstanovila-dzhensena-khuanga-v-dolzhnosti-glavy-kompanii-62008",
-   "https://news.am/ru/news/1076769",
-   "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss"
-  ],
-  "message_id": 235,
-  "slot": "2026-11-24 22 8 * * *"
- },
- {
   "time_iso": "2026-11-24T12:42:58.303009+03:00",
   "time": "24.11 12:42",
   "rubric": "regulation",
@@ -1675,5 +1626,30 @@
   ],
   "message_id": 305,
   "slot": "2026-12-01 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-01T12:44:27.171135+03:00",
+  "time": "01.12 12:44",
+  "rubric": "regions",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "предел физики",
+   "лестница власти"
+  ],
+  "topic_key": "metallurgiya-kaskadnye-bankrotstva-2026",
+  "headline": "Как металлургия уперлась в тарифы и защиту заводов",
+  "fly": "Своими силами",
+  "subhead": "Владелец «Новосталь-М» предупредил о каскадных банкротствах в отрасли",
+  "final": "",
+  "actor": "novostal-m",
+  "main_title": "«Беспрецедентный спад». Владелец одного из крупнейших металлургических холдингов России заявил об угрозе каскадных банкротств в отрасли",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/01/besprecedentnyy-spad-vladelec-odnogo-iz-krupneyshih-metallurgicheskih-holdingov-a813322",
+   "https://t.me/agentstvonews/18499",
+   "https://www.kommersant.ru/doc/9146094"
+  ],
+  "message_id": 306,
+  "slot": "2026-12-01 37 9 * * *"
  }
 ]
