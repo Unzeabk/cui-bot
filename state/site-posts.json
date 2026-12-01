@@ -1,5 +1,184 @@
 [
  {
+  "kind": "analysis",
+  "time_iso": "2026-12-01T15:56:54.744951+03:00",
+  "rubric": "",
+  "fly": "Колхоз дело добровольное",
+  "headline": "Российский бизнес поведут на биржу по отраслевой разнарядке",
+  "subhead": "Власти обещают субсидии и льготные кредиты в обмен на продажу акций гражданам.",
+  "paragraphs": [
+   "Пленарное заседание XVII инвестиционного форума ВТБ «Россия зовет!», прошедшее [1–2 декабря 2026 года](https://www.kommersant.ru/doc/9147029) в московском Центре международной торговли, обозначило коренной разворот в подходе властей к формированию корпоративного капитала. За внешне привычной риторикой о поддержке предпринимательства и расширении внутренних инвестиционных площадок скрывается сдвиг в механике взаимодействия государства и крупных компаний. Правительство больше не рассчитывает на естественный интерес бизнеса к публичности, меняя рыночную логику на прямое административно-структурное планирование.",
+   "Главным сигналом форума стало поручение о [подготовке отраслевых планов](https://iz.ru/2211405/2026-12-01/v-rossii-podgotoviat-otraslevye-plany-po-razmeshcheniiu-aktcii-na-fondovom-rynke) по выходу коммерческих структур на фондовый рынок. Размещение акций перестает быть вопросом исключительно индивидуальной финансовой стратегии конкретных собственников или созревания отдельных эмитентов. Продажа долей частным инвесторам превращается в нормативный плановый показатель для ключевых секторов экономики, исполнение которого будет контролироваться профильными ведомствами.",
+   "Инициатива по превращению биржи в обязательный инструмент развития вызвана фундаментальными изменениями в системе распределения ликвидности. Когда привычные механизмы государственного субсидирования упираются в жесткие параметры бюджета, регуляторы вынуждены искать альтернативные источники финансирования предприятий. Вместо ссудного капитала или прямых вливаний из казны компаниям предлагается обращаться за деньгами к гражданам, чьи сбережения должны стать новым фундаментом промышленности.",
+   "Этот разбор отвечает на три главных вопроса возникшей конфигурации. Во-первых, о какие бюджетные ограничения разбились прежние модели субсидирования бизнеса. Во-вторых, как устроен жесткий механизм предложенного обмена — предоставление льгот и кредитов строго в обмен на публичность. И в-третьих, способны ли внутренние частные инвесторы переварить искусственно созданный поток первичных размещений.",
+   "Парадная статистика, озвученная на форуме, призвана внушать безусловный оптимизм. Совокупный прирост российского ВВП за последние четыре года превысит 11%, что формально вывело страну на третью позицию среди крупнейших мировых экономик. Этот четырехлетний результат преподносится как доказательство устойчивости перед внешним давлением и структурными вызовами. Однако победный отчет о прошлых успехах скрывает за собой резкое торможение динамики, случившееся непосредственно в текущем сезоне.",
+   "Оптимистичный долгосрочный тренд разбивается о сухую динамику последних месяцев. За первые девять месяцев 2026 года национальный ВВП увеличился лишь на 0,8%, продемонстрировав фактическую пробуксовку деловой активности. Механизм ускоренного расширения, питаемый масштабными бюджетными стимулами прошлых лет, уперся в физические ограничения мощностей и дефицит свободных средств. Резкий переход от форсированного подъема к долям процента показал, что прежние финансовые допинги окончательно утратили отдачу.",
+   "Второе ограничение кроется в балансе самой казны, которая больше не способна оплачивать промышленную экспансию. Президент 30 ноября утвердил федеральный закон о бюджете на 2027–2029 годы, параметры которого наглядно фиксируют нарастающую фискальную нагрузку. В следующем году доходы государства запланированы на уровне 43,3 трлн рублей, тогда как расходные обязательства утверждены в объеме [48,8 трлн рублей](https://www.vedomosti.ru/economics/news/2026/12/01/1417008-putin-u-rossii-luchshii). Возникающий кассовый разрыв в 5,5 трлн рублей оставляет минимальное пространство для безвозмездных вливаний в частный сектор.",
+   "Именно структурный бюджетный дисбаланс заставляет переписывать привычные правила игры для бизнеса. Правительство понимает, что сохранять прежний объем прямой государственной помощи при таком соотношении доходов и расходов невозможно. Масштабное наращивание долга также ограничено строгими макроэкономическими рамками. Единственным доступным резервом остается перенаправление корпоративного спроса на капитал туда, где еще сохраняются внутренние накопления, — на счета частных инвесторов.",
+   "Желание сохранить витринные макроэкономические показатели заставляет фискальные власти искусственно ограничивать собственное присутствие на рынке долга. По оценкам руководства страны, государственный долг России на конец 2026 года составит [менее 20% ВВП](https://www.pnp.ru/politics/putin-gosdolg-na-konec-goda-budet-menee-20-vvp.html), что позиционируется как [один из лучших](https://www.vedomosti.ru/economics/news/2026/12/01/1417008-putin-u-rossii-luchshii) показателей в мире. Однако эта витрина требует жертв: чтобы не наращивать расходы на обслуживание бумаг в условиях высокой стоимости денег, Минфин отступил от прежних графиков привлечения капитала. В четвертом квартале ведомство решило [сократить внутренние заимствования](https://www.vedomosti.ru/economics/news/2026/12/01/1417008-putin-u-rossii-luchshii) через облигации федерального займа, отказавшись от первоначального плана собрать на рынке 2,45 трлн рублей.",
+   "Отказ от агрессивных займов через ОФЗ оставляет государство без привычного рычага перераспределения ресурсов, из-за чего бремя финансирования промышленности переносится напрямую на бизнес. Решение этой задачи оформляется в виде сделки: чиновники предлагают привязать [приоритетное выделение субсидий](https://www.rbc.ru/politics/01/12/2026/6b0eb9a7d4f132c2e7504eaf) и льготных кредитов к обязательству компаний выходить на биржу. Региональный опыт, где доступ к уцененным деньгам уже давно увязан с выходом на публичный рынок, теперь [предложено зафиксировать](https://www.rbc.ru/politics/01/12/2026/6b0eb9a7d4f132c2e7504eaf) и масштабировать на весь федеральный уровень.",
+   "Сконструированный обменник меняет саму природу государственной поддержки. Вместо прямого субсидирования инвестиций из бюджета или выплат по банковским ставкам правительство превращает льготы в премию за делиберализацию собственности. Чтобы получить доступ к дешевым кредитам или бюджетным программам, собственники заводов и технологических платформ обязаны продать часть акций частным лицам. Тем самым государство уходит от роли главного кредитора экономики, перекладывая обязательства по капитальным затратам на розничных инвесторов и сохраняя собственные метрики долга в установленных безопасных границах.",
+   "Попытка форсировать приток розничного капитала на биржу происходит на фоне специфического мирового контекста, о котором прямо упомянули с трибуны форума. В глобальной экономике разворачивается колоссальная гонка за технологическим лидерством: международные инвестиции в сферу искусственного интеллекта в 2026 году достигнут [2,75 трлн долларов](https://t.me/markettwits/395495), а к 2027 году перешагнут отметку в 4 трлн долларов. Однако этот глобальный бум питается гигантскими займами, привлеченными в расчете на ожидаемую прибыль вопреки отсутствию фактической отдачи, что создаёт риски кредитного пузыря.",
+   "Российская система пытается защититься от подобных спекулятивных перегревов за счет удержания жестких макроэкономических рамок. Минфин рассчитывает удерживать совокупный государственный долг страны в пределах 25% ВВП в течение всей ближайшей трехлетки, осознанно жертвуя объемами прямой поддержки бизнеса ради сохранения образцового баланса. В итоге отечественный бизнес оказывается зажат в тиски: традиционный банковский кредит становится запретительно дорогим, а прямые бюджетные вливания ограничиваются потолком государственных обязательств.",
+   "В этой ситуации принудительное выталкивание компаний на биржу превращается в попытку создать внутреннюю альтернативу мировым и казенным источникам капитала. Но если на глобальных площадках инвесторы сознательно берут на себя риски оценки будущих технологий, то на локальном рынке частного инвестора предлагают использовать как ресурс для закрытия текущих потребностей реального сектора. Желание получить льготные ресурсы заставляет эмитентов делиться собственностью в условиях, когда реальные темпы роста экономики замедлились до сотых долей процента.",
+   "Переход к отраслевым нормативам первичных размещений возвращает управление капиталом к знакомой административной логике, где показатель отчета замещает собой рыночный выбор. Государство снимает с себя роль единственного гаранта развития промышленности, перекладывая бремя длинных инвестиций на накопления граждан. Промышленным предприятиям оставили жесткий выбор: согласиться на размывание долей ради доступа к льготам либо остаться без государственного субсидирования в период высокого давления на издержки.",
+   "Однако емкость розничного рынка ограниченна и едва ли способна безболезненно переварить приток эмитентов по разнарядке. В условиях, когда рост ВВП за первые девять месяцев текущего года составил лишь 0,8%, а склонность населения к риску ограничена высокой доходностью депозитов, частного капитала не хватит на запросы всех секторов. За официальными заявлениями прослеживается попытка государства снять с себя часть финансовой нагрузки: при расходах казны на следующий год в 48,8 трлн рублей и доходах в 43,3 трлн рублей бюджетные ресурсы вынужденно экономят, перекладывая инвестиционные риски на частных инвесторов.",
+   "Реализация инициативы по подготовке [отраслевых планов](https://iz.ru/2211405/2026-12-01/v-rossii-podgotoviat-otraslevye-plany-po-razmeshcheniiu-aktcii-na-fondovom-rynke) размещения акций сталкивается с проблемой качества активов. Масштабирование практики, где [приоритетное выделение субсидий](https://www.rbc.ru/politics/01/12/2026/6b0eb9a7d4f132c2e7504eaf) увязывается с продажей долей, создает искаженную систему стимулов. Бизнес пойдет на публичный рынок ради сохранения доступа к дешевым деньгам, даже если его корпоративная структура не готова к публичности. В результате площадка рискует заполниться эмитентами, чья устойчивость полностью держится на бюджетных подпорках.",
+   "Покупатели этих бумаг принимают на себя специфический набор рисков. В условиях удержания государственного долга ниже 20% ВВП государственная бухгалтерия сохраняет витринный баланс, но эта стабильность достигается перекладыванием капитальных затрат на розничный рынок. В отличие от глобальных площадок, накачивающих пузыри под будущие прибыли, локальный рынок вынуждают финансировать текущие потребности реального сектора в обстановке высокой стоимости денег.",
+   "В стенах Центра международной торговли, где проходил форум «Россия зовет!», рыночный механизм капитализации уступает место административному распределению ликвидности. Когда продажа долей гражданам превращается в обязательный норматив для получения льгот, биржа перестает выполнять функцию индикатора стоимости бизнеса. Она превращается в очередной казенный распределитель сбережений, где право на господдержку оплачивается размытием акционерного капитала."
+  ],
+  "final": "",
+  "topic_key": "economy",
+  "message_id": 308,
+  "cover": "cover-analysis-20261201-1554.jpg",
+  "telegraph": "https://cuibono.press/p/2026-12-01-economy",
+  "place": {
+   "name": "Москва",
+   "lat": 55.75,
+   "lon": 37.62,
+   "scale": "country"
+  },
+  "seo_title": "Российский бизнес обяжут выйти на биржу в обмен на субсидии в 2026 году",
+  "seo_description": "Власти планируют перевести выход компаний на биржу в разряд обязательных плановых показателей в обмен на субсидии и льготные кредиты гражданам.",
+  "entities": [
+   {
+    "name": "ВТБ",
+    "type": "org"
+   },
+   {
+    "name": "Правительство России",
+    "type": "org"
+   },
+   {
+    "name": "Минфин",
+    "type": "org"
+   },
+   {
+    "name": "фондовый рынок",
+    "type": "instrument"
+   },
+   {
+    "name": "субсидия",
+    "type": "instrument"
+   }
+  ],
+  "visuals": {
+   "blocks": [
+    {
+     "title": "Резкое замедление экономического роста",
+     "a": {
+      "label": "",
+      "value": "11%",
+      "caption": "прирост ВВП за четыре года"
+     },
+     "b": {
+      "label": "",
+      "value": "0,8%",
+      "caption": "рост ВВП за девять месяцев"
+     },
+     "type": "vs",
+     "para": 5,
+     "source": "XVII инвестиционный форум ВТБ «Россия зовет!»"
+    },
+    {
+     "title": "Кто платит за трансформацию рынка",
+     "wins": [
+      {
+       "name": "Государство",
+       "why": "снимает с себя нагрузку по прямым вливаниям"
+      }
+     ],
+     "pays": [
+      {
+       "name": "Собственники бизнеса",
+       "why": "продают акции ради доступа к льготам"
+      },
+      {
+       "name": "Розничные инвесторы",
+       "why": "финансируют капитальные затраты промышленности"
+      }
+     ],
+     "type": "players",
+     "para": 10,
+     "source": ""
+    }
+   ],
+   "v": 11,
+   "r": 6
+  },
+  "en": {
+   "title": "Russian firms face sectoral quotas for stockmarket listings",
+   "subtitle": "The authorities promise subsidies and concessionary loans in exchange for selling shares to retail investors.",
+   "description": "The Russian government is making stockmarket listings a condition for state aid, shifting the burden of industrial financing onto retail investors.",
+   "paragraphs": [
+    "The plenary session of the 17th VTB \"Russia Calling!\" investment forum, held on [1–2 December 2026](https://www.kommersant.ru/doc/9147029) at Moscow's World Trade Centre, marked a fundamental shift in the authorities' approach to corporate capital formation. Behind the usual rhetoric on supporting enterprise and expanding domestic investment venues lies a realignment in how the state interacts with large corporations. The government no longer relies on business's organic appetite for public listings, replacing market logic with direct administrative planning.",
+    "The forum's primary signal was an order to [prepare sectoral plans](https://iz.ru/2211405/2026-12-01/v-rossii-podgotoviat-otraslevye-plany-po-razmeshcheniiu-aktcii-na-fondovom-rynke) for commercial entities to list on the stockmarket. Flotations are no longer solely a matter of individual financial strategy or corporate maturity. Selling stakes to private investors is being turned into a mandatory target for key economic sectors, with compliance monitored by relevant ministries.",
+    "The push to turn the stock exchange into a compulsory development instrument stems from fundamental changes in how liquidity is distributed. As traditional state subsidy mechanisms run up against strict budget constraints, regulators must find alternative sources of finance for enterprises. Instead of loan capital or direct treasury injections, companies are being told to turn to households, whose savings are cast as the new foundation of industry.",
+    "This analysis addresses three main questions arising from this setup. First, which budgetary constraints broke the previous business subsidy model. Second, how the proposed quid pro quo works in practice—handing out benefits and credit strictly in return for going public. And third, whether domestic retail investors can absorb an artificially induced wave of initial public offerings.",
+    "The showcase statistics presented at the forum were intended to project unqualified optimism. Cumulative Russian GDP growth over the past four years will exceed 11%, formally lifting the country to third place among the world's largest economies. This four-year performance is framed as proof of resilience in the face of external pressure and structural challenges. Yet this triumphant backward-looking tally masks a sharp slowdown in the current period.",
+    "The optimistic long-term trend clashes with the flat figures of recent months. In the first nine months of 2026, national GDP rose by just 0.8%, showing that business activity has stalled. The mechanism of rapid expansion, fuelled by previous years' massive fiscal stimulus, has hit physical capacity limits and a shortage of available cash. The abrupt shift from forced growth to fractions of a percentage point indicates that past financial stimulants have lost their potency.",
+    "A second constraint lies in the balance sheet of the treasury itself, which can no longer underwrite industrial expansion. On 30 November the president signed into law the federal budget for 2027–2029, its parameters illustrating the mounting fiscal pressure. Next year state revenues are projected at 43.3trn roubles, against expenditure commitments of [48.8trn roubles](https://www.vedomosti.ru/economics/news/2026/12/01/1417008-putin-u-rossii-luchshii). The resulting cash deficit of 5.5trn roubles leaves minimal room for unrequited transfers to the private sector.",
+    "It is this structural fiscal deficit that is forcing a rewrite of the rules for business. The government recognises that maintaining the previous volume of direct state aid is impossible given this ratio of revenue to expenditure. Large-scale borrowing is also constrained by strict macroeconomic limits. The only remaining option is to redirect corporate demand for capital to where domestic savings still exist: the accounts of retail investors.",
+    "The desire to preserve showcase macroeconomic indicators has led fiscal authorities to artificially curb their own presence in the debt market. According to official estimates, Russia's public debt at the end of 2026 will stand at [under 20% of GDP](https://www.pnp.ru/politics/putin-gosdolg-na-konec-goda-budet-menee-20-vvp.html), presented as [one of the best](https://www.vedomosti.ru/economics/news/2026/12/01/1417008-putin-u-rossii-luchshii) ratios globally. Yet this display comes at a cost: to avoid rising debt-servicing costs amid high interest rates, the Finance Ministry has scaled back its borrowing schedules. In the fourth quarter it decided to [cut domestic borrowing](https://www.vedomosti.ru/economics/news/2026/12/01/1417008-putin-u-rossii-luchshii) via OFZ treasury bonds, abandoning its original plan to raise 2.45trn roubles from the market.",
+    "Foregoing aggressive OFZ borrowing deprives the state of its usual instrument for reallocating resources, shifting the burden of industrial funding directly onto business. The solution has taken the form of a bargain: officials propose linking [priority subsidies](https://www.rbc.ru/politics/01/12/2026/6b0eb9a7d4f132c2e7504eaf) and concessionary credit to an obligation to list on the stock exchange. Regional practice, where access to discounted money has long been tied to going public, has now been [proposed for codification](https://www.rbc.ru/politics/01/12/2026/6b0eb9a7d4f132c2e7504eaf) and expansion to the federal level.",
+    "This arrangement changes the very nature of state support. Rather than directly subsidising capital expenditure from the budget or subsidising commercial bank rates, the government is turning benefits into a reward for diluting ownership. To gain access to cheap loans or state programmes, the owners of factories and technology platforms must sell a portion of their shares to the public. The state thereby steps back from being the economy's primary creditor, shifting capital expenditure commitments onto retail investors while keeping its own debt metrics within safe limits.",
+    "The drive to channel retail capital onto the exchange comes against a distinct global backdrop, explicitly mentioned from the forum podium. A massive race for technological dominance is unfolding worldwide: global investment in artificial intelligence will reach [$2.75trn](https://t.me/markettwits/395495) in 2026, and is set to surpass $4trn by 2027. Yet this global boom is fuelled by massive borrowing against anticipated profits despite the absence of immediate commercial returns, creating risks of a credit bubble.",
+    "Russia's system seeks to insulate itself from such speculative overheating by enforcing strict macroeconomic boundaries. The Finance Ministry plans to keep total public debt below 25% of GDP over the next three years, deliberately sacrificing direct business support to maintain an exemplary balance sheet. As a result, domestic enterprise is caught in a vice: traditional bank borrowing has become prohibitively expensive, while direct state injections are capped by the fiscal ceiling.",
+    "In this context, herding companies onto the stock exchange represents an attempt to build a domestic alternative to global and fiscal sources of capital. Yet whereas on international markets investors consciously take on the risk of pricing future technologies, on the local market retail investors are being used to cover the current operational needs of the real economy. The pursuit of subsidised resources forces issuers to surrender equity just as real economic growth has slowed to fractions of a percentage point.",
+    "A shift to sectoral listing quotas returns capital management to familiar administrative logic, where reporting targets replace market discretion. The state is relinquishing its role as the sole guarantor of industrial development, shifting the weight of long-term investment onto private savings. Industrial firms face a stark choice: accept equity dilution in exchange for concessions, or lose state support during a period of intense cost pressures.",
+    "However, retail market capacity is limited and unlikely to absorb an influx of quota-driven issuers smoothly. With GDP growth at just 0.8% in the first nine months of the year, and retail risk appetite dampened by high deposit rates, private capital will not cover the demands of every sector. Official statements mask an effort to ease the state's own financial load: with next year's budget spending at 48.8trn roubles against revenues of 43.3trn roubles, fiscal resources must be husbanded, shifting investment risks onto private individuals.",
+    "Implementing [sectoral listing plans](https://iz.ru/2211405/2026-12-01/v-rossii-podgotoviat-otraslevye-plany-po-razmeshcheniiu-aktcii-na-fondovom-rynke) also raises the problem of asset quality. Rolling out a framework where [priority subsidy allocation](https://www.rbc.ru/politics/01/12/2026/6b0eb9a7d4f132c2e7504eaf) depends on selling shares distorts incentives. Firms will tap the public market merely to retain access to cheap finance, even if their governance is unfit for public scrutiny. The market risks being flooded with issuers whose viability depends entirely on state props.",
+    "Buyers of these securities assume a specific set of risks. By keeping public debt below 20% of GDP, the state keeps its balance sheet tidy, but this stability is bought by offloading capital costs onto retail investors. Unlike global exchanges inflating bubbles on expectations of future earnings, the domestic market is being forced to finance the immediate funding needs of the real economy in an era of dear money.",
+    "Inside the World Trade Centre, where the \"Russia Calling!\" forum was staged, market-driven capitalisation has ceded ground to administrative liquidity allocation. When selling equity to households becomes a prerequisite for receiving state aid, the exchange ceases to serve as a gauge of corporate value. It turns into another official clearing-house for savings, where the right to state support is paid for in equity dilution."
+   ],
+   "model": "gemini-3.8-flash",
+   "visuals": {
+    "blocks": [
+     {
+      "title": "Sharp slowdown in economic growth",
+      "a": {
+       "label": "",
+       "value": "11%",
+       "caption": "GDP growth over four years"
+      },
+      "b": {
+       "label": "",
+       "value": "0.8%",
+       "caption": "GDP growth over nine months"
+      },
+      "type": "vs",
+      "para": 5,
+      "source": "VTB's 17th \"Russia Calling!\" investment forum"
+     },
+     {
+      "title": "Who pays for market transformation",
+      "wins": [
+       {
+        "name": "State",
+        "why": "relieves itself of the burden of direct injections"
+       }
+      ],
+      "pays": [
+       {
+        "name": "Business owners",
+        "why": "sell shares for access to tax breaks"
+       },
+       {
+        "name": "Retail investors",
+        "why": "finance industrial capital expenditure"
+       }
+      ],
+      "type": "players",
+      "para": 10,
+      "source": ""
+     }
+    ],
+    "place": null
+   },
+   "vis_key": "[[{\"a\": {\"caption\": \"прирост ВВП за четыре года\", \"label\": \"\", \"value\": \"11%\"}, \"b\": {\"caption\": \"рост ВВП за девять месяцев\", \"label\": \"\", \"value\": \"0,8%\"}, \"para\": 5, \"source\": \"XVII инвестиционный форум ВТБ «Россия зовет!»\", \"title\": \"Резкое замедление экономического роста\", \"type\": \"vs\"}, {\"para\": 10, \"pays\": [{\"name\": \"Собственники бизнеса\", \"why\": \"продают акции ради доступа к льготам\"}, {\"name\": \"Розничные инвесторы\", \"why\": \"финансируют капитальные затраты промышленности\"}], \"source\": \"\", \"title\": \"Кто платит за трансформацию рынка\", \"type\": \"players\", \"wins\": [{\"name\": \"Государство\", \"why\": \"снимает с себя нагрузку по прямым вливаниям\"}]}], null]"
+  }
+ },
+ {
   "kind": "position",
   "time_iso": "2026-12-01T13:54:03.289789+03:00",
   "rubric": "",
@@ -12599,9 +12778,9 @@
    "blocks": [],
    "places": [
     {
-     "name": "НАССАУ",
-     "lat": 25.048,
-     "lon": -77.3554,
+     "name": "ГОНКОНГ",
+     "lat": 22.3193,
+     "lon": 114.1694,
      "scale": "country"
     },
     {
