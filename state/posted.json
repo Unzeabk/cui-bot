@@ -1,24 +1,5 @@
 [
  {
-  "time_iso": "2026-11-24T13:55:34.288479+03:00",
-  "time": "24.11 13:55",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "business",
-  "headline": "Круглогодичный Севморпуть не решит дефицит газовозов для НОВАТЭКа",
-  "fly": "Мнение редакции",
-  "final": "",
-  "main_title": "В тарифах появилось напряжение // Норма доходности на инвестиции для сетевых компаний повышена в 1,5 раза",
-  "sources": [
-   "https://www.kommersant.ru/doc/9128452",
-   "https://www.kommersant.ru/doc/9128212",
-   "https://www.kommersant.ru/doc/9128375"
-  ],
-  "message_id": 237,
-  "slot": "2026-11-24 52 10 * * *"
- },
- {
   "time_iso": "2026-11-24T21:02:29.351290+03:00",
   "time": "24.11 21:02",
   "rubric": "position",
@@ -1644,5 +1625,30 @@
   ],
   "message_id": 307,
   "slot": "2026-12-01 52 10 * * *"
+ },
+ {
+  "time_iso": "2026-12-01T15:56:55.721687+03:00",
+  "time": "01.12 15:56",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Метрика-оборотень",
+   "Обменник"
+  ],
+  "topic_key": "economy",
+  "headline": "Российский бизнес поведут на биржу по отраслевой разнарядке",
+  "fly": "Колхоз дело добровольное",
+  "final": "",
+  "main_title": "Путин заявил о росте ВВП России более чем на 11% за четыре года",
+  "sources": [
+   "https://www.vedomosti.ru/economics/news/2026/12/01/1417008-putin-u-rossii-luchshii",
+   "https://www.pnp.ru/politics/putin-gosdolg-na-konec-goda-budet-menee-20-vvp.html",
+   "https://t.me/markettwits/395495",
+   "https://www.kommersant.ru/doc/9147029",
+   "https://iz.ru/2211405/2026-12-01/v-rossii-podgotoviat-otraslevye-plany-po-razmeshcheniiu-aktcii-na-fondovom-rynke",
+   "https://www.rbc.ru/politics/01/12/2026/6b0eb9a7d4f132c2e7504eaf"
+  ],
+  "message_id": 308,
+  "slot": "2026-12-01 22 12 * * *"
  }
 ]
