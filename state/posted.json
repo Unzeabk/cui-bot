@@ -1,23 +1,5 @@
 [
  {
-  "time_iso": "2026-11-25T21:06:12.307497+03:00",
-  "time": "25.11 21:06",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "property",
-  "headline": "Зарубежные активы Лукойла уходят американскому инвестору",
-  "fly": "Смена владельцев",
-  "final": "",
-  "main_title": "Американский миллиардер Тодд Боули подписал сделку о покупке зарубежных активов ЛУКОЙЛа",
-  "sources": [
-   "https://frankmedia.ru/318105",
-   "https://ru.themoscowtimes.com/2026/11/25/eks-sovladelec-londonskogo-chelsi-obyavil-o-podpisanii-soglasheniya-o-a812965"
-  ],
-  "message_id": 250,
-  "slot": "2026-11-25 52 17 * * *"
- },
- {
   "time_iso": "2026-11-26T00:42:37.432645+03:00",
   "time": "26.11 00:42",
   "rubric": "europe",
@@ -1610,5 +1592,29 @@
   ],
   "message_id": 318,
   "slot": "2026-12-02 52 17 * * *"
+ },
+ {
+  "time_iso": "2026-12-03T00:42:30.775473+03:00",
+  "time": "03.12 00:42",
+  "rubric": "china",
+  "form": "вопрос",
+  "layout": "от развязки",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "metallurgi-sertifikatsiya-kitay-investitsii",
+  "headline": "Как китайский металлопрокат столкнулся с новыми правилами Минпромторга",
+  "fly": "Защита по коду",
+  "subhead": "Пекин как раз ужесточил надзор за инвестициями, а российские металлурги потребовали жесткой сертификации",
+  "final": "",
+  "actor": "minpromtorg",
+  "main_title": "Металлурги попросили Минпромторг ввести сертификацию металлоконструкций",
+  "sources": [
+   "https://www.vedomosti.ru/business/articles/2026/12/03/1417539-metallurgi-poprosili-vvesti-sertifikatsiyu",
+   "https://www.kommersant.ru/doc/9147397"
+  ],
+  "message_id": 319,
+  "slot": "2026-12-03 37 21 * * *"
  }
 ]
