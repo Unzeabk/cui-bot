@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-11-25T20:03:29.471978+03:00",
-  "time": "25.11 20:03",
-  "rubric": "newmarkets",
-  "form": "конец явления",
-  "layout": "от цифры",
-  "optics": [
-   "обменник",
-   "предел физики"
-  ],
-  "topic_key": "aramco-shaheen-korea",
-  "headline": "Saudi Aramco запустила нефтехимический гигант ценой в миллиарды",
-  "fly": "Своя игра",
-  "subhead": "Саудовский гигант конвертирует экспорт сырой нефти в азиатские полимеры.",
-  "final": "",
-  "actor": "saudi aramco",
-  "main_title": "Aramco Opens $7 Billion Petrochemical Complex in South Korea",
-  "sources": [
-   "https://oilprice.com/Latest-Energy-News/World-News/Aramco-Opens-7-Billion-Petrochemical-Complex-in-South-Korea.html",
-   "https://www.agbi.com/oil-and-gas/2026/11/aramco-awards-saipem-650m-contracts-to-upgrade-offshore-oilfields/"
-  ],
-  "message_id": 249,
-  "slot": "2026-11-25 37 16 * * *"
- },
- {
   "time_iso": "2026-11-25T21:06:12.307497+03:00",
   "time": "25.11 21:06",
   "rubric": "position",
@@ -1616,5 +1592,23 @@
   ],
   "message_id": 317,
   "slot": "2026-12-02 37 16 * * *"
+ },
+ {
+  "time_iso": "2026-12-02T21:01:02.906402+03:00",
+  "time": "02.12 21:01",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "finance",
+  "headline": "Программе долгосрочных сбережений не хватает защиты от инфляции",
+  "fly": "ПОЗИЦИЯ · Мнение редакции",
+  "final": "",
+  "main_title": "Лазейку для сверхлимитных выплат по ОСАГО закроют",
+  "sources": [
+   "https://www.vedomosti.ru/economics/news/2026/12/02/1417493-programmi-dolgosrochnih-sberezhenii",
+   "https://www.finmarket.ru/main/article/6761234"
+  ],
+  "message_id": 318,
+  "slot": "2026-12-02 52 17 * * *"
  }
 ]
