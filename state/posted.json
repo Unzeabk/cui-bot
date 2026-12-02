@@ -1,95 +1,5 @@
 [
  {
-  "time_iso": "2026-11-25T10:39:47.324770+03:00",
-  "time": "25.11 10:39",
-  "rubric": "postsoviet",
-  "form": "неожиданная география",
-  "layout": "от цифры",
-  "optics": [
-   "лестница власти",
-   "обратный эффект"
-  ],
-  "topic_key": "dop-poshliny-fts-eaes-sud",
-  "headline": "Суд ЕАЭС выступил против повторных пошлин российской таможни",
-  "fly": "Таможня не даёт добро",
-  "subhead": "Казахстанский бизнес добился заключения в Минске, но спор решит только Верховный суд РФ.",
-  "final": "",
-  "actor": "sud eaes",
-  "main_title": "Суд ЕАЭС выступил против повторных пошлин России на товары из «недружественных» стран",
-  "sources": [
-   "https://frankmedia.ru/317827"
-  ],
-  "message_id": 244,
-  "slot": "2026-11-25 37 7 * * *"
- },
- {
-  "time_iso": "2026-11-25T11:31:02.916372+03:00",
-  "time": "25.11 11:31",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Жертвенная бухгалтерия",
-   "Метрика-оборотень"
-  ],
-  "topic_key": "budget",
-  "headline": "Минфин перекладывает защиту бюджета с нефти на вклады",
-  "fly": "Шкала ценностей",
-  "final": "",
-  "main_title": "С 2027 года в России планируется объединить зарплату, доходы по депозитам и инвестиционные доходы в единую прогрессивную шкалу НДФЛ от 13%…",
-  "sources": [
-   "https://t.me/minfin/9532",
-   "https://www.vedomosti.ru/economics/articles/2026/11/25/1415011-regioni-zafiksirovali-profitsit-byudzheta",
-   "https://www.finmarket.ru/main/article/6756615",
-   "https://t.me/russianmacro/23771"
-  ],
-  "message_id": 245,
-  "slot": "2026-11-25 22 8 * * *"
- },
- {
-  "time_iso": "2026-11-25T12:42:12.630791+03:00",
-  "time": "25.11 12:42",
-  "rubric": "china",
-  "form": "чему учит",
-  "layout": "от предмета",
-  "optics": [
-   "спектакль",
-   "предел физики"
-  ],
-  "topic_key": "china-central-asia-energy-contracts",
-  "headline": "Чему завод на Кашагане учит российских экспортеров",
-  "fly": "Слово и дело",
-  "subhead": "Громкая риторика о сближении с Москвой соседствует с перетоком китайского капитала соседям.",
-  "final": "",
-  "actor": "kpk",
-  "main_title": "Отношения Китая с РФ становятся все ближе, нужно продвигать новые векторы — ЦК КПК",
-  "sources": [
-   "https://www.ng.ru/news/851577.html",
-   "https://eurasianet.org/china-secures-another-major-energy-contract-in-central-asia",
-   "https://thebell.io/inertsionnoe-razvitie-tolkaet-rossiyu-kkitayu-tsmakp"
-  ],
-  "message_id": 246,
-  "slot": "2026-11-25 37 9 * * *"
- },
- {
-  "time_iso": "2026-11-25T13:54:05.369541+03:00",
-  "time": "25.11 13:54",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "economy",
-  "headline": "Административные заслоны не спасут топливный рынок от дронов",
-  "fly": "Мнение редакции",
-  "final": "",
-  "main_title": "Главные заявления Путина о рынке топлива, атаках на НПЗ и неизбежном ответе",
-  "sources": [
-   "https://www.vedomosti.ru/politics/articles/2026/11/24/1414888-o-neizbezhnom-otvete",
-   "https://www.dw.com/ru/после-атаки-бпла-в-самарской-области-горят-два-нпз-роснефти/a-80042755?maca=rus-rss-ru-all-1126-rdf",
-   "https://www.themoscowtimes.com/2026/11/25/one-killed-in-samara-region-as-ukraine-strikes-oil-refinery-a94368"
-  ],
-  "message_id": 247,
-  "slot": "2026-11-25 52 10 * * *"
- },
- {
   "time_iso": "2026-11-25T17:14:39.354382+03:00",
   "time": "25.11 17:14",
   "rubric": "usa",
@@ -1684,5 +1594,29 @@
   ],
   "message_id": 315,
   "slot": "2026-12-02 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-02T17:10:16.173268+03:00",
+  "time": "02.12 17:10",
+  "rubric": "postsoviet",
+  "form": "вопрос",
+  "layout": "от цифры",
+  "optics": [
+   "предел физики",
+   "обменник"
+  ],
+  "topic_key": "mvf-uzbekistan-rost-deficit-2026",
+  "headline": "Как восьмипроцентный рост экономики Узбекистана уперся в дефицит бюджета",
+  "fly": "Не покладая рук",
+  "subhead": "МВФ настаивает на жестком ограничении расходов, несмотря на высокие темпы",
+  "final": "",
+  "actor": "imf",
+  "main_title": "МВФ назвал главные риски для экономики Узбекистана",
+  "sources": [
+   "https://kun.uz/ru/news/2026/12/02/mvf-nazval-glavnye-riski-dlya-ekonomiki-uzbekistana-63214",
+   "https://www.gazeta.uz/ru/2026/12/02/imf-uzb-budget/"
+  ],
+  "message_id": 316,
+  "slot": "2026-12-02 7 14 * * *"
  }
 ]
