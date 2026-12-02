@@ -1681,5 +1681,30 @@
   ],
   "message_id": 313,
   "slot": "2026-12-02 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-02T05:14:50.447069+03:00",
+  "time": "02.12 05:14",
+  "rubric": "usa",
+  "form": "странная мелочь",
+  "layout": "от развязки",
+  "optics": [
+   "лестница власти",
+   "спектакль"
+  ],
+  "topic_key": "jensen-huang-congress-testimony",
+  "headline": "Двенадцать часов допроса не помешали росту Nvidia",
+  "fly": "Двенадцать часов на Капитолии",
+  "subhead": "Совет директоров вернул главу компании на пост еще до того, как он ответил в Конгрессе на вопросы о шпионаже",
+  "final": "",
+  "actor": "nvidia",
+  "main_title": "Глава Nvidia Дженсен Хуанг заявил, что не делился чувствительной информацией со своей любовницей Элис Хуанг и не считал ее шпионкой",
+  "sources": [
+   "https://theins.ru/news/300178",
+   "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+   "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+  ],
+  "message_id": 314,
+  "slot": "2026-12-02 7 2 * * *"
  }
 ]
