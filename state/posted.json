@@ -1,55 +1,5 @@
 [
  {
-  "time_iso": "2026-11-26T00:42:37.432645+03:00",
-  "time": "26.11 00:42",
-  "rubric": "europe",
-  "form": "неожиданная география",
-  "layout": "от предмета",
-  "optics": [
-   "теневой двойник",
-   "лестница власти"
-  ],
-  "topic_key": "arest-aktivov-google-france",
-  "headline": "Парижский суд заморозил активы Google по заявлению из Москвы",
-  "fly": "Французский счет",
-  "subhead": "Под удар попали внутренние перечисления французского филиала в Ирландию. Решение парижского суда грозит серии европейских подразделений IT-гиганта банкротством.",
-  "final": "",
-  "actor": "google",
-  "main_title": "Во Франции арестовали активы Google по заявлению России: речь идет о 1,9 миллиарда евро",
-  "sources": [
-   "https://www.e1.ru/text/world/2026/11/25/76790722/",
-   "https://lenta.ru/news/2026/11/26/aktivy-google-vo-frantsii-arestovali-po-isku-rossiyskoy-dochki-kompanii/",
-   "https://www.vedomosti.ru/business/articles/2026/11/25/1415379-arestovali-aktivi-google"
-  ],
-  "message_id": 251,
-  "slot": "2026-11-26 37 21 * * *"
- },
- {
-  "time_iso": "2026-11-26T02:42:05.244290+03:00",
-  "time": "26.11 02:42",
-  "rubric": "russia",
-  "form": "абсурд как явление",
-  "layout": "от цифры",
-  "optics": [
-   "предел физики",
-   "жертвенная бухгалтерия"
-  ],
-  "topic_key": "import-topliva-rossiya-npz",
-  "headline": "Россия начинает импортировать автомобильное топливо из-за рубежа",
-  "fly": "Сапожник без сапог",
-  "subhead": "Переработка нефти внутри страны упала до минимума за два десятилетия.",
-  "final": "",
-  "actor": "minenergo",
-  "main_title": "Переработка нефти в России рухнула до минимума за более чем два десятилетия",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/11/25/pererabotka-nefti-v-rossii-ruhnula-do-minimuma-za-bolee-chem-dva-desyatiletiya-a812972",
-   "https://www.vedomosti.ru/business/articles/2026/11/26/1415423-minenergo-hochet-prodlit-embargo",
-   "https://www.themoscowtimes.com/2026/11/25/russian-official-warns-of-ukrainian-drone-attacks-on-utility-infrastructure-this-a812373"
-  ],
-  "message_id": 252,
-  "slot": "2026-11-26 37 23 * * *"
- },
- {
   "time_iso": "2026-11-26T05:10:30.057360+03:00",
   "time": "26.11 05:10",
   "rubric": "tech",
@@ -1616,5 +1566,29 @@
   ],
   "message_id": 319,
   "slot": "2026-12-03 37 21 * * *"
+ },
+ {
+  "time_iso": "2026-12-03T02:45:18.292834+03:00",
+  "time": "03.12 02:45",
+  "rubric": "sanctions",
+  "form": "сухой тренд",
+  "layout": "от цифры",
+  "optics": [
+   "сдвиг горизонта",
+   "лестница власти"
+  ],
+  "topic_key": "lukoil-ktk-vykup-aktivov-2026",
+  "headline": "Как Лукойл вывел из сделки с американцами миллиардные дивиденды",
+  "fly": "Своя ноша не тянет",
+  "subhead": "Консорциум Тодда Боэли забирает зарубежные заводы и сети, оставляя российской структуре трубу и миллиардную прибыль",
+  "final": "",
+  "actor": "lukoil",
+  "main_title": "Путин разрешил «Лукойлу» выкупить долю в КТК у зарубежной «дочки». Этот пакет соответствовал 10,8 млрд рублей дивидендов за 2025 год",
+  "sources": [
+   "https://theins.ru/news/300213",
+   "https://www.kommersant.ru/doc/9148297"
+  ],
+  "message_id": 320,
+  "slot": "2026-12-03 37 23 * * *"
  }
 ]
