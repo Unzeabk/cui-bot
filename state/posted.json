@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-11-26T17:25:23.547286+03:00",
-  "time": "26.11 17:25",
-  "rubric": "postsoviet",
-  "form": "абсурд как явление",
-  "layout": "от предмета",
-  "optics": [
-   "лестница власти",
-   "обратный эффект"
-  ],
-  "topic_key": "uzbekistan-judicial-reforms-trial",
-  "headline": "Как в Узбекистане судили судей за мягкий приговор",
-  "fly": "Засудить по понятиям",
-  "subhead": "Прокуроры обещали очистить систему, а оставили суды без права на оправдание",
-  "final": "",
-  "actor": "uzbekistan",
-  "main_title": "Uzbekistan’s judicial reforms on trial: Four judges convicted for “unjust decision”",
-  "sources": [
-   "https://eurasianet.org/uzbekistans-judicial-reforms-on-trial-four-judges-convicted-for-unjust-decision"
-  ],
-  "message_id": 258,
-  "slot": "2026-11-26 7 14 * * *"
- },
- {
   "time_iso": "2026-11-26T19:40:19.119863+03:00",
   "time": "26.11 19:40",
   "rubric": "world",
@@ -1598,5 +1575,30 @@
   ],
   "message_id": 325,
   "slot": "2026-12-03 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-03T19:41:39.751018+03:00",
+  "time": "03.12 19:41",
+  "rubric": "newmarkets",
+  "form": "странная мелочь",
+  "layout": "от предмета",
+  "optics": [
+   "теневой двойник",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "iran-russia-rd250-engine-icbm",
+  "headline": "Советский РД-250 изменил военный экспорт в Иран",
+  "fly": "На чужой орбите",
+  "subhead": "Под видом гражданских космических запусков Тегеран осваивает технологии межконтинентальных ракет.",
+  "final": "",
+  "actor": "bne intellinews",
+  "main_title": "WSJ: Russian engineers help Iran master Soviet-era ICBM engine",
+  "sources": [
+   "https://www.intellinews.com/wsj-russian-engineers-help-iran-master-soviet-era-icbm-engine-490753/",
+   "https://theins.ru/news/300239",
+   "https://www.bfm.ru/news/625831"
+  ],
+  "message_id": 326,
+  "slot": "2026-12-03 37 16 * * *"
  }
 ]
