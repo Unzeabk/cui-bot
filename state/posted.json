@@ -1614,5 +1614,29 @@
   ],
   "message_id": 322,
   "slot": "2026-12-03 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-03T10:39:11.043982+03:00",
+  "time": "03.12 10:39",
+  "rubric": "postsoviet",
+  "form": "вопрос",
+  "layout": "от развязки",
+  "optics": [
+   "обменник",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "kazahstan-enpf-chastnye-upravlyayuschie",
+  "headline": "Как казахстанцам разрешили забрать пенсионные накопления из госфонда",
+  "fly": "Своими деньгами",
+  "subhead": "Глава Нацбанка предложил вкладчикам самим решать, кому доверить 28 триллионов тенге.",
+  "final": "",
+  "actor": "enpf",
+  "main_title": "“Не нравится ЕНПФ - переводите“: Сулейменов объяснил, что делать с пенсионными накоплениями",
+  "sources": [
+   "https://tengrinews.kz/money/ne-nravitsya-enpf-perevodite-suleymenov-obyyasnil-delat-614431/",
+   "https://kz.kursiv.media/2026-12-03/svan-tri-iz-shesti-upravlyayushih-pensionnymi-aktivami-predlozhat-kazahstancam-novye-dohodnye-strategii/?utm_source=rss&utm_medium=rss&utm_campaign=svan-tri-iz-shesti-upravlyayushih-pensionnymi-aktivami-predlozhat-kazahstancam-novye-dohodnye-strategii"
+  ],
+  "message_id": 323,
+  "slot": "2026-12-03 37 7 * * *"
  }
 ]
