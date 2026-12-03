@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-11-26T05:10:30.057360+03:00",
-  "time": "26.11 05:10",
-  "rubric": "tech",
-  "form": "сухой тренд",
-  "layout": "от развязки",
-  "optics": [
-   "обратный эффект",
-   "лестница власти"
-  ],
-  "topic_key": "mintsifry-platnyy-analog-github",
-  "headline": "Третья попытка создать суверенный GitHub станет платной",
-  "fly": "Замкнутый код",
-  "subhead": "Минцифры перекладывает расходы на хранение кода на создателей софта",
-  "final": "",
-  "actor": "mintsifry",
-  "main_title": "Минцифры разработало концепцию аналога GitHub. Это уже третья попытка",
-  "sources": [
-   "https://www.fontanka.ru/2026/11/26/76790770/",
-   "https://meduza.io/news/2026/11/25/mintsifry-hochet-sozdat-platnyy-analog-github-dlya-rossiyskogo-softa"
-  ],
-  "message_id": 253,
-  "slot": "2026-11-26 7 2 * * *"
- },
- {
   "time_iso": "2026-11-26T10:42:54.170501+03:00",
   "time": "26.11 10:42",
   "rubric": "property",
@@ -1613,5 +1589,30 @@
   ],
   "message_id": 321,
   "slot": "2026-12-03 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-03T08:42:47.029031+03:00",
+  "time": "03.12 08:42",
+  "rubric": "economy",
+  "form": "сухой тренд",
+  "layout": "от цифры",
+  "optics": [
+   "предел физики",
+   "обменник"
+  ],
+  "topic_key": "prodazhi-avto-noyabr-2026",
+  "headline": "Как ноябрьское падение авторынка затормозило годовой рост",
+  "fly": "Не докрутили гайки",
+  "subhead": "Спрос уперся в отсутствие льготных кредитов и дорогие машины",
+  "final": "",
+  "actor": "autostat",
+  "main_title": "Продажи автомобилей в РФ в ноябре упали на 14,5% — Автостат",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/03/prodazhi-avtomobiley-v-rf-v-noyabre-upali-na-14-5-avtostat-a813493",
+   "https://t.me/markettwits/395791",
+   "https://www.vedomosti.ru/auto/articles/2026/12/03/1417540-prodazhi-novih-legkovih-avtomobilei-upali"
+  ],
+  "message_id": 322,
+  "slot": "2026-12-03 37 5 * * *"
  }
 ]
