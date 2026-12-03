@@ -1,50 +1,5 @@
 [
  {
-  "time_iso": "2026-11-26T10:42:54.170501+03:00",
-  "time": "26.11 10:42",
-  "rubric": "property",
-  "form": "невозможный факт",
-  "layout": "от предмета",
-  "optics": [
-   "лестница власти",
-   "предел физики"
-  ],
-  "topic_key": "shtengelov-kdv-vzyskanie-dolga",
-  "headline": "Суд взыскал миллиарды с создателя Кириешек",
-  "fly": "В долгий ящик",
-  "subhead": "Бывшие структуры холдинга потребовали признать недействительными договоры займа и вернуть долги",
-  "final": "",
-  "actor": "kdvk",
-  "main_title": "Суд в Томске взыскал 5,4 миллиарда рублей с бывшего владельца «Кириешек» Дениса Штенгелова. Год назад его объявили «экстремистом»",
-  "sources": [
-   "https://meduza.io/news/2026/11/26/sud-v-tomske-vzyskal-5-4-milliarda-rubley-s-byvshego-vladeltsa-kirieshek-denisa-shtengelova-god-nazad-ego-ob-yavili-ekstremistom"
-  ],
-  "message_id": 254,
-  "slot": "2026-11-26 37 7 * * *"
- },
- {
-  "time_iso": "2026-11-26T11:53:22.263294+03:00",
-  "time": "26.11 11:53",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Предел физики",
-   "Лестница власти"
-  ],
-  "topic_key": "business",
-  "headline": "Частная экосистема Т-банка упёрлась в качество государственных данных",
-  "fly": "Купить-то он купит",
-  "final": "",
-  "main_title": "«Т-технологии» направили «Циану» оферту на выкуп до 100% акций",
-  "sources": [
-   "https://www.rbc.ru/economics/02/07/2026/6a4562479a794704df989529",
-   "https://www.vedomosti.ru/finance/articles/2026/11/25/1415387-t-bank-poprosil-dlya-mfo",
-   "https://www.vedomosti.ru/investments/articles/2026/11/24/1414850-t-tehnologii-tsianu-ofertu"
-  ],
-  "message_id": 255,
-  "slot": "2026-11-26 22 8 * * *"
- },
- {
   "time_iso": "2026-11-26T12:46:38.553715+03:00",
   "time": "26.11 12:46",
   "rubric": "finance",
@@ -1638,5 +1593,29 @@
   ],
   "message_id": 323,
   "slot": "2026-12-03 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-03T12:39:13.550118+03:00",
+  "time": "03.12 12:39",
+  "rubric": "sanctions",
+  "form": "сухой тренд",
+  "layout": "от предмета",
+  "optics": [
+   "лестница власти",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "nis-ofac-licence-december-2026",
+  "headline": "Сербская NIS ищет спасение у регуляторов США",
+  "fly": "Сердце Балкан",
+  "subhead": "Венгерская MOL уже готовит сделку по выкупу доли «Газпром нефти»",
+  "final": "",
+  "actor": "nis",
+  "main_title": "NIS запросила у Минфина США продление лицензии после 11 декабря",
+  "sources": [
+   "https://tass.ru/ekonomika/28380243",
+   "https://www.interfax.ru/world/1133124"
+  ],
+  "message_id": 324,
+  "slot": "2026-12-03 37 9 * * *"
  }
 ]
