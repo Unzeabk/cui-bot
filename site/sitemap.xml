@@ -9,7 +9,7 @@
 <url><loc>https://cuibono.press/r/budget</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://cuibono.press/r/property</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://cuibono.press/r/finance</loc><lastmod>2026-12-01</lastmod></url>
-<url><loc>https://cuibono.press/r/economy</loc><lastmod>2026-11-25</lastmod></url>
+<url><loc>https://cuibono.press/r/economy</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/r/business</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://cuibono.press/r/sanctions</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/r/labour</loc><lastmod>2026-12-01</lastmod></url>
@@ -27,9 +27,10 @@
 <url><loc>https://cuibono.press/r/culture</loc><lastmod>2026-11-07</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-12</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-11</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://cuibono.press/t/rossiya</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://cuibono.press/t/klyuchevaya-stavka</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/t/ssha</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/t/pentagon</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://cuibono.press/t/rossiya</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/t/lukoyl</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/t/vladimir-putin</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/t/minpromtorg</loc><lastmod>2026-12-03</lastmod></url>
@@ -46,7 +47,6 @@
 <url><loc>https://cuibono.press/t/bank-rossii</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://cuibono.press/t/kazakhstan</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://cuibono.press/t/vtb</loc><lastmod>2026-12-01</lastmod></url>
-<url><loc>https://cuibono.press/t/klyuchevaya-stavka</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://cuibono.press/t/fns</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://cuibono.press/t/sberbank</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://cuibono.press/t/rosneft</loc><lastmod>2026-12-01</lastmod></url>
@@ -82,6 +82,7 @@
 <url><loc>https://cuibono.press/t/binance</loc><lastmod>2026-11-09</lastmod></url>
 <url><loc>https://cuibono.press/t/benzin</loc><lastmod>2026-11-09</lastmod></url>
 <url><loc>https://cuibono.press/t/nizhegorodskaya-oblast</loc><lastmod>2026-11-02</lastmod></url>
+<url><loc>https://cuibono.press/p/2026-12-03-prodazhi-avto-noyabr-2026</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-12-03-usa-poland-military-base-cost-2026</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-12-03-lukoil-ktk-vykup-aktivov-2026</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-12-03-metallurgi-sertifikatsiya-kitay-investitsii</loc><lastmod>2026-12-03</lastmod></url>
@@ -280,7 +281,7 @@
 <url><loc>https://cuibono.press/p/2026-11-01-nedelya-2026-44</loc><lastmod>2026-11-01</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-11-01-bankrotstvo-alta-banka-v-serbii</loc><lastmod>2026-11-01</lastmod></url>
 <url><loc>https://cuibono.press/about</loc></url>
-<url><loc>https://cuibono.press/data/klyuchevaya-stavka</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://cuibono.press/data/klyuchevaya-stavka</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/data/kurs-dollara</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/data/kurs-evro</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/data/kurs-yuanya</loc><lastmod>2026-12-03</lastmod></url>
