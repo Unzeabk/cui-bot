@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-11-27T00:40:41.565081+03:00",
-  "time": "27.11 00:40",
-  "rubric": "labour",
-  "form": "сухой тренд",
-  "layout": "от предмета",
-  "optics": [
-   "предел физики",
-   "лестница власти"
-  ],
-  "topic_key": "alabuga-kadry-udmurtia",
-  "headline": "Как ОЭЗ Алабуга опустошила сельские районы Удмуртии",
-  "fly": "Кадры решают всё",
-  "subhead": "Средняя зарплата в Елабуге достигла 209 тыс. рублей против 81,6 тыс. в соседней республике",
-  "final": "",
-  "actor": "alabuoga",
-  "main_title": "Куда уходят кадры // Депутат Госсовета Удмуртии заявил, что ОЭЗ «Алабуга» высасывает трудовые резервы республики",
-  "sources": [
-   "https://www.kommersant.ru/doc/9130513",
-   "https://www.finmarket.ru/main/article/6757181"
-  ],
-  "message_id": 261,
-  "slot": "2026-11-27 37 21 * * *"
- },
- {
   "time_iso": "2026-11-27T02:43:55.657970+03:00",
   "time": "27.11 02:43",
   "rubric": "postsoviet",
@@ -1600,5 +1576,31 @@
   ],
   "message_id": 328,
   "slot": "2026-12-04 37 21 * * *"
+ },
+ {
+  "time_iso": "2026-12-04T02:40:39.772741+03:00",
+  "time": "04.12 02:40",
+  "rubric": "finance",
+  "form": "вопрос",
+  "layout": "от цифры",
+  "optics": [
+   "пузырь веры",
+   "предел физики"
+  ],
+  "topic_key": "bitkoin-upal-kvantovaya-ugroza-ai",
+  "headline": "Как предупреждение ИИ-гигантов обрушило рынок криптовалют",
+  "fly": "Взломать систему",
+  "subhead": "Министр финансов назвал рубль единственной нужной валютой внутри страны",
+  "final": "",
+  "actor": "nsa",
+  "main_title": "Квантовый скачок // Курс биткойна обновил многомесячный минимум из-за угрозы взлома криптозащиты",
+  "sources": [
+   "https://www.kommersant.ru/doc/9149288",
+   "https://theins.ru/news/300244",
+   "https://t.me/thebell_io/40123",
+   "https://thebell.io/bigtekhi-ipravitelstvo-ssha-prizvali-srochno-obnovit-kriptozashchitu"
+  ],
+  "message_id": 329,
+  "slot": "2026-12-04 37 23 * * *"
  }
 ]
