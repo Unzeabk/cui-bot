@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-11-27T17:11:35.594421+03:00",
-  "time": "27.11 17:11",
-  "rubric": "defense",
-  "form": "конец явления",
-  "layout": "от предмета",
-  "optics": [
-   "жертвенная бухгалтерия",
-   "лестница власти"
-  ],
-  "topic_key": "dempfer-akcizy-neftepererabotka-2026",
-  "headline": "Государство урезает доходы нефтепереработки ради бюджета",
-  "fly": "Сухой бак",
-  "subhead": "Сокращение демпфера снизит EBITDA от продаж топлива до 22% к 2029 году",
-  "final": "",
-  "actor": "minfin",
-  "main_title": "Из топлива сливается маржа // Доходность нефтепереработки в 2027–2029 годах может сократиться",
-  "sources": [
-   "https://www.kommersant.ru/doc/9131960",
-   "https://www.finmarket.ru/main/article/6758158"
-  ],
-  "message_id": 269,
-  "slot": "2026-11-27 7 14 * * *"
- },
- {
   "time_iso": "2026-11-27T19:44:37.351815+03:00",
   "time": "27.11 19:44",
   "rubric": "sanctions",
@@ -1589,5 +1565,31 @@
   ],
   "message_id": 335,
   "slot": "2026-12-04 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-04T19:40:46.350298+03:00",
+  "time": "04.12 19:40",
+  "rubric": "business",
+  "form": "портрет",
+  "layout": "от развязки",
+  "optics": [
+   "пузырь веры",
+   "теневой двойник"
+  ],
+  "topic_key": "sec-freedom-holding-turlov-2026",
+  "headline": "Тимур Турлов построил биржевую империю на несуществующих акциях",
+  "fly": "Нарисуем — будем жить",
+  "subhead": "Рынок сразу списал $3 млрд капитализации брокера, хотя его основатель назвал иск «глупостью»",
+  "final": "",
+  "actor": "freedom holding",
+  "main_title": "SEC обвинила Freedom Holding и Тимура Турлова в мошенничестве",
+  "sources": [
+   "https://frankmedia.ru/319756",
+   "https://thebell.io/sec-obvinila-freedom-holding-timura-turlova-v-moshennichestve-aktsii-brokera-do-otkrytiya-torgov-padali-bolshe-chem-vdvoe",
+   "https://t.me/banksta/106882",
+   "https://t.me/markettwits/396027"
+  ],
+  "message_id": 336,
+  "slot": "2026-12-04 37 16 * * *"
  }
 ]
