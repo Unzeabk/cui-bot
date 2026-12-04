@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-11-27T05:15:01.105951+03:00",
-  "time": "27.11 05:15",
-  "rubric": "europe",
-  "form": "странная мелочь",
-  "layout": "от предмета",
-  "optics": [
-   "жертвенная бухгалтерия",
-   "предел физики"
-  ],
-  "topic_key": "sammit-es-sefiletniy-budget-merz",
-  "headline": "Канцлер ФРГ блокирует семилетний бюджет ЕС",
-  "fly": "Немецкая бережливость",
-  "subhead": "Главный донор союза отказывается финансировать общие расходы без гарантии скидок",
-  "final": "",
-  "actor": "antonio costa",
-  "main_title": "Кошта: 24 страны ЕС поддержали выделение кредита Украине на €45 млрд",
-  "sources": [
-   "https://www.kommersant.ru/doc/9131841",
-   "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
-   "https://www.ft.com/content/00e41702-b11f-4a28-9233-16ce4cff99c7?syn-25a6b1a6=1",
-   "https://www.dw.com/ru/саммит-ес-по-семилетнему-бюджету-досрочно-завершился-без-соглашения/a-80070138?maca=rus-rss-ru-all-1126-rdf"
-  ],
-  "message_id": 263,
-  "slot": "2026-11-27 7 2 * * *"
- },
- {
   "time_iso": "2026-11-27T08:44:13.518818+03:00",
   "time": "27.11 08:44",
   "rubric": "tech",
@@ -1605,5 +1579,30 @@
   ],
   "message_id": 330,
   "slot": "2026-12-04 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-04T08:42:40.686904+03:00",
+  "time": "04.12 08:42",
+  "rubric": "newmarkets",
+  "form": "неожиданная география",
+  "layout": "от цифры",
+  "optics": [
+   "обратный эффект",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "rbi-rate-hike-india-2026",
+  "headline": "Центробанк Индии поднял ставку вдвое сильнее прогнозов рынка",
+  "fly": "Погасить скорость",
+  "subhead": "При росте ВВП почти на 8% инфляция держится выше целевой планки регулятора.",
+  "final": "",
+  "actor": "rbi",
+  "main_title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+  "sources": [
+   "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+   "https://www.bloomberg.com/news/articles/2026-12-04/indian-bonds-drop-as-rbi-surprises-with-50-basis-point-rate-hike",
+   "https://www.bloomberg.com/news/articles/2026-12-04/india-s-rbi-delivers-bigger-than-forecast-half-point-hike"
+  ],
+  "message_id": 331,
+  "slot": "2026-12-04 37 5 * * *"
  }
 ]
