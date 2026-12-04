@@ -1,50 +1,5 @@
 [
  {
-  "time_iso": "2026-11-27T19:44:37.351815+03:00",
-  "time": "27.11 19:44",
-  "rubric": "sanctions",
-  "form": "сухой тренд",
-  "layout": "от цифры",
-  "optics": [
-   "обменник",
-   "предел физики"
-  ],
-  "topic_key": "latvia-russia-grain-transit-restrictions-2026",
-  "headline": "Как Латвия тормозит транзит российского зерна под видом проверок",
-  "fly": "Зерно и дроны",
-  "subhead": "Рига ищет юридический способ закрыть коридор для продовольствия, пока флот НАТО отрабатывает досмотр судов.",
-  "final": "",
-  "actor": "mid rf",
-  "main_title": "Russia Accuses Latvia of Obstructing Grain Transit, Aiding Ukrainian Drone Attacks",
-  "sources": [
-   "https://www.themoscowtimes.com/2026/11/27/russia-accuses-latvia-of-obstructing-grain-transit-aiding-ukrainian-drone-a812399",
-   "https://www.interfax.ru/russia/1131934",
-   "https://www.interfax.ru/russia/1131931"
-  ],
-  "message_id": 270,
-  "slot": "2026-11-27 37 16 * * *"
- },
- {
-  "time_iso": "2026-11-27T21:00:26.558094+03:00",
-  "time": "27.11 21:00",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "regulation",
-  "headline": "Рассрочка по налогам не защитит бизнес от уголовных преследований",
-  "fly": "ПОЗИЦИЯ · Мнение редакции",
-  "final": "",
-  "main_title": "Отсрочка по делу // Реструктуризация налогового долга приостановит передачу материалов следователю",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/11/27/minyust-nachnet-iskat-otpraviteley-perevodov-inoagentam-a813154",
-   "https://frankmedia.ru/318556",
-   "https://www.kommersant.ru/doc/9131664",
-   "https://www.kommersant.ru/doc/9144571"
-  ],
-  "message_id": 271,
-  "slot": "2026-11-27 52 17 * * *"
- },
- {
   "time_iso": "2026-11-27T22:16:21.000964+03:00",
   "time": "27.11 22:16",
   "rubric": "settlements",
@@ -1591,5 +1546,29 @@
   ],
   "message_id": 336,
   "slot": "2026-12-04 37 16 * * *"
+ },
+ {
+  "time_iso": "2026-12-04T22:11:50.339684+03:00",
+  "time": "04.12 22:11",
+  "rubric": "sanctions",
+  "form": "абсурд как явление",
+  "layout": "от предмета",
+  "optics": [
+   "обратный эффект",
+   "теневой двойник"
+  ],
+  "topic_key": "tenevoy-flot-rossiyskiy-reestr-2026",
+  "headline": "Теневой флот меняет удобные флаги на российский реестр",
+  "fly": "Без лишних приборов",
+  "subhead": "Власти освободили регистрируемые суда от ГЛОНАСС и лицензий на перевозку опасных грузов.",
+  "final": "",
+  "actor": "mintrans",
+  "main_title": "Путин упростил процедуру перерегистрации судов под флаг России. Суда «теневого флота» десятками меняют регистрацию из-за санкций",
+  "sources": [
+   "https://theins.ru/news/300282",
+   "https://www.vedomosti.ru/economics/news/2026/12/03/1417666-umenshit-obem"
+  ],
+  "message_id": 337,
+  "slot": "2026-12-04 7 19 * * *"
  }
 ]
