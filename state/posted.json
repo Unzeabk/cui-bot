@@ -1,47 +1,5 @@
 [
  {
-  "time_iso": "2026-11-27T12:43:44.976622+03:00",
-  "time": "27.11 12:43",
-  "rubric": "china",
-  "form": "вопрос",
-  "layout": "от цифры",
-  "optics": [
-   "обменник",
-   "предел физики"
-  ],
-  "topic_key": "pdd-holdings-q3-2026",
-  "headline": "Почему у владельца Temu упали комиссии при росте выручки?",
-  "fly": "Дешёвый трюк",
-  "subhead": "Гигант дешёвых покупок упёрся в предел уступок продавцам.",
-  "final": "",
-  "actor": "pdd holdings",
-  "main_title": "Владелец популярных у казахстанцев Pinduoduo и Temu не смог увеличить выручку",
-  "sources": [
-   "https://kz.kursiv.media/2026-11-27/svan-vladelec-populyarnyh-u-kazahstancev-marketplejsov-pinduoduo-i-temu-ne-smog-uvelichit-pribyl/?utm_source=rss&utm_medium=rss&utm_campaign=svan-vladelec-populyarnyh-u-kazahstancev-marketplejsov-pinduoduo-i-temu-ne-smog-uvelichit-pribyl",
-   "https://www.bloomberg.com/news/articles/2026-11-27/china-bank-bond-spreads-head-for-biggest-jump-in-over-two-years",
-   "https://t.me/russianmacro/23786"
-  ],
-  "message_id": 267,
-  "slot": "2026-11-27 37 9 * * *"
- },
- {
-  "time_iso": "2026-11-27T14:00:02.689829+03:00",
-  "time": "27.11 14:00",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "finance",
-  "headline": "Банкротство «ЕвроТранса» заставит инвесторов платить за ошибки эмитента",
-  "fly": "Без гарантии возврата средств",
-  "final": "",
-  "main_title": "Минэк задумал вывести банкротство из стадии «между реанимацией и моргом»",
-  "sources": [
-   "https://www.rbc.ru/politics/12/11/2026/6af5ac3b1a7e32cb3dcd84e7"
-  ],
-  "message_id": 268,
-  "slot": "2026-11-27 52 10 * * *"
- },
- {
   "time_iso": "2026-11-27T17:11:35.594421+03:00",
   "time": "27.11 17:11",
   "rubric": "defense",
@@ -1607,5 +1565,29 @@
   ],
   "message_id": 334,
   "slot": "2026-12-04 37 9 * * *"
+ },
+ {
+  "time_iso": "2026-12-04T17:12:31.087688+03:00",
+  "time": "04.12 17:12",
+  "rubric": "world",
+  "form": "сухой тренд",
+  "layout": "от цифры",
+  "optics": [
+   "предел физики",
+   "разумные по одному"
+  ],
+  "topic_key": "urals-discount-us-oil-production",
+  "headline": "Рекордная добыча в США перевесила ракетные удары по танкерам",
+  "fly": "Нарушенный баланс",
+  "subhead": "Скидка на российскую Urals выросла до 26%, несмотря на падение экспорта из Персидского залива",
+  "final": "",
+  "actor": "mmi",
+  "main_title": "‼️🔥ЦЕНА URALS В НОЯБРЕ РУХНУЛА НА 30%, А ДИСКОНТ К BRENT РАСШИРИЛСЯ ДО 26%",
+  "sources": [
+   "https://t.me/russianmacro/23820",
+   "https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html"
+  ],
+  "message_id": 335,
+  "slot": "2026-12-04 7 14 * * *"
  }
 ]
