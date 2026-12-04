@@ -1,5 +1,68 @@
 [
  {
+  "kind": "note",
+  "time_iso": "2026-12-04T12:42:25.675375+03:00",
+  "rubric": "regulation",
+  "fly": "В эфире пауза",
+  "headline": "Плата за радиочастоты для операторов вырастет в 2,7 раза",
+  "subhead": "Минцифры рассчитывает стимулировать 5G скидками, но операторы предупреждают о сокращении инвестиций.",
+  "paragraphs": [
+   "Минцифры предложило с 2027 года ежегодно повышать плату операторов связи за использование радиочастот. К 2031 году базовая ставка за мегагерц спектра вырастет с нынешних 264 тысяч до 700,3 тысячи рублей.",
+   "В 2024 году совокупные расходы операторов на частоты составили 30 млрд рублей. По оценкам экспертов, после пяти этапов индексации сумма выплат увеличится до [95 млрд рублей](https://novayagazeta.eu/articles/2026/12/04/mintsifry-predlozhilo-povysit-platu-za-chastoty-dlia-operatorov-sviazi-v-27-raza-za-piat-let-eto-privedet-k-rostu-tarifov-news). Чиновники объясняют решение накопленной и прогнозной инфляцией.",
+   "Одновременно ведомство предлагает скидки компаниям, которые внедряют российские базовые станции 5G. Размер льготы будет зависеть от доли отечественного оборудования в сетях.",
+   "Участники рынка предупреждают о рисках для отрасли. Дополнительные расходы на частоты могут заставить операторов сократить инвестиции в развитие сетей в малонаселенных районах и поднять тарифы для абонентов."
+  ],
+  "final": "",
+  "topic_key": "povyshenie-platy-za-chastoty-mintsifry-2026",
+  "message_id": 334,
+  "cover": "cover-20261204-1242.jpg",
+  "telegraph": "",
+  "place": {
+   "name": "Москва",
+   "lat": 55.75,
+   "lon": 37.62,
+   "scale": "country"
+  },
+  "seo_title": "Минцифры поднимет плату операторов за радиочастоты в 2,7 раза к 2031 году",
+  "seo_description": "Минцифры предложило с 2027 по 2031 год увеличить плату за радиочастоты для операторов связи с 264 тыс. до 700,3 тыс. рублей, доведя расходы до 95 млрд рублей.",
+  "entities": [
+   {
+    "name": "Минцифры",
+    "type": "org"
+   },
+   {
+    "name": "радиочастоты",
+    "type": "instrument"
+   },
+   {
+    "name": "5G",
+    "type": "topic"
+   }
+  ],
+  "visuals": {
+   "blocks": [
+    {
+     "title": "Рост базовой ставки за спектр",
+     "a": {
+      "label": "Текущая",
+      "value": "264 тыс. рублей",
+      "caption": "базовая ставка за мегагерц"
+     },
+     "b": {
+      "label": "2031 год",
+      "value": "700,3 тыс. рублей",
+      "caption": "базовая ставка за мегагерц"
+     },
+     "type": "before_after",
+     "para": 0,
+     "source": "Минцифры"
+    }
+   ],
+   "v": 11,
+   "r": 6
+  }
+ },
+ {
   "kind": "analysis",
   "time_iso": "2026-12-04T11:30:51.514221+03:00",
   "rubric": "",
@@ -165,7 +228,95 @@
     "The systemic outcome of this arrangement is the transfer of liquidity risk from private and state-owned banks to the central bank's balance sheet. By replacing short-term Treasury deposits with longer-term central bank funding, major lenders lock in margins and insulate their balance sheets from cash mismatches. The regulator's claim that the pre-New Year auctions are exceptional offers the market a veneer of control. Yet a convenient precedent has been set: if demand for sovereign debt flags again, the central bank will have to reopen its collateral window.",
     "Ultimately, the auctions announced for 7 December 2026 and 11 January 2027 look like temporary measures only on paper. The year-end surge in budget flows is inevitably followed by new planned spending in early 2027. The Treasury continues to withdraw liquidity from the market, forcing credit institutions to pledge bonds with the central bank at floating rates. An instrument introduced to bridge temporary cash-flow gaps threatens to become a permanent mechanism for funding government debt."
    ],
-   "model": "gemini-3.6-flash"
+   "model": "gemini-3.6-flash",
+   "visuals": {
+    "blocks": [
+     {
+      "type": "chart",
+      "kind": "line",
+      "para": 1,
+      "title": "Central bank policy rate over the year",
+      "unit": "% per annum, end of month",
+      "points": [
+       [
+        "Jan",
+        16.0
+       ],
+       [
+        "Feb",
+        15.5
+       ],
+       [
+        "Mar",
+        15.0
+       ],
+       [
+        "Apr",
+        14.5
+       ],
+       [
+        "May",
+        14.5
+       ],
+       [
+        "Jun",
+        14.25
+       ],
+       [
+        "Jul",
+        14.0
+       ],
+       [
+        "Aug",
+        14.0
+       ],
+       [
+        "Sep",
+        14.0
+       ],
+       [
+        "Oct",
+        14.0
+       ],
+       [
+        "Nov",
+        14.0
+       ],
+       [
+        "Dec",
+        14.0
+       ]
+      ],
+      "highlight": 11,
+      "source": "Bank of Russia",
+      "context": true
+     },
+     {
+      "title": "Growth in banks' debt to the central bank",
+      "a": {
+       "label": "",
+       "value": "4-fold",
+       "caption": "growth in net debt"
+      },
+      "b": {
+       "label": "",
+       "value": "₽8trn",
+       "caption": "total gross claims"
+      },
+      "type": "before_after",
+      "para": 4,
+      "source": "Bank of Russia"
+     },
+     {
+      "quote": "the commercial banking system is no longer able to absorb record paper sovereign debt without direct leverage from the emission centre",
+      "type": "pull",
+      "para": 11,
+      "source": ""
+     }
+    ],
+    "place": null
+   },
+   "vis_key": "[[{\"context\": true, \"highlight\": 11, \"kind\": \"line\", \"para\": 1, \"points\": [[\"янв\", 16.0], [\"фев\", 15.5], [\"мар\", 15.0], [\"апр\", 14.5], [\"май\", 14.5], [\"июн\", 14.25], [\"июл\", 14.0], [\"авг\", 14.0], [\"сен\", 14.0], [\"окт\", 14.0], [\"ноя\", 14.0], [\"дек\", 14.0]], \"source\": \"Банк России\", \"title\": \"Ключевая ставка ЦБ за год\", \"type\": \"chart\", \"unit\": \"% годовых, на конец месяца\"}, {\"a\": {\"caption\": \"рост чистой задолженности\", \"label\": \"\", \"value\": \"4 раза\"}, \"b\": {\"caption\": \"общий объем валовых требований\", \"label\": \"\", \"value\": \"8 трлн рублей\"}, \"para\": 4, \"source\": \"Банк России\", \"title\": \"Рост задолженности банков перед ЦБ\", \"type\": \"before_after\"}, {\"para\": 11, \"quote\": \"коммерческая банковская система больше не способна переваривать рекордный бумажный госдолг без прямого плеча от эмиссионного центра\", \"source\": \"\", \"type\": \"pull\"}], null]"
   }
  },
  {
@@ -14502,37 +14653,37 @@
    "blocks": [],
    "places": [
     {
-     "name": "GEORGE TOWN",
-     "lat": 19.3133,
-     "lon": -81.2546,
+     "name": "НАССАУ",
+     "lat": 25.048,
+     "lon": -77.3554,
      "scale": "country"
     },
     {
-     "name": "BELGRADE",
+     "name": "БЕЛГРАД",
      "lat": 44.7866,
      "lon": 20.4489,
      "scale": "country"
     },
     {
-     "name": "NIZHNY NOVGOROD",
+     "name": "НИЖНИЙ НОВГОРОД",
      "lat": 56.2965,
      "lon": 43.9361,
      "scale": "country"
     },
     {
-     "name": "MOSCOW",
+     "name": "МОСКВА",
      "lat": 55.7558,
      "lon": 37.6173,
      "scale": "country"
     },
     {
-     "name": "TASHKENT",
+     "name": "ТАШКЕНТ",
      "lat": 41.2995,
      "lon": 69.2401,
      "scale": "country"
     },
     {
-     "name": "ANKARA",
+     "name": "АНКАРА",
      "lat": 39.9334,
      "lon": 32.8597,
      "scale": "country"
