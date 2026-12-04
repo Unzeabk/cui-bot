@@ -1580,5 +1580,28 @@
   ],
   "message_id": 332,
   "slot": "2026-12-04 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-04T11:30:52.771376+03:00",
+  "time": "04.12 11:30",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Жертвенная бухгалтерия",
+   "Теневой двойник"
+  ],
+  "topic_key": "finance",
+  "headline": "Сбербанк закладывает государственные облигации в Центробанк за триллионы",
+  "fly": "Рука руку моет",
+  "final": "",
+  "main_title": "ЦБ впервые с марта 2025 года проведет месячные аукционы репо",
+  "sources": [
+   "https://www.interfax.ru/business/1133343",
+   "https://www.vedomosti.ru/finance/articles/2026/12/03/1417515-tsb-provedet-mesyachnie-auktsioni-repo",
+   "https://www.cbr.ru/press/PR/?file=639318226199861438DKP.htm",
+   "https://www.vedomosti.ru/finance/articles/2026/12/03/1417511-sberbank-predyavlyaet-spros-na-refinansirovanie"
+  ],
+  "message_id": 333,
+  "slot": "2026-12-04 22 8 * * *"
  }
 ]
