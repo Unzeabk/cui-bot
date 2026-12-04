@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-11-28T00:43:29.224338+03:00",
-  "time": "28.11 00:43",
-  "rubric": "postsoviet",
-  "form": "конец явления",
-  "layout": "от предмета",
-  "optics": [
-   "обратный эффект",
-   "разумные по одному"
-  ],
-  "topic_key": "belarus-spotify-blocking-vat",
-  "headline": "Беларусь блокирует Spotify за невыплаченный НДС",
-  "fly": "Налог на музу",
-  "subhead": "Бюджет останется и без налоговых поступлений, и без легального стриминга",
-  "final": "",
-  "actor": "spotify",
-  "main_title": "В Беларуси заблокируют Spotify. Власти заявили, что компания не выплатила долги по налогам",
-  "sources": [
-   "https://meduza.io/news/2026/11/27/v-belarusi-zablokiruyut-spotify-vlasti-zayavili-chto-kompaniya-ne-vyplatila-dolgi-po-nalogam",
-   "https://theins.ru/news/300086"
-  ],
-  "message_id": 273,
-  "slot": "2026-11-28 37 21 * * *"
- },
- {
   "time_iso": "2026-11-28T02:40:10.223651+03:00",
   "time": "28.11 02:40",
   "rubric": "regulation",
@@ -1570,5 +1546,29 @@
   ],
   "message_id": 338,
   "slot": "2026-12-05 37 21 * * *"
+ },
+ {
+  "time_iso": "2026-12-05T02:41:53.928528+03:00",
+  "time": "05.12 02:41",
+  "rubric": "tech",
+  "form": "сухой тренд",
+  "layout": "от цифры",
+  "optics": [
+   "пузырь веры",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "openai-vyruchka-plany-2026",
+  "headline": "Выручка OpenAI застряла перед гигантскими выплатами поставщикам",
+  "fly": "Мнимые величины",
+  "subhead": "Обязательства по аренде мощностей в пятнадцать раз превышают годовой доход.",
+  "final": "",
+  "actor": "openai",
+  "main_title": "OpenAI два месяца не может нарастить выручку и отстает от собственного плана почти на 20%",
+  "sources": [
+   "https://thebell.io/openai-dva-mesyatsa-ne-mozhet-narastit-vyruchku-i-otstaet-ot-sobstvennogo-plana-pochti-na-20",
+   "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1"
+  ],
+  "message_id": 339,
+  "slot": "2026-12-05 37 23 * * *"
  }
 ]
