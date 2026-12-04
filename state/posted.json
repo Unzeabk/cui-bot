@@ -1,53 +1,5 @@
 [
  {
-  "time_iso": "2026-11-27T08:44:13.518818+03:00",
-  "time": "27.11 08:44",
-  "rubric": "tech",
-  "form": "чему учит",
-  "layout": "от развязки",
-  "optics": [
-   "обратный эффект",
-   "теневой двойник"
-  ],
-  "topic_key": "t-bank-ibeta-biometrics",
-  "headline": "Защиту от дипфейков приходится учить по стандартам США",
-  "fly": "Чужим аршином",
-  "subhead": "Собственных тестовых наборов с трехмерными масками в России нет, а делать их с нуля слишком дорого.",
-  "final": "",
-  "actor": "t-bank",
-  "main_title": "Крупный российский банк готовит покупку биометрических датасетов в американских форматах, чтобы отразить новую угрозу",
-  "sources": [
-   "https://www.cnews.ru/news/top/2026-11-26_t-bank_dopustil_pokupku"
-  ],
-  "message_id": 264,
-  "slot": "2026-11-27 37 5 * * *"
- },
- {
-  "time_iso": "2026-11-27T10:40:46.604054+03:00",
-  "time": "27.11 10:40",
-  "rubric": "regulation",
-  "form": "сухой тренд",
-  "layout": "от предмета",
-  "optics": [
-   "слепое пятно",
-   "предел физики"
-  ],
-  "topic_key": "fsb-perechen-vpk-detali",
-  "headline": "Сбор данных о зарубежных деталях оружия стал риском",
-  "fly": "Без лишних глаз",
-  "subhead": "Под угрозу статуса иноагента и уголовных дел попали данные о сером импорте компонентов ВПК и счетах оборонщиков",
-  "final": "",
-  "actor": "fsb",
-  "main_title": "ФСБ объявила угрозой безопасности России сбор данных о вербовке заключенных, тюремщиках украинских пленных, иностранных комплектующих ВПК",
-  "sources": [
-   "https://t.me/agentstvonews/18449",
-   "https://novayagazeta.eu/articles/2026/11/27/fsb-rasshirila-perechen-svedenii-peredacha-kotorykh-inostrannym-istochnikam-schitaetsia-ugrozoi-bezopasnosti-rossii-news",
-   "https://ru.themoscowtimes.com/2026/11/27/fsb-zasekretila-informaciyu-ob-inostrannyh-detalyah-v-rossiyskom-oruzhii-a813068"
-  ],
-  "message_id": 265,
-  "slot": "2026-11-27 37 7 * * *"
- },
- {
   "time_iso": "2026-11-27T11:34:45.860301+03:00",
   "time": "27.11 11:34",
   "rubric": "analysis",
@@ -1604,5 +1556,29 @@
   ],
   "message_id": 331,
   "slot": "2026-12-04 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-04T10:48:09.015368+03:00",
+  "time": "04.12 10:48",
+  "rubric": "finance",
+  "form": "невозможный факт",
+  "layout": "от развязки",
+  "optics": [
+   "теневой двойник",
+   "жертвенная бухгалтерия"
+  ],
+  "topic_key": "sber-vzhukh-iphone-apple-watch-2026",
+  "headline": "Сбер вернул оплату с iPhone вопреки запретам Apple",
+  "fly": "Вжух и готово",
+  "subhead": "Технология BLE обошла закрытый NFC, но потребует поддержки протокола в терминальной сети.",
+  "final": "",
+  "actor": "sberbank",
+  "main_title": "«Сбер» вернул бесконтактную оплату на Apple Watch по всей России",
+  "sources": [
+   "https://www.rbc.ru/rbcfreenews/68acb0979a7947f1e7f29d5e",
+   "https://t.me/banksta/106840"
+  ],
+  "message_id": 332,
+  "slot": "2026-12-04 37 7 * * *"
  }
 ]
