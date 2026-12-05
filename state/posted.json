@@ -1,27 +1,5 @@
 [
  {
-  "time_iso": "2026-11-28T11:45:46.846828+03:00",
-  "time": "28.11 11:45",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Предел физики",
-   "Жертвенная бухгалтерия"
-  ],
-  "topic_key": "economy",
-  "headline": "Запрет на экспорт керосина продлили до весны",
-  "fly": "Узкое горлышко",
-  "final": "",
-  "main_title": "Украинские дроны атаковали Новошахтинский НПЗ в Ростовской области. На подлете к Москве сбиты более 120 беспилотников",
-  "sources": [
-   "https://www.themoscowtimes.com/2026/11/27/russia-extends-jet-fuel-export-ban-until-march-2027-a812395",
-   "https://meduza.io/news/2026/11/28/ukrainskie-drony-atakovali-novoshahtinskiy-npz-v-rostovskoy-oblasti-na-podlete-k-moskve-sbity-bolee-120-bespilotnikov",
-   "https://ura.news/articles/1053148193"
-  ],
-  "message_id": 276,
-  "slot": "2026-11-28 22 8 * * *"
- },
- {
   "time_iso": "2026-11-28T12:42:49.565686+03:00",
   "time": "28.11 12:42",
   "rubric": "postsoviet",
@@ -1573,5 +1551,30 @@
   ],
   "message_id": 341,
   "slot": "2026-12-05 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-05T12:41:14.669608+03:00",
+  "time": "05.12 12:41",
+  "rubric": "economy",
+  "form": "вопрос",
+  "layout": "от предмета",
+  "optics": [
+   "метрика-оборотень",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "defolty-korporativnyh-kreditov-cb",
+  "headline": "Почему российские банки готовятся к триллионам корпоративных дефолтов?",
+  "fly": "Лист ожидания",
+  "subhead": "Официальная отчётность показывает падение проблемных долгов, но риск-модели закладывают масштабные скрытые неплатежи.",
+  "final": "",
+  "actor": "cbr",
+  "main_title": "«Значительное ухудшение». Российские банки ожидают дефолтов по кредитам компаний на 5,5 триллиона рублей",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/04/znachitelnoe-uhudshenie-rossiyskie-banki-ozhidayut-defoltov-po-kreditam-kompaniy-a813693",
+   "https://www.vedomosti.ru/finance/articles/2026/12/04/1418045-otsenki-kreditosposobnosti-biznesa",
+   "https://www.vedomosti.ru/finance/articles/2026/12/04/1418047-dolya-problemnoi-zadolzhennosti"
+  ],
+  "message_id": 342,
+  "slot": "2026-12-05 37 9 * * *"
  }
 ]
