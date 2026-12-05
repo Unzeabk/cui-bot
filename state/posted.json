@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-11-28T22:11:48.629875+03:00",
-  "time": "28.11 22:11",
-  "rubric": "labour",
-  "form": "чему учит",
-  "layout": "от цифры",
-  "optics": [
-   "метрика-оборотень",
-   "предел физики"
-  ],
-  "topic_key": "ai-labor-productivity-2026",
-  "headline": "Чему опыт банков учит российский рынок труда",
-  "fly": "Экономия на живом",
-  "subhead": "Цифровая выработка сберегает триллионы на бумаге, пока дефицит рабочих рук растёт.",
-  "final": "",
-  "actor": "sovcombank",
-  "main_title": "Совкомбанк делает ставку на ИИ-агентов для повышения эффективности бизнеса",
-  "sources": [
-   "https://www.cnews.ru/news/line/2026-11-27_sovkombank_delaet_stavku",
-   "https://www.kommersant.ru/doc/9131634"
-  ],
-  "message_id": 281,
-  "slot": "2026-11-28 7 19 * * *"
- },
- {
   "time_iso": "2026-11-29T00:42:50.152151+03:00",
   "time": "29.11 00:42",
   "rubric": "newmarkets",
@@ -1618,5 +1594,30 @@
   ],
   "message_id": 348,
   "slot": "2026-12-05 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-12-06T00:48:14.377917+03:00",
+  "time": "06.12 00:48",
+  "rubric": "tech",
+  "form": "вопрос",
+  "layout": "от предмета",
+  "optics": [
+   "пузырь веры",
+   "предел физики"
+  ],
+  "topic_key": "binance-post-quantum-upgrade-nsa",
+  "headline": "Зачем криптобиржи прячут кошельки от квантовых компьютеров?",
+  "fly": "За семью замками",
+  "subhead": "Угрозы реального взлома пока нет, но предупреждение АНБ США уже обвалило рынок на 200 млрд долларов.",
+  "final": "",
+  "actor": "binance",
+  "main_title": "Binance announces post-quantum upgrade for blockchain security",
+  "sources": [
+   "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+   "https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning"
+  ],
+  "message_id": 349,
+  "slot": "2026-12-06 37 21 * * *"
  }
 ]
