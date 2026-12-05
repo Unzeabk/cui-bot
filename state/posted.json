@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-11-29T00:42:50.152151+03:00",
-  "time": "29.11 00:42",
-  "rubric": "newmarkets",
-  "form": "абсурд как явление",
-  "layout": "от развязки",
-  "optics": [
-   "предел физики",
-   "обменник"
-  ],
-  "topic_key": "japan-copper-thefts-ai-boom",
-  "headline": "Бум искусственного интеллекта лишает японские храмы крыш",
-  "fly": "Патина на вынос",
-  "subhead": "Всплеск краж металла из-за скачка цен заставляет святилища менять канонический облик.",
-  "final": "",
-  "actor": "ft",
-  "main_title": "🌫#медь #ии \nВ Японии начали воровать медные крыши храмов из-за бума ИИ — FT \n\nCopper thieves prey on Japan’s ancient shrines in AI…",
-  "sources": [
-   "https://t.me/markettwits/395194",
-   "https://theins.ru/news/300107"
-  ],
-  "message_id": 282,
-  "slot": "2026-11-29 37 21 * * *"
- },
- {
   "time_iso": "2026-11-29T05:12:15.666596+03:00",
   "time": "29.11 05:12",
   "rubric": "regions",
@@ -1619,5 +1595,29 @@
   ],
   "message_id": 349,
   "slot": "2026-12-06 37 21 * * *"
+ },
+ {
+  "time_iso": "2026-12-06T02:43:30.312337+03:00",
+  "time": "06.12 02:43",
+  "rubric": "usa",
+  "form": "странная мелочь",
+  "layout": "от цифры",
+  "optics": [
+   "метрика-оборотень",
+   "предел физики"
+  ],
+  "topic_key": "us-jobs-drop-november-2026",
+  "headline": "Безработица в США упала за счёт ушедших соискателей",
+  "fly": "С глаз долой",
+  "subhead": "ФРС готовится снова поднять ставку, хотя реальные зарплаты американцев уже падают.",
+  "final": "",
+  "actor": "bls",
+  "main_title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
+  "sources": [
+   "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+   "https://www.bloomberg.com/news/articles/2026-12-05/world-economy-latest-us-employers-cut-jobs-unexpectedly-in-november"
+  ],
+  "message_id": 350,
+  "slot": "2026-12-06 37 23 * * *"
  }
 ]
