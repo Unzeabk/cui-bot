@@ -1548,5 +1548,30 @@
   ],
   "message_id": 340,
   "slot": "2026-12-05 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-05T10:42:24.366383+03:00",
+  "time": "05.12 10:42",
+  "rubric": "budget",
+  "form": "абсурд как явление",
+  "layout": "от развязки",
+  "optics": [
+   "жертвенная бухгалтерия",
+   "предел физики"
+  ],
+  "topic_key": "avansovyy-platezh-migranty-semya-2027",
+  "headline": "Госдума обязала мигрантов платить авансовый налог за семьи",
+  "fly": "Семейный тариф",
+  "subhead": "Без аванса за иждивенцев аннулируют патент, а за доход ниже минимума — вид на жительство.",
+  "final": "",
+  "actor": "gosduma",
+  "main_title": "Володин: С 1 января мигрантов обяжут вносить платеж за себя и свою семью",
+  "sources": [
+   "https://www.pnp.ru/social/volodin-s-1-yanvarya-migrantov-obyazhut-vnosit-platezh-za-sebya-i-svoyu-semyu.html",
+   "https://www.kommersant.ru/doc/9164332",
+   "https://www.ng.ru/news/852322.html"
+  ],
+  "message_id": 341,
+  "slot": "2026-12-05 37 7 * * *"
  }
 ]
