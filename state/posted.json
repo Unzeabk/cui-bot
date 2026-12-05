@@ -1,50 +1,5 @@
 [
  {
-  "time_iso": "2026-11-28T12:42:49.565686+03:00",
-  "time": "28.11 12:42",
-  "rubric": "postsoviet",
-  "form": "вопрос",
-  "layout": "от предмета",
-  "optics": [
-   "разумные по одному",
-   "слепое пятно"
-  ],
-  "topic_key": "uzbekistan-mvd-e-residency-pinfl",
-  "headline": "Зачем туристам в Ташкенте персональный номер",
-  "fly": "Код доступа",
-  "subhead": "МВД Узбекистана затягивает запуск e-Residency, перекладывая расходы на локальный бизнес",
-  "final": "",
-  "actor": "mvd uzbekistan",
-  "main_title": "МВД Узбекистана более года не исполняет поручение по упрощению выдачи ПИНФЛ иностранцам — Сенат",
-  "sources": [
-   "https://www.gazeta.uz/ru/2026/11/28/foreigners/"
-  ],
-  "message_id": 277,
-  "slot": "2026-11-28 37 9 * * *"
- },
- {
-  "time_iso": "2026-11-28T12:58:36.182934+03:00",
-  "time": "28.11 12:58",
-  "rubric": "week",
-  "form": "неделя",
-  "optics": [],
-  "topic_key": "nedelya-2026-48",
-  "headline": "Неделя: Нефтепереработка, Правительство, Регионы, США, Южная Корея, Малый бизнес",
-  "fly": "",
-  "final": "",
-  "main_title": "В США обанкротился банк с более чем вековой историей",
-  "sources": [
-   "https://rg.ru/2026/11/28/minoborony-sily-pvo-rossii-s-nachala-specoperacii-sbili-301-tysiachu-bpla-vsu.html",
-   "https://lenta.ru/news/2026/11/28/v-ssha-obankrotilsya-bank-s-bolee-chem-vekovoy-istoriey/",
-   "https://asia.nikkei.com/economy/central-banks/bank-of-korea-hikes-rate-to-3.25-against-backdrop-of-strong-economy",
-   "https://www.vedomosti.ru/economics/articles/2026/11/27/1416099-minfin-otsenil-dopdohodi",
-   "https://www.kommersant.ru/doc/9131960",
-   "https://ru.themoscowtimes.com/2026/11/27/pravitelstvo-utverdilo-pravila-sbora-novogo-naloga-na-smartfony-i-noutbuki-a813159"
-  ],
-  "message_id": 278,
-  "slot": "2026-11-28 52 9 * * 6"
- },
- {
   "time_iso": "2026-11-28T17:10:45.930431+03:00",
   "time": "28.11 17:10",
   "rubric": "europe",
@@ -1576,5 +1531,24 @@
   ],
   "message_id": 342,
   "slot": "2026-12-05 37 9 * * *"
+ },
+ {
+  "time_iso": "2026-12-05T13:57:03.184754+03:00",
+  "time": "05.12 13:57",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "budget",
+  "headline": "Правительство должно сохранить бесплатный доступ к госзакупкам",
+  "fly": "Все ходы записаны",
+  "final": "",
+  "main_title": "В России начнут брать плату за выгрузку открытых данных о госзакупках и ограничат их распространение",
+  "sources": [
+   "https://t.me/agentstvonews/18575",
+   "https://novayagazeta.eu/articles/2026/12/05/v-rossii-nachnut-brat-platu-za-vygruzku-otkrytykh-dannykh-o-goszakupkakh-i-ogranichat-ikh-rasprostranenie-news",
+   "https://www.rbc.ru/rbcfreenews/6a0e195b9a7947029ac97c48"
+  ],
+  "message_id": 343,
+  "slot": "2026-12-05 52 10 * * *"
  }
 ]
