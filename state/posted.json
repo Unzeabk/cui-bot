@@ -1595,5 +1595,28 @@
   ],
   "message_id": 347,
   "slot": "2026-12-05 52 17 * * *"
+ },
+ {
+  "time_iso": "2026-12-05T22:13:10.069954+03:00",
+  "time": "05.12 22:13",
+  "rubric": "newmarkets",
+  "form": "странная мелочь",
+  "layout": "от цифры",
+  "optics": [
+   "спектакль",
+   "обменник"
+  ],
+  "topic_key": "saudi-purple-gold-coin-2027",
+  "headline": "Саудовская Аравия отчеканит монету из хрупкого фиолетового золота",
+  "fly": "Цветущие пустыни",
+  "subhead": "Сплав золота и алюминия ломается от удара, поэтому для рынка выпускают полимерную купюру.",
+  "final": "",
+  "actor": "saudi central bank",
+  "main_title": "Саудовская Аравия выпустит первую в мире монету из редкого фиолетового золота",
+  "sources": [
+   "https://kz.kursiv.media/2026-12-05/nvbr-saudovskaya-araviya-vypustit-pervuyu-v-mire-monetu-iz-redkogo-fioletovogo-zolota/?utm_source=rss&utm_medium=rss&utm_campaign=nvbr-saudovskaya-araviya-vypustit-pervuyu-v-mire-monetu-iz-redkogo-fioletovogo-zolota"
+  ],
+  "message_id": 348,
+  "slot": "2026-12-05 7 19 * * *"
  }
 ]
