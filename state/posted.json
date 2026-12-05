@@ -1,52 +1,5 @@
 [
  {
-  "time_iso": "2026-11-28T02:40:10.223651+03:00",
-  "time": "28.11 02:40",
-  "rubric": "regulation",
-  "form": "невозможный факт",
-  "layout": "от развязки",
-  "optics": [
-   "спектакль",
-   "жертвенная бухгалтерия"
-  ],
-  "topic_key": "tehsbor-smartfony-mikroelektronika",
-  "headline": "Новый сбор со смартфонов не профинансирует микроэлектронику",
-  "fly": "Плата за соединение",
-  "subhead": "Платеж официально предназначен для разработчиков чипов, но его соберут для латания общего бюджета.",
-  "final": "",
-  "actor": "pravitelstvo",
-  "main_title": "Правительство утвердило правила сбора нового налога на смартфоны и ноутбуки",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/11/27/pravitelstvo-utverdilo-pravila-sbora-novogo-naloga-na-smartfony-i-noutbuki-a813159",
-   "https://www.cbr.ru/press/PR/?file=639312811918035078COINS.htm"
-  ],
-  "message_id": 274,
-  "slot": "2026-11-28 37 23 * * *"
- },
- {
-  "time_iso": "2026-11-28T05:14:25.840522+03:00",
-  "time": "28.11 05:14",
-  "rubric": "newmarkets",
-  "form": "сухой тренд",
-  "layout": "от цифры",
-  "optics": [
-   "предел физики",
-   "обменник"
-  ],
-  "topic_key": "central-asia-gulf-trade-edb",
-  "headline": "Торговля Центральной Азии с Заливом выросла в четыре раза",
-  "fly": "Ближний свет",
-  "subhead": "Но доля арабских партнёров едва превысила полтора процента внешней торговли региона.",
-  "final": "",
-  "actor": "gcc",
-  "main_title": "Central Asia experiencing rapid growth in trade with Gulf",
-  "sources": [
-   "https://eurasianet.org/central-asia-experiencing-rapid-growth-in-trade-with-gulf"
-  ],
-  "message_id": 275,
-  "slot": "2026-11-28 7 2 * * *"
- },
- {
   "time_iso": "2026-11-28T11:45:46.846828+03:00",
   "time": "28.11 11:45",
   "rubric": "analysis",
@@ -1570,5 +1523,30 @@
   ],
   "message_id": 339,
   "slot": "2026-12-05 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-05T08:43:14.399850+03:00",
+  "time": "05.12 08:43",
+  "rubric": "world",
+  "form": "конец явления",
+  "layout": "от предмета",
+  "optics": [
+   "обратный эффект",
+   "теневой двойник"
+  ],
+  "topic_key": "vzryv-tankera-ormuzskiy-proliv",
+  "headline": "Ормузский пролив теряет статус защищённого торгового коридора",
+  "fly": "Тонкое место",
+  "subhead": "Военное сопровождение не спасает танкеры от рискованных перегрузок сырья на внешних рейдах.",
+  "final": "",
+  "actor": "centcom",
+  "main_title": "Вблизи Ормузского пролива произошел взрыв на нефтяном танкере",
+  "sources": [
+   "https://kz.kursiv.media/2026-12-05/svvo-vblizi-ormuzskogo-proliva-proizoshel-vzryv-na-neftyanom-tankere/?utm_source=rss&utm_medium=rss&utm_campaign=svvo-vblizi-ormuzskogo-proliva-proizoshel-vzryv-na-neftyanom-tankere",
+   "https://news.am/ru/news/1079218",
+   "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/"
+  ],
+  "message_id": 340,
+  "slot": "2026-12-05 37 5 * * *"
  }
 ]
