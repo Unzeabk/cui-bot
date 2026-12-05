@@ -1,5 +1,150 @@
 [
  {
+  "kind": "analysis",
+  "time_iso": "2026-12-05T18:33:53.017702+03:00",
+  "rubric": "",
+  "fly": "Разделяй и властвуй",
+  "headline": "Бесплатная рассрочка загоняет покупателей в банковские кредиты",
+  "subhead": "ЦБ запретил брать комиссии с клиентов. Сервисы стали убыточными",
+  "paragraphs": [
+   "Обычная покупка в интернет-магазине на [7500 рублей](https://www.vedomosti.ru/finance/articles/2026/12/04/1418085-rost-rinka-servisov) до сих пор привычно делится приложением на четыре равных платежа без явных переплат. Внешне услуга выглядит легким удобством повседневного потребления, но её экономический фундамент кардинально изменился. С 1 апреля 2026 года вступили в силу нормы закона о регулировании сервисов рассрочки (BNPL), которые обязали операторов сделать продукт строго бесплатным для покупателей. Законодатель прямо запретил устанавливать разные цены на один и тот же товар в зависимости от способа оплаты и ограничил предельный срок рассрочки шестью месяцами. Одновременно сервисы подчинили прямому надзору ЦБ и обязали передавать в бюро кредитных историй данные о задолженности клиентов свыше 50 000 рублей.",
+   "Жесткие регуляторные рамки мгновенно разрушили привычную экономику финтех-платформ. Из маржинального коммерческого продукта сервисы рассрочки превратились в убыточный канал привлечения аудитории. Выпавшие клиентские комиссии операторы попытались переложить на торговцев, однако ритейлеры отказались компенсировать расходы финансово-технологических посредников. В ответ ключевые сервисы начали массово и добровольно срезать лимиты выдач, чтобы не переступать установленный государством рубеж отчётности и не отправлять данные о покупателях в БКИ.",
+   "Этот Разбор разбирает анатомию трансформации ростовщического бизнеса банковских экосистем и отвечает на три главных вопроса. Во-первых, почему крупнейшие операторы готовы мириться с убыточностью беспроцентных сплитов и сдерживают размер чека. Во-вторых, как именно бесплатная рассрочка превратилась в инструмент агрессивного перевода клиентов в классические кредитные продукты. В-третьих, к каким последствия для заемщиков приведет планируемая интеграция мелких рассрочек в жесткий расчет показателя долговой нагрузки.",
+   "Первоначальный расчет регулятора строился на защите потребителей от скрытых комиссий и наведении порядка в секторе, где из 23 компаний реестра ЦБ на шесть крупнейших игроков приходится около 99% всех выдач. Однако прямое вмешательство Банка России обернулось резким сжатием динамики всего финансово-технологического сегмента. Согласно свежему обзору финансовой стабильности ЦБ, годовые темпы роста рынка сервисов рассрочки рухнули с 88% в первом квартале 2026 года до 34% во втором квартале. Законодательный запрет на взимание плат с клиентов моментально подрезал маржинальность операторов и принудил их пересмотреть прежние схемы работы.",
+   "Несмотря на регуляторное охлаждение, абсолютные объемы отоваривания через сплит-сервисы пока сохраняют внушительный масштаб. За апрель — июнь 2026 года крупнейшие участники рынка оформили с покупателями новые договоры рассрочки на 151 млрд рублей. К 1 июля совокупный остаток задолженности граждан по BNPL-продуктам достиг 89 млрд рублей, показав рост на 35% по сравнению с аналогичным периодом прошлого года. В масштабах всей российской банковской системы этот показатель составляет скромные 0,7% от совокупного портфеля потребительских кредитов и займов населения, однако оборачивается он значительно быстрее стандартных ссуд.",
+   "При этом реакция финтех-платформ на требование раскрывать данные бюро кредитных историй оказалась сугубо прагматичной. Во втором квартале 2026 года операторы практически полностью перестали оформлять рассрочки на сумму свыше 50 000 рублей. Крупнейшие компании заранее урезали лимиты выдач ниже регуляторного порога, чтобы избежать передачи сведений в БКИ и сохранить привычную быстроту скоринга. Попытка регулятора сделать рассрочку прозрачным кредитом привела лишь к тому, что финансирование крупных чеков было принудительно выдавлено обратно в традиционные банковские продукты.",
+   "На бумаге в реестре Банка России числятся 23 компании, однако фактически российский рынок рассрочки жестко концентрирован. По данным регулятора, на шесть ключевых операторов приходится около 99% всех оформляемых выдач. В этой группе сошлись интересы крупнейших кредитных организаций и цифровых экосистем: сервис «Долями» принадлежит Т-Банку, «Подели» развивается Альфа-банком, «Плати частями» удерживается Сбербанком, «Плайт» принадлежит Совкомбанку, а операторы «Сплит» и «ВБ Частями» закрывают потребности клиентов «Яндекса» и Wildberries. Для финансово-промышленных групп короткий сплит изначально создавался как дешевый шлюз первичного захвата покупательского внимания вместо самостоятельного кредита.",
+   "Законодательный запрет комиссий с покупателей разрушил экономический баланс этой бизнес-модели. Заместить выпадающие доходы за счет ритейлеров не получилось: магазины отказались пропорционально повышать свои выплаты сервисам за привлечение трафика. В руководстве оператора «Подели» прямо признают, что новые регуляторные нормы превратили бесплатную рассрочку в заведомо убыточный инструмент. На 2027 год в сервисе «Долями» ожидают общего сжатия рынка на 15–20%, подчеркивая, что операторам придется срочно перестраивать привычную работу и искать принципиально новые источники дохода.",
+   "Единственной возможностью окупить содержание убыточной инфраструктуры остается агрессивный переток аудитории в традиционное кредитование. Крупнейшие операторы перестают рассматривать BNPL как самостоятельный маржинальный продукт и окончательно превращают его в субсидируемую витрину. Главная цель бесплатного сплита теперь заключается в том, чтобы собрать первичные данные заемщика и мягко перевести пользователя со средним чеком на классические кредитные карты или потребительские займы. В результате за иллюзию нулевой переплаты на кассе покупателю все равно придется заплатить — но уже через процентную ставку по банковской карте.",
+   "Представители торгово-логистических платформ смотрят на сдвиги в регулировании гораздо спокойнее самих банков. В Wildberries заявляют об отсутствии оттока спроса и рассчитывают на активное развитие беспроцентных сплитов в сегменте повседневных покупок, где продукт помогает продавцам растить частоту заказов и средний чек. Сам Банк России оценивает кредитное качество текущего портфеля как вполне приемлемое: доля плохих долгов в первом и втором кварталах 2026 года составляла 3,2–3,6%, сохранив уровень прошлых периодов. Для сравнения, за весь 2025 год объемы выдач BNPL-сервисов превысили [500 млрд рублей](https://www.vedomosti.ru/finance/articles/2026/12/04/1418085-rost-rinka-servisov), увеличившись почти на 80%.",
+   "Впрочем, низкая доля официальной просрочки скрывает фундаментальную аномалию, с которой уже столкнулись зарубежные рынки. В США заемщики все чаще [накапливают несколько рассрочек](https://www.bloomberg.com/news/videos/2026-12-05/americans-are-stacking-buy-now-pay-later-loans-video) одновременно для закрытия базовых бытовых трат — от покупки повседневных продуктов и оплаты коммунальных счетов до аренды жилья. Из-за отсутствия консолидированной отчетности и наложения календарных графиков выплат формируется масштабный слой скрытого долга. Мелкий чек перестает быть разовой покупкой в удовольствие и превращается в постоянную пирамиду микрообязательств, маскирующую падение реальных доходов.",
+   "Банк России готов купировать подобный риск путем радикального ужесточения скоринга. Следующим шагом регулирования станет обязательный учет задолженности по сервисам рассрочки в показателе долговой нагрузки (ПДН) гражданина. Пока суммы расщепленных платежей относительно малы и не ведут к массовому занижению ПДН, ЦБ не торопит события, но вектора не меняет. В руководстве сервиса «Долями» прямо предупреждают, что принудительный подсчет нагрузки окончательно лишит рассрочку её ключевого свойства — мгновенной выдачи на кассе без сбора бумаг — и окончательно приравняет финтех-сервис к классическому банковскому кредиту.",
+   "Полный уход беспроцентных сплитов с рынка не состоится. Торгово-логистические платформы вроде Wildberries и «Яндекса» продолжат удерживать рассрочку как субсидируемый инструмент ради роста товарооборота и удержания аудитории. Для продавцов маркетплейсов комиссия оператору остается привычной платой за привлечение покупателей, увеличение частоты заказов и рост среднего чека. В этой нише BNPL окончательно зафиксируется в статусе дополнительного канала продаж, полностью переложив расходы на финансовую инфраструктуру в торговую маржу ритейлеров.",
+   "Впрочем, пространство для маневра банковских экосистем будет неизбежно сжиматься под давлением жестких регуляторных сроков. Законодательно установленный максимальный период рассрочки сократится с шести до четырёх месяцев с 1 апреля 2028 года. В сочетании с предстоящим включением задолженности по сплитам в показатель долговой нагрузки заемщиков это лишит финтех-продукты главного преимущества перед классическими ссудами — мгновенного скоринга без формального давления на кредитный профиль гражданина.",
+   "В этих условиях операторам, уже признающим бесплатный сервис убыточным, придется форсировать перенаправление клиентов в стандартную банковскую линейку. Навязанная регулированием модель вынуждает финансовые группы агрессивно переводить пользователей на кредитные карты и целевые займы, что неизбежно бьёт по доверию аудитории. Новые правила Банка России не уничтожат рассрочку физически, но окончательно сотрут границу между бытовым сплитом на кассе и полноценным потребительским долгом.",
+   "В конечном счете финансовая математика цифровых экосистем остается строго прагматичной. Разделив базовую покупку на 7500 рублей на четыре платежа без видимых переплат, потребитель получает отсроченный счет под видом комфортного сервиса. Бесплатный сплит остается беспроцентным лишь до того момента, пока банк рассчитывает компенсировать свои операционные расходы ставкой по следующей кредитной карте, оформленной тем же покупателем."
+  ],
+  "final": "",
+  "topic_key": "finance",
+  "message_id": 345,
+  "cover": "cover-analysis-20261205-1830.jpg",
+  "telegraph": "https://cuibono.press/p/2026-12-05-finance",
+  "place": {
+   "name": "Москва",
+   "lat": 55.75,
+   "lon": 37.61,
+   "scale": "country"
+  },
+  "seo_title": "ЦБ ограничил сервисы рассрочки: рынок упал до 34% в 2026 году",
+  "seo_description": "Запрет комиссий для клиентов и новые правила ЦБ сделали BNPL-сервисы убыточными. Темпы роста рынка рухнули с 88% до 34%, а выдачи свыше 50 тысяч сошли на нет.",
+  "entities": [
+   {
+    "name": "Банк России",
+    "type": "org"
+   },
+   {
+    "name": "Т-Банк",
+    "type": "org"
+   },
+   {
+    "name": "Сбербанк",
+    "type": "org"
+   },
+   {
+    "name": "Wildberries",
+    "type": "org"
+   },
+   {
+    "name": "бюро кредитных историй",
+    "type": "instrument"
+   }
+  ],
+  "visuals": {
+   "blocks": [
+    {
+     "title": "Ключевые игроки рынка рассрочки",
+     "wins": [
+      {
+       "name": "Банковские экосистемы",
+       "why": "получают шлюз первичного захвата внимания"
+      }
+     ],
+     "pays": [
+      {
+       "name": "Покупатели",
+       "why": "платят через ставки по кредитным картам"
+      }
+     ],
+     "type": "players",
+     "para": 6,
+     "source": ""
+    },
+    {
+     "quote": "Новые правила Банка России не уничтожат рассрочку физически, но окончательно сотрут границу между бытовым сплитом на кассе и полноценным потребительским долгом.",
+     "type": "pull",
+     "para": 14,
+     "source": ""
+    }
+   ],
+   "v": 11,
+   "r": 6
+  },
+  "en": {
+   "title": "Free instalment schemes are driving shoppers into bank loans",
+   "subtitle": "The Bank of Russia banned customer fees. The services became loss-making",
+   "description": "New rules in Russia made BNPL free for shoppers, prompting fintechs to cut limits and funnel users into high-margin bank credit cards and consumer loans.",
+   "paragraphs": [
+    "A standard online purchase of [7,500 roubles](https://www.vedomosti.ru/finance/articles/2026/12/04/1418085-rost-rinka-servisov) can still be divided seamlessly into four equal instalments with no visible mark-up. On the surface, the service remains a convenient fixture of everyday consumption. Its underlying economics, however, have shifted fundamentally. On 1 April 2026, new regulations governing buy-now-pay-later (BNPL) services took effect, requiring providers to offer the product to consumers entirely free of charge. The law expressly prohibited merchants from setting different prices for goods based on payment method and capped the maximum repayment period at six months. It also placed providers under the direct supervision of the Bank of Russia and mandated the reporting of client liabilities exceeding 50,000 roubles to credit bureaus.",
+    "The strict regulatory framework immediately dismantled the fintech platforms' established business model. From a high-margin commercial product, instalment services turned into a loss-making channel for customer acquisition. Providers tried to pass lost customer fees onto merchants, but retailers refused to absorb the intermediaries' costs. In response, leading BNPL services began unilaterally slashing spending limits to remain below the state reporting threshold and avoid sending customer data to credit bureaus.",
+    "This briefing examines the shifting economics of ecosystem banking and addresses three main questions. First, why the largest operators are willing to absorb losses on interest-free instalment splits and restrict basket sizes. Second, how free instalments became an aggressive funnel into conventional debt. Third, what the planned integration of small instalment balances into statutory debt-burden calculations will mean for borrowers.",
+    "The regulator originally sought to shield consumers from hidden charges and bring order to a sector where six dominant players account for roughly 99% of originations among the 23 firms on the central bank's register. Yet direct intervention by the Bank of Russia triggered a sharp deceleration across the fintech segment. According to the regulator's latest financial stability review, annual growth in the BNPL market plunged from 88% in the first quarter of 2026 to 34% in the second. The statutory ban on customer fees eroded margins overnight, forcing operators to overhaul their operations.",
+    "Despite the regulatory chill, absolute transaction volumes via split-payment schemes remain substantial. In the second quarter of 2026, the market's leading participants originated 151bn roubles in new instalment contracts. By 1 July, total outstanding BNPL debt reached 89bn roubles, up 35% year on year. Across the broader Russian banking system, this represents a modest 0.7% of the total retail loan book, though turnover is far faster than that of standard consumer loans.",
+    "Fintech platforms responded pragmatically to the requirement to share data with credit reference agencies. In the second quarter of 2026, providers virtually ceased approving instalments exceeding 50,000 roubles. Major firms trimmed credit limits below the regulatory threshold in advance to sidestep credit bureau reporting and preserve instant scoring. The central bank's effort to turn BNPL into a transparent credit product merely pushed larger purchases back into traditional banking facilities.",
+    "On paper, the Bank of Russia's register lists 23 companies, but the domestic instalment market is heavily concentrated. According to official data, six key providers account for roughly 99% of all originations. This cohort reflects an alignment between large lenders and digital ecosystems: Dolyami is owned by T-Bank, Podeli is run by Alfa-Bank, Plati Chastyami belongs to Sberbank, Plait is operated by Sovcombank, while Split and WB Chastyami cater to customers of Yandex and Wildberries. For financial-industrial groups, short-term instalment splits were designed as a cheap entry point to capture consumer attention rather than standalone credit.",
+    "The statutory ban on consumer fees destroyed this equilibrium. Offsetting the shortfall through merchants failed, as retailers refused to pay higher referral fees. Executives at Podeli acknowledge that the new rules have turned free instalments into a structurally loss-making product. At Dolyami, management anticipates an overall market contraction of 15–20% in 2027, noting that providers will have to restructure their operations rapidly and locate entirely new revenue streams.",
+    "The only way to justify the cost of this loss-making infrastructure is by channelling users into conventional credit. The largest providers no longer treat BNPL as a standalone, margin-generating product, viewing it instead as a subsidised shopfront. The primary aim of a zero-cost instalment split is now to collect initial borrower data and steer customers with mid-tier spending habits towards credit cards or consumer loans. The illusion of zero interest at checkout is ultimately funded through interest rates on a bank card.",
+    "E-commerce and logistics platforms view the regulatory shift with far less anxiety than the banks. Wildberries reports steady demand and expects interest-free splits to expand further in daily essentials, where the facility lifts order frequency and basket sizes. The Bank of Russia considers the portfolio's credit quality adequate: the share of non-performing loans stood at 3.2–3.6% in the first half of 2026, in line with historical levels. In 2025 as a whole, BNPL originations exceeded [500bn roubles](https://www.vedomosti.ru/finance/articles/2026/12/04/1418085-rost-rinka-servisov), an increase of nearly 80%.",
+    "Yet low official delinquency rates obscure a structural anomaly already visible in foreign markets. In the United States, borrowers increasingly [stack multiple instalment plans](https://www.bloomberg.com/news/videos/2026-12-05/americans-are-stacking-buy-now-pay-later-loans-video) concurrently to cover basic living expenses, ranging from groceries and utility bills to rent. Without consolidated reporting, overlapping repayment schedules create a layer of hidden debt. Small transactions cease to be discretionary purchases, turning into an ongoing stack of micro-obligations that conceals declining real incomes.",
+    "The Bank of Russia plans to curb this risk by tightening underwriting standards. The next regulatory phase will mandate the inclusion of instalment obligations in individual debt-burden ratios (PDN). For now, instalment sums remain relatively small and do not distort debt-burden ratios on a systemic scale, so the regulator is not rushing. But its trajectory is clear. Management at Dolyami warns that mandatory debt-burden assessments will strip BNPL of its defining feature—instant approval at checkout without paperwork—and equate the fintech facility with an ordinary bank loan.",
+    "Interest-free instalment splits will not vanish entirely. Platforms such as Wildberries and Yandex will continue to subsidise them to support gross merchandise volume and retain users. For marketplace sellers, provider fees remain an acceptable cost of customer acquisition, higher order frequency, and larger purchases. In this segment, BNPL will remain an auxiliary sales channel, with infrastructure costs absorbed entirely by retail margins.",
+    "Even so, the room for manoeuvre available to banking ecosystems will narrow under statutory deadlines. The maximum permissible instalment duration will be reduced from six months to four months on 1 April 2028. Coupled with the inclusion of split payments in debt-burden ratios, this will deprive fintech products of their primary edge over traditional credit: frictionless scoring without a formal impact on a borrower's credit profile.",
+    "Against this backdrop, providers running loss-making free services will need to accelerate cross-selling. Regulatory pressure is forcing financial groups to migrate users aggressively towards credit cards and personal loans, an approach that risks testing consumer trust. The Bank of Russia's new rules will not eliminate instalment schemes, but they will erase the boundary between a convenient split payment at the till and formal consumer borrowing.",
+    "Ultimately, the arithmetic of digital ecosystems remains unsentimental. When an ordinary basket of 7,500 roubles is split into four payments without visible charges, the consumer receives deferred debt packaged as convenience. The split remains free only as long as the bank expects to recover its costs through the interest rate on the next credit card issued to the same shopper."
+   ],
+   "model": "gemini-3.8-flash",
+   "visuals": {
+    "blocks": [
+     {
+      "title": "Key players in the instalment market",
+      "wins": [
+       {
+        "name": "Banking ecosystems",
+        "why": "gain a gateway for primary attention capture"
+       }
+      ],
+      "pays": [
+       {
+        "name": "Buyers",
+        "why": "pay via credit-card rates"
+       }
+      ],
+      "type": "players",
+      "para": 6,
+      "source": ""
+     },
+     {
+      "quote": "New central bank rules will not physically destroy instalments, but they will finally blur the line between checkout-split payments and full-scale consumer debt.",
+      "type": "pull",
+      "para": 14,
+      "source": ""
+     }
+    ],
+    "place": null
+   },
+   "vis_key": "[[{\"para\": 6, \"pays\": [{\"name\": \"Покупатели\", \"why\": \"платят через ставки по кредитным картам\"}], \"source\": \"\", \"title\": \"Ключевые игроки рынка рассрочки\", \"type\": \"players\", \"wins\": [{\"name\": \"Банковские экосистемы\", \"why\": \"получают шлюз первичного захвата внимания\"}]}, {\"para\": 14, \"quote\": \"Новые правила Банка России не уничтожат рассрочку физически, но окончательно сотрут границу между бытовым сплитом на кассе и полноценным потребительским долгом.\", \"source\": \"\", \"type\": \"pull\"}], null]"
+  }
+ },
+ {
   "kind": "note",
   "time_iso": "2026-12-05T17:15:48.404384+03:00",
   "rubric": "europe",
@@ -15246,8 +15391,8 @@
     },
     {
      "name": "НИЖНИЙ НОВГОРОД",
-     "lat": 56.3269,
-     "lon": 44.0059,
+     "lat": 56.2965,
+     "lon": 43.9361,
      "scale": "country"
     },
     {
