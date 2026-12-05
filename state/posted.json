@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-11-28T17:10:45.930431+03:00",
-  "time": "28.11 17:10",
-  "rubric": "europe",
-  "form": "сухой тренд",
-  "layout": "от развязки",
-  "optics": [
-   "обменник",
-   "предел физики"
-  ],
-  "topic_key": "rheinmetall-ukraine-plant-cancel",
-  "headline": "Rheinmetall допускает отказ от проекта завода боеприпасов в Украине",
-  "fly": "Завод на бумаге",
-  "subhead": "Вместо крупного предприятия концерн ограничится поставкой оборудования",
-  "final": "",
-  "actor": "rheinmetall",
-  "main_title": "Rheinmetall может отказаться от строительства завода в Украине",
-  "sources": [
-   "https://www.dw.com/ru/rheinmetall-может-отказаться-от-строительства-завода-в-украине/a-80084277?maca=rus-rss-ru-all-1126-rdf",
-   "https://kz.kursiv.media/2026-11-28/batyrhan-toleugali-perepisal-istoriyu-kazahstanskogo-taekvondo-na-finale-gran-pri/?utm_source=rss&utm_medium=rss&utm_campaign=batyrhan-toleugali-perepisal-istoriyu-kazahstanskogo-taekvondo-na-finale-gran-pri"
-  ],
-  "message_id": 279,
-  "slot": "2026-11-28 7 14 * * *"
- },
- {
   "time_iso": "2026-11-28T19:39:42.250464+03:00",
   "time": "28.11 19:39",
   "rubric": "regulation",
@@ -1573,5 +1549,32 @@
   ],
   "message_id": 344,
   "slot": "2026-12-05 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-05T18:33:56.084532+03:00",
+  "time": "05.12 18:33",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Обратный эффект",
+   "Теневой двойник"
+  ],
+  "topic_key": "finance",
+  "headline": "Бесплатная рассрочка загоняет покупателей в банковские кредиты",
+  "fly": "Разделяй и властвуй",
+  "final": "",
+  "main_title": "Рост рынка сервисов рассрочки замедлился после введения регулирования",
+  "sources": [
+   "https://www.vedomosti.ru/politics/news/2026/12/05/1418318-sbili-324-bpla",
+   "https://t.me/markettwits/396079",
+   "https://meduza.io/news/2026/12/05/postoyanno-prozhivayuschih-za-granitsey-rossiyan-nachali-zaochno-stavit-na-voinskiy-uchet-posle-poezdok-v-rf",
+   "https://www.dw.com/ru/живущих-за-рубежом-россиян-ставят-на-воинский-учет-после-визитов-в-рф/a-80149695?maca=rus-rss-ru-all-1126-rdf",
+   "https://www.bloomberg.com/news/videos/2026-12-05/americans-are-stacking-buy-now-pay-later-loans-video",
+   "https://www.vedomosti.ru/finance/articles/2026/12/04/1418085-rost-rinka-servisov",
+   "https://theins.ru/news/300298",
+   "https://www.kommersant.ru/doc/9164451"
+  ],
+  "message_id": 345,
+  "slot": "2026-12-05 22 15 * * *"
  }
 ]
