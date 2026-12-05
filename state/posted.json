@@ -1550,5 +1550,28 @@
   ],
   "message_id": 343,
   "slot": "2026-12-05 52 10 * * *"
+ },
+ {
+  "time_iso": "2026-12-05T17:15:50.178362+03:00",
+  "time": "05.12 17:15",
+  "rubric": "europe",
+  "form": "абсурд как явление",
+  "layout": "от цифры",
+  "optics": [
+   "обратный эффект",
+   "предел физики"
+  ],
+  "topic_key": "eu-scrap-export-restrictions-2026",
+  "headline": "Брюссель закрывает экспорт лома ради борьбы с Китаем",
+  "fly": "Вторичное непервично",
+  "subhead": "Ограничения на вывоз сырья вводят раньше, чем в союзе появятся заводы для его переработки",
+  "final": "",
+  "actor": "eu commission",
+  "main_title": "EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence",
+  "sources": [
+   "https://www.politico.eu/article/eu-exports-critical-minerals-scrap-metal-tackle-chinese-dependence/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+  ],
+  "message_id": 344,
+  "slot": "2026-12-05 7 14 * * *"
  }
 ]
