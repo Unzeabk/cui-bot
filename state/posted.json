@@ -1576,5 +1576,28 @@
   ],
   "message_id": 345,
   "slot": "2026-12-05 22 15 * * *"
+ },
+ {
+  "time_iso": "2026-12-05T19:41:36.394852+03:00",
+  "time": "05.12 19:41",
+  "rubric": "postsoviet",
+  "form": "невозможный факт",
+  "layout": "от развязки",
+  "optics": [
+   "предел физики",
+   "теневой двойник"
+  ],
+  "topic_key": "trans-caspian-digital-cable",
+  "headline": "Казахстан и Азербайджан проложили интернет в обход России",
+  "fly": "Концы в воду",
+  "subhead": "Кабель по дну Каспия должен увести трафик от слежки ФСБ. Но отремонтировать его без разрешения Москвы нечем.",
+  "final": "",
+  "actor": "azerbaijan",
+  "main_title": "Commentary: Azerbaijan and Kazakhstan launch trans-Caspian digital cable",
+  "sources": [
+   "https://eurasianet.org/commentary-azerbaijan-and-kazakhstan-launch-trans-caspian-digital-cable"
+  ],
+  "message_id": 346,
+  "slot": "2026-12-05 37 16 * * *"
  }
 ]
