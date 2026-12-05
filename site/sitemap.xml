@@ -16,7 +16,7 @@
 <url><loc>https://cuibono.press/r/postsoviet</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/r/china</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/r/newmarkets</loc><lastmod>2026-12-04</lastmod></url>
-<url><loc>https://cuibono.press/r/europe</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://cuibono.press/r/europe</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://cuibono.press/r/usa</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://cuibono.press/r/world</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://cuibono.press/r/abroad</loc><lastmod>2026-11-29</lastmod></url>
@@ -27,6 +27,9 @@
 <url><loc>https://cuibono.press/r/culture</loc><lastmod>2026-11-07</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-12</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-11</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://cuibono.press/t/evrokomissiya</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://cuibono.press/t/kitay</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://cuibono.press/t/evropeyskiy-soyuz</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://cuibono.press/t/pravitelstvo</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://cuibono.press/t/minfin</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://cuibono.press/t/bank-rossii</loc><lastmod>2026-12-05</lastmod></url>
@@ -52,7 +55,6 @@
 <url><loc>https://cuibono.press/t/lukoyl</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/t/vladimir-putin</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/t/minpromtorg</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://cuibono.press/t/kitay</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://cuibono.press/t/inflyatsiya</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://cuibono.press/t/uzbekistan</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://cuibono.press/t/nvidia</loc><lastmod>2026-12-02</lastmod></url>
@@ -75,9 +77,7 @@
 <url><loc>https://cuibono.press/t/iskusstvennyy-intellekt</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://cuibono.press/t/ukraina</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://cuibono.press/t/aleksandr-novak</loc><lastmod>2026-11-28</lastmod></url>
-<url><loc>https://cuibono.press/t/evropeyskiy-soyuz</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://cuibono.press/t/nato</loc><lastmod>2026-11-27</lastmod></url>
-<url><loc>https://cuibono.press/t/evrokomissiya</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://cuibono.press/t/fsb</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://cuibono.press/t/moskovskaya-birzha</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://cuibono.press/t/minfin-ssha</loc><lastmod>2026-11-25</lastmod></url>
@@ -88,6 +88,7 @@
 <url><loc>https://cuibono.press/t/binance</loc><lastmod>2026-11-09</lastmod></url>
 <url><loc>https://cuibono.press/t/benzin</loc><lastmod>2026-11-09</lastmod></url>
 <url><loc>https://cuibono.press/t/nizhegorodskaya-oblast</loc><lastmod>2026-11-02</lastmod></url>
+<url><loc>https://cuibono.press/p/2026-12-05-eu-scrap-export-restrictions-2026</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-12-05-budget</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-12-05-defolty-korporativnyh-kreditov-cb</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-12-05-avansovyy-platezh-migranty-semya-2027</loc><lastmod>2026-12-05</lastmod></url>
