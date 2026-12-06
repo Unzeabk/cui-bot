@@ -1,5 +1,62 @@
 [
  {
+  "kind": "position",
+  "time_iso": "2026-12-06T13:58:06.190542+03:00",
+  "rubric": "",
+  "fly": "Меньше денег, больше смен",
+  "headline": "Сделка профсоюзов с Mercedes лишь откладывает слом немецкой индустрии",
+  "subhead": "Инвестиции в заводы в обмен на бесплатные часы не спасут автопром от китайских цен",
+  "paragraphs": [
+   "[Mercedes-Benz](https://www.politico.eu/article/mercedes-rules-out-closing-german-factories-after-deal-with-unions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) пообещал вложить более [7 млрд евро](https://meduza.io/news/2026/12/06/mercedes-soglasilsya-ne-zakryvat-zavody-v-germanii-v-obmen-na-eto-sotrudniki-budut-rabotat-bolshe-bez-dopolnitelnoy-oplaty) в немецкие заводы и отказаться от их закрытия, а профсоюзы согласились на дополнительные 2,5 часа работы в неделю без доплаты. Сделка выглядит как победа социального партнерства перед лицом китайской конкуренции.",
+   "Но бесплатные часы и сокращение надбавок не изменят структуру затрат на фоне исхода Ford и сокращений в Volkswagen, когда европейский автопром пытается выжить за счет собственных работников.",
+   "{\n  \"rewritten_paragraph\": \"Разумнее было бы признать исчерпанность старой модели немецкого автопрома вместо того, чтобы консервировать убыточные мощности через урезание доходов персонала до 2031 года.\"\n}"
+  ],
+  "final": "",
+  "topic_key": "business",
+  "message_id": 355,
+  "cover": "cover-position-20261206-1358.jpg",
+  "telegraph": "",
+  "place": {
+   "name": "Штутгарт",
+   "lat": 48.77,
+   "lon": 9.18,
+   "scale": "region"
+  },
+  "seo_title": "Mercedes-Benz вложит 7 млрд евро в заводы ради спасения автопрома",
+  "seo_description": "Mercedes-Benz пообещал инвестировать более 7 млрд евро в немецкие заводы, а профсоюзы согласились на 2,5 часа работы в неделю без доплаты до 2031 года.",
+  "entities": [
+   {
+    "name": "Mercedes-Benz",
+    "type": "org"
+   },
+   {
+    "name": "Ford",
+    "type": "org"
+   },
+   {
+    "name": "Volkswagen",
+    "type": "org"
+   },
+   {
+    "name": "автопром",
+    "type": "topic"
+   }
+  ],
+  "visuals": {
+   "blocks": [
+    {
+     "value": "2,5 часа",
+     "caption": "дополнительной работы в неделю без доплаты приняли профсоюзы",
+     "type": "figure",
+     "para": -1,
+     "source": "Mercedes-Benz"
+    }
+   ],
+   "v": 11,
+   "r": 6
+  }
+ },
+ {
   "kind": "analysis",
   "time_iso": "2026-12-06T11:36:21.168474+03:00",
   "rubric": "",
@@ -16099,9 +16156,9 @@
    "blocks": [],
    "places": [
     {
-     "name": "НАССАУ",
-     "lat": 25.048,
-     "lon": -77.3554,
+     "name": "ГОНКОНГ",
+     "lat": 22.3193,
+     "lon": 114.1694,
      "scale": "country"
     },
     {
@@ -16112,8 +16169,8 @@
     },
     {
      "name": "НИЖНИЙ НОВГОРОД",
-     "lat": 56.2965,
-     "lon": 43.9361,
+     "lat": 56.3269,
+     "lon": 44.0059,
      "scale": "country"
     },
     {
