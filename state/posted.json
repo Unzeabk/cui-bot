@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-11-29T19:47:07.278704+03:00",
-  "time": "29.11 19:47",
-  "rubric": "tech",
-  "form": "вопрос",
-  "layout": "от цифры",
-  "optics": [
-   "предел физики",
-   "обменник"
-  ],
-  "topic_key": "starlink-iran-pentagon-2026",
-  "headline": "Как Иран использовал терминалы Starlink против американских военных",
-  "fly": "Святная связь",
-  "subhead": "Пентагон использовал наземные тарифы для дронов, пока Илон Маск искал дыры в системе.",
-  "final": "",
-  "actor": "spacex",
-  "main_title": "WP: Иран использовал Starlink для атак по США. Маск пришел в ярость и ужесточил правила доступа к системе",
-  "sources": [
-   "https://novayagazeta.eu/articles/2026/11/29/wp-iran-ispolzoval-starlink-dlia-atak-po-ssha-mask-prishel-v-iarost-i-uzhestochil-pravila-dostupa-k-sisteme-news",
-   "https://www.bfm.ru/news/625354",
-   "https://meduza.io/news/2026/11/29/the-washington-post-iran-ispolzoval-starlink-ilona-maska-dlya-koordinatsii-udarov-po-amerikanskim-voennym-ob-ektam-na-blizhnem-vostoke",
-   "https://theins.ru/news/300119"
-  ],
-  "message_id": 289,
-  "slot": "2026-11-29 37 16 * * *"
- },
- {
   "time_iso": "2026-11-29T22:09:11.159998+03:00",
   "time": "29.11 22:09",
   "rubric": "usa",
@@ -1646,5 +1620,23 @@
   ],
   "message_id": 357,
   "slot": "2026-12-06 37 16 * * *"
+ },
+ {
+  "time_iso": "2026-12-06T20:55:56.473246+03:00",
+  "time": "06.12 20:55",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "economy",
+  "headline": "Лимиты на бензин стали новой нормой для заправок",
+  "fly": "Топливный голод",
+  "final": "",
+  "main_title": "«Татнефть» ограничила продажу бензина на заправках по всей России — и запретила набирать его в канистры",
+  "sources": [
+   "https://www.amic.ru/news/aleksandr-novak-rasskazal-o-neprostoy-situacii-na-toplivnom-rynke-598253",
+   "https://meduza.io/news/2026/12/06/tatneft-ogranichila-prodazhu-benzina-na-zapravkah-po-vsey-rossii-i-zapretila-nabirat-ego-v-kanistry"
+  ],
+  "message_id": 358,
+  "slot": "2026-12-06 52 17 * * *"
  }
 ]
