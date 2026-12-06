@@ -1,5 +1,215 @@
 [
  {
+  "kind": "analysis",
+  "time_iso": "2026-12-06T11:36:21.168474+03:00",
+  "rubric": "",
+  "fly": "В темноте и в обиде",
+  "headline": "Иран впервые за 47 лет останется без нефтяных денег",
+  "subhead": "Морская блокада США совпала с физическим дефицитом газа. Свет в Тегеране уже гасят по таймеру.",
+  "paragraphs": [
+   "Жители Тегерана сверяют привычные дела с таймером в телефоне. Столичная распределительная компания ввела ежедневные [двухчасовые веерные отключения](https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html) электричества, чтобы удержать городскую сеть от неконтролируемого сбоя. Владельцам умных счетчиков оставляют ровно 15 минут: если после предупреждения потребление тока не падает, реле глушат дистанционно прямо с центрального пульта. Для страны с населением в 92 миллиона человек дефицит энергии перестал быть абстрактным риском из министерских отчетов и превратился в принудительный график темноты.",
+   "Снаружи этот кризис ускоряет жесткая морская блокада американского флота. Выступая на оборонном форуме в Президентской библиотеке Рональда Рейгана, директор ЦРУ Джон Рэтклифф объявил, что по итогам года Иран [впервые за 47 лет](https://www.vedomosti.ru/business/news/2026/12/06/1418375-tsru-iran-vpervie) полностью лишится доходов от экспорта нефти. В Белом доме дают понять, что отдельная сделка с Тегераном для завершения войны США не требуется. Стратегия Вашингтона сведена к расчету на истощение: экономическое давление сделает свое дело, и руководство исламской республики попросту выдохнется.",
+   "Иранские власти пытаются переломить осаду дипломатическими ультиматумами. Председатель парламента Мохаммад-Багер Галибаф объявил, что любые переговоры исключены без выполнения семи условий Тегерана, среди которых снятие блокады, открытие Ормузского пролива для танкеров и разморозка зарубежных активов. Однако пока спикер призывает повысить цену морской блокады для противника, физическое кольцо вокруг страны сжимается быстрее дипломатического. Экспортная труба перекрыта, а внутренний баланс топлива трещит под собственной нагрузкой.",
+   "Привычное объяснение происходящего списывает все на удары и блокаду, но главная ловушка кроется в застарелом износе системы. Настоящий разбор отвечает на три вопроса. Почему обладатель вторых по объему запасов газа на планете входит в зиму с дефицитом генерации? Каким образом вывод из строя четырех технологических заводов обвалил курс риала в историческое пике? И где пролегает предел прочности инфраструктуры, полностью отрезанной от западных компрессоров и свободных кредитов?",
+   "Разрыв между привычным санкционным фоном и физической реальностью первыми признали правительственные чиновники. В ноябре официальный представитель кабинета министров Фатеме Мохаджерани объявила, что предстоящей зимой суточный дефицит природного газа вырастет до 430 миллионов кубометров. В прошлые годы этот показатель держался около 300 миллионов. Разница в 130 миллионов кубометров ежедневно отсекает от снабжения целые промышленные кластеры, переводя топливный голод из финансовых сводок на заводские конвейеры.",
+   "Основной урон пришелся по узким местам первичной технологической переработки. Управляющий директор Национальной иранской газовой компании Саид Таваколи связал растущую брешь с прямым повреждением четырех специализированных заводов в ходе войны. Удары вывели из строя 230 миллионов кубометров суточной мощности подготовки сырья. Заводские бригады смогли вернуть в строй лишь около 106 миллионов кубометров в сутки, после чего быстрый ремонт уперся в отсутствие сложного импортного оборудования.",
+   "Каскадный сбой переработки моментально ударил по генерации тока. Еще в августе министр энергетики Аббас Алиабади констатировал, что с начала военной операции 28 февраля электростанции суммарно потеряли 4200 мегаватт установленной мощности. Для национальной энергосистемы одновременная потеря такого объема стала критической. Без устойчивой подачи газа тепловые станции вынуждены жечь мазут и дизельное топливо либо глушить агрегаты, сокращая подачу киловатт-часов в крупные промышленные узлы.",
+   "Внешние разрушения легли на почву, годами подготовленную хроническим износом инфраструктуры. Иран сталкивался с дефицитом газа и веерными отключениями еще до начала февральской кампании коалиции. Государственные субсидии десятилетиями раздували неэффективный перерасход энергии, а санкции США перекрыли доступ к зарубежным технологиям добычи. Военные потери оборудования лишь ускорили падение системы, работавшей на пределе амортизации задолго до появления американских кораблей у побережья.",
+   "Энергетический баланс республики держится на жесткой сырьевой монокультуре. По данным Al Jazeera, около 86% электроэнергии в стране вырабатывается на природном газе. При падении давления в трубопроводах турбины экстренно переводят на резервный мазут или солярку, однако логистика доставки жидкого топлива не справляется с объемами топки. Другие источники генерации не способны компенсировать технологический провал: АЭС «Бушер» дает лишь 2% электричества, каскады гидроэлектростанций закрывают около 5%, а специализированные нефтяные станции обеспечивают порядка 7%. Выключение газовой составляющей автоматически парализует базовые мощности.",
+   "География блэкаутов быстро вышла за пределы столицы. Национальная газовая компания объявила об угрозе масштабных перебоев со снабжением сразу в 11 из 31 провинции исламской республики. Острее всего нехватка топлива ощущается в северных регионах: прикаспийском Мазендеране, а также пограничных с Туркменией Голестане и Северном Хорасане. Глава национальной электрической компании Tavanir Мохаммад Аллахдад распорядился ввести повсеместные ограничения распределения тока. Жесткое ручное нормирование остается последней мерой, удерживающей общую энергосистему от каскадного коллапса и полного разделения на изолированные районы.",
+   "Физический голод инфраструктуры немедленно транслируется в ценники и валютный курс. Остановка фабрик и вынужденный простой заводов подстегнули товарный дефицит, из-за чего годовая инфляция превысила 85%. Национальная валюта спикировала на историческое дно: на открытом рынке за один доллар США дают уже порядка 3 миллионов риалов. Президент Масуд Пезешкиан публично призывает промышленников и рядовых граждан снижать потребление, но подобные обращения не способны остановить раскручивание маховика цен. Без гарантированной подачи киловатт-часов финансовая стабильность государства окончательно теряет опору.",
+   "Тегеран пытается компенсировать технологическую брешь форсированными мерами на местах. Временно исполняющий обязанности министра нефти Хамид Бовард рассчитывает подключить новые газовые скважины и распределительный трубопровод, добавив в систему от 32 до 34 миллионов кубометров сырья в сутки уже к началу декабря. До конца месяца чиновники обещают снова ввести в эксплуатацию технологические фазы 5, 6 и 14 на газоперерабатывающих комплексах. Одновременно правительство развернуло масштабную кампанию за экономию домашнего отопления: за счет снижения температуры батарей в жилом секторе власти рассчитывают сберечь еще 100 миллионов кубометров газа ежедневно.",
+   "Однако попытки заткнуть системную дыру локальными ремонтами разбиваются о фундаментальный закон пластового давления. Газовые резервуары страны неотвратимо истощаются после десятилетий непрерывной эксплуатации. Чтобы поддерживать отдачу на зрелых месторождениях, добывающей отрасли требуются современные дожимные компрессорные станции. Без них падение пластового давления неминуемо приведет к дальнейшему обвалу добычи. Одновременно Ирану критически необходимы технологии сжижения природного газа для запуска коммерческого экспорта СПГ, но доступ к этому оборудованию годами блокировали американские санкции.",
+   "Здесь включается жесткая жертвенная бухгалтерия, хорошо знакомая по энергетическим тупикам позднего СССР. Государство вынуждено выбирать, что пустить под нож в первую очередь: бытовой комфорт граждан, поставки сырья на нефтехимические заводы или загрузку металлургических комбинатов. Призывы экономить тепло внутри страны плохо стыкуются с официальной риторикой внешней несгибаемости. Внутренний ресурс системы практически исчерпан, а попытка закрыть дефицит в 430 миллионов кубометров за счет отключения батарей в спальных районах лишь переносит издержки блокады на плечи рядовых потребителей.",
+   "На дипломатическом уровне руководство республики делает вид, что владеет инициативой. Спикер парламента Мохаммад-Багер Галибаф настаивает, что переговоры с Вашингтоном не начнутся без выполнения семи жестких условий Тегерана. Иран требует отмены односторонних санкций, размораживания счетов, предоставления исключений для экспорта энергоносителей и свободного прохода судов через Ормузский пролив. Но пока спикер публично призывает сделать блокаду США бесполезной, правительство лишь перекладывает дефицитные кубометры из одной замерзающей провинции в другую.",
+   "Устойчивость иранской энергетической системы все еще опирается на запас прочности, накопленный за полвека жизни в изоляции. Внутренняя инженерная школа страны обладает внушительным опытом и квалификацией, позволяющей поддерживать отрасль без официальной сервисной поддержки зарубежных вендоров. Местные бригады способны самостоятельно латать повреждения на нефтегазовых промыслах, восстанавливать поврежденные участки трубопроводов и возвращать в строй ключевые технологические линии. Иран неоднократно доказывал умение удерживать сложнейшие добывающие комплексы на плаву даже в условиях многолетнего эмбарго на поставку заводских деталей.",
+   "Однако масштаб нынешних военных разрушений окончательно перечеркивает кустарные методы ремонта. Даже в случае достижения компромисса с Вашингтоном восстановление зрелых газовых месторождений потребует колоссального притока внешнего капитала и передовых компрессорных технологий. Расчет Тегерана на финансовую и инженерную помощь со стороны Китая или России наталкивается на геополитическую неопределенность. Ни один зарубежный партнер не готов рисковать миллиардными инвестициями в модернизацию иранской энергетики, пока над ключевыми портами сохраняется режим американской морской блокады, а угроза бессрочных санкций парализует любые коммерческие расчеты.",
+   "В этой точке стратегия Соединенных Штатов начинает приносить результат без новых военных ударов. Ожидание руководства ЦРУ, что исламская республика попросту выдохнется под грузом экономических потерь, опирается на непреложную физику инфраструктурного износа. У государства больше не осталось ни нефтяных доходов для закупки импорта, ни технологического запаса прочности, чтобы бесконечно оттягивать системный блэкаут. Пока политики формулируют списки условий для будущих переговоров, в тегеранских квартирах продолжает работать безжалостный таймер, отсчитывая последние минуты до щелчка автоматического реле."
+  ],
+  "final": "",
+  "topic_key": "newmarkets",
+  "message_id": 354,
+  "cover": "cover-analysis-20261206-1133.jpg",
+  "telegraph": "https://cuibono.press/p/2026-12-06-newmarkets",
+  "place": {
+   "name": "Тегеран",
+   "lat": 35.69,
+   "lon": 51.39,
+   "scale": "country"
+  },
+  "seo_title": "Иран впервые за 47 лет остался без нефтяных доходов из-за блокады США",
+  "seo_description": "Из-за морской блокады США и дефицита газа Иран впервые за 47 лет лишится доходов от экспорта нефти. В стране вводят веерные отключения света.",
+  "entities": [
+   {
+    "name": "Иран",
+    "type": "place"
+   },
+   {
+    "name": "США",
+    "type": "place"
+   },
+   {
+    "name": "ЦРУ",
+    "type": "org"
+   },
+   {
+    "name": "Тегеран",
+    "type": "place"
+   }
+  ],
+  "visuals": {
+   "blocks": [
+    {
+     "title": "Рост суточного дефицита газа",
+     "a": {
+      "label": "прошлые годы",
+      "value": "300 млн",
+      "caption": "кубометров"
+     },
+     "b": {
+      "label": "зима",
+      "value": "430 млн",
+      "caption": "кубометров"
+     },
+     "type": "before_after",
+     "para": 4,
+     "source": "Кабинет министров Ирана"
+    },
+    {
+     "title": "Структура генерации электроэнергии",
+     "unit": "%",
+     "points": [
+      [
+       "Газ",
+       86.0
+      ],
+      [
+       "Нефтяные станции",
+       7.0
+      ],
+      [
+       "Гидроэлектростанции",
+       5.0
+      ],
+      [
+       "АЭС Бушер",
+       2.0
+      ]
+     ],
+     "highlight": 0,
+     "kind": "bar",
+     "type": "chart",
+     "para": 8,
+     "source": "Al Jazeera"
+    },
+    {
+     "quote": "Государство вынуждено выбирать, что пустить под нож в первую очередь: бытовой комфорт граждан, поставки сырья на нефтехимические заводы или загрузку металлургических комбинатов.",
+     "type": "pull",
+     "para": 13,
+     "source": ""
+    }
+   ],
+   "place": {
+    "name": "ТЕГЕРАН",
+    "lat": 35.6892,
+    "lon": 51.389,
+    "scale": "city",
+    "region": "Тегеран, Иран",
+    "title": "Тегеран"
+   },
+   "v": 11,
+   "r": 6
+  },
+  "en": {
+   "title": "Iran to be left without oil revenues for first time in 47 years",
+   "subtitle": "An American naval blockade coincides with a physical gas deficit. Power in Tehran is already rationed by the clock.",
+   "description": "An American naval blockade and acute gas shortages leave Iran facing blackouts, triple-digit inflation and the total loss of oil export revenues.",
+   "paragraphs": [
+    "Tehran's residents now plan their daily routines around their telephone timers. The capital's power distribution company has introduced daily [two-hour rolling blackouts](https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html) to keep the municipal grid from an uncontrolled failure. Owners of smart meters are granted precisely 15 minutes: if electricity consumption does not drop following a warning, relays are disconnected remotely from central dispatch. For a country of 92m people, energy shortages have ceased to be an abstract risk in ministerial reports and have become an enforced schedule of darkness.",
+    "From outside, the crisis is accelerated by a tight American naval blockade. Speaking at a defence forum at the Ronald Reagan Presidential Library, John Ratcliffe, the director of the CIA, announced that by the end of the year Iran would, [for the first time in 47 years](https://www.vedomosti.ru/business/news/2026/12/06/1418375-tsru-iran-vpervie), lose its oil export revenues entirely. The White House has made it clear that a separate deal with Tehran is not required to end the war. Washington's strategy relies on attrition: economic pressure will run its course, and the Islamic Republic's leadership will simply run out of steam.",
+    "Iranian authorities are attempting to break the siege with diplomatic ultimatums. Mohammad-Bagher Ghalibaf, the parliamentary speaker, has declared that talks are out of the question without seven conditions being met, including lifting the blockade, reopening the Strait of Hormuz to tankers and unfreezing overseas assets. Yet while the speaker calls for raising the cost of the naval blockade for the adversary, the physical ring around the country is tightening faster than diplomacy can move. Export pipelines are cut, and the domestic fuel balance is buckling under its own weight.",
+    "Conventional explanations attribute everything to military strikes and the blockade, but the principal trap lies in chronic systemic decay. This analysis answers three questions. Why is the holder of the world's second-largest natural gas reserves entering winter with a generation shortfall? How did the disabling of four processing facilities send the rial into a historic nosedive? And where lies the breaking point for an infrastructure entirely severed from Western compressors and credit?",
+    "Government officials were the first to acknowledge the gap between the familiar sanctions regime and physical reality. In November Fatemeh Mohajerani, a government spokeswoman, announced that the daily natural gas deficit would reach 430m cubic metres this winter. In previous years the figure hovered around 300m. A shortfall of an extra 130m cubic metres a day cuts off entire industrial clusters, moving fuel scarcity from financial bulletins to assembly lines.",
+    "The primary damage occurred at upstream processing bottlenecks. Saeed Tavakoli, managing director of the National Iranian Gas Company, attributed the widening gap to direct damage sustained by four specialised processing plants during the conflict. The strikes knocked out 230m cubic metres a day of processing capacity. Repair crews managed to restore only about 106m cubic metres a day before repairs stalled for lack of sophisticated imported equipment.",
+    "The cascading failure in gas processing struck power generation immediately. In August Abbas Aliabadi, the energy minister, noted that power stations had lost a cumulative 4,200 megawatts of installed capacity since the military campaign began on 28 February. For the national grid, losing that much capacity at once was critical. Without stable gas deliveries, thermal power stations must burn heavy fuel oil and diesel or shut down turbines, curtailing supplies to major industrial hubs.",
+    "External destruction fell on ground prepared by years of chronic wear and tear. Iran was already struggling with gas shortages and rolling blackouts before the coalition's February campaign. State subsidies had long encouraged waste, while American sanctions blocked access to foreign extraction technology. The loss of hardware in the war merely accelerated the decline of a system operating at its physical limits long before American warships appeared off the coast.",
+    "The republic's energy balance rests on a single fuel. According to Al Jazeera, roughly 86% of the country's electricity is generated from natural gas. When pipeline pressure drops, turbines are switched to reserve fuel oil or diesel, but transport logistics cannot meet furnace demand. Other generation sources cannot offset the shortfall: the Bushehr nuclear plant provides just 2% of electricity, hydroelectric cascades cover about 5%, and oil-fired stations provide roughly 7%. Knocking out gas automatically paralyses baseload capacity.",
+    "The geography of blackouts has quickly expanded beyond the capital. The National Iranian Gas Company warned of widespread supply disruptions across 11 of the republic's 31 provinces. The fuel shortage is felt most acutely in the northern regions: Mazandaran on the Caspian Sea, and Golestan and North Khorasan on the Turkmen border. Mohammad Allahdad, the head of Tavanir, the state electricity company, ordered nationwide power rationing. Rigorous manual rationing is the last measure keeping the grid from a cascading collapse and a break-up into isolated islands.",
+    "Physical scarcity immediately feeds through to prices and the exchange rate. Factory closures and plant downtime have exacerbated goods shortages, pushing annual inflation above 85%. The rial has hit a historic low: on the open market, one US dollar buys roughly 3m rials. President Masoud Pezeshkian has publicly urged industrialists and citizens to cut consumption, but such appeals cannot halt the price spiral. Without guaranteed electricity, the state's financial stability loses its last footing.",
+    "Tehran is trying to plug the gap with emergency local measures. Hamid Bovard, the acting oil minister, plans to connect new gas wells and a distribution pipeline, adding 32m to 34m cubic metres of raw gas a day by early December. Officials promise to recommission processing phases 5, 6 and 14 at gas plants by the end of the month. Concurrently, the government has launched a drive to cut domestic heating: by lowering radiator temperatures in residential blocks, authorities hope to save another 100m cubic metres of gas daily.",
+    "Yet attempts to patch a systemic hole with quick fixes run up against reservoir physics. Iran's gas fields are depleting after decades of continuous exploitation. Maintaining yields at mature fields requires modern booster compressor stations. Without them, falling reservoir pressure will inevitably depress output further. Iran also urgently needs liquefaction technology to launch commercial LNG exports, but access to this equipment has been barred by American sanctions for years.",
+    "This involves grim triage reminiscent of late-Soviet energy crises. The state must choose what to sacrifice first: domestic heating, feedstock for petrochemical plants, or power to steel mills. Calls to save heat at home sit uneasily with official rhetoric of defiance. Domestic reserves are virtually spent, and attempting to cover a 430m-cubic-metre deficit by chilling residential radiators merely shifts the burden of the blockade onto ordinary consumers.",
+    "Diplomatically, the regime feigns control. Mr Ghalibaf, the parliamentary speaker, insists that talks with Washington will not begin without Iran's seven demands being met. Tehran wants unilateral sanctions lifted, accounts unfrozen, energy export waivers granted, and free passage through the Strait of Hormuz restored. But while the speaker talks of rendering the American blockade useless, the government is merely shunting scarce cubic metres between freezing provinces.",
+    "The Iranian energy system still relies on a resilience built over half a century of isolation. The country's engineers have considerable experience in keeping the industry running without official support from foreign vendors. Local crews can patch damage at oil and gas fields, repair pipeline sections, and return key processing units to service. Iran has repeatedly demonstrated an ability to keep complex extraction facilities operating even under long-standing embargoes on spare parts.",
+    "Yet the scale of the current military destruction renders improvisations inadequate. Even if a compromise with Washington were reached, rehabilitating mature gas fields would require vast inflows of foreign capital and advanced compressor technology. Tehran's hopes for financial and engineering help from China or Russia face geopolitical obstacles. No foreign partner will risk billions of dollars modernising Iran's energy sector while an American naval blockade covers its main ports and the threat of indefinite sanctions paralyses commercial transactions.",
+    "At this point, America's strategy is achieving results without further military strikes. The CIA's expectation that the Islamic Republic will simply exhaust itself under economic pressure is grounded in the hard physics of infrastructural decay. The state has neither oil revenues to pay for imports nor the engineering leeway to avert a systemic blackout indefinitely. While politicians draft preconditions for future negotiations, timers in Tehran's flats continue to tick down the final minutes until the relay clicks."
+   ],
+   "model": "gemini-3.8-flash",
+   "visuals": {
+    "blocks": [
+     {
+      "title": "Surging daily gas deficit",
+      "a": {
+       "label": "past years",
+       "value": "300m",
+       "caption": "cubic metres"
+      },
+      "b": {
+       "label": "winter",
+       "value": "430m",
+       "caption": "cubic metres"
+      },
+      "type": "before_after",
+      "para": 4,
+      "source": "Iranian cabinet"
+     },
+     {
+      "title": "Electricity generation mix",
+      "unit": "%",
+      "points": [
+       [
+        "Gas",
+        86.0
+       ],
+       [
+        "Oil-fired plants",
+        7.0
+       ],
+       [
+        "Hydropower",
+        5.0
+       ],
+       [
+        "Bushehr nuclear plant",
+        2.0
+       ]
+      ],
+      "highlight": 0,
+      "kind": "bar",
+      "type": "chart",
+      "para": 8,
+      "source": "Al Jazeera"
+     },
+     {
+      "quote": "The state is forced to choose what to sacrifice first: domestic comfort, feedstock supplies to petrochemical plants or output at steel mills.",
+      "type": "pull",
+      "para": 13,
+      "source": ""
+     }
+    ],
+    "place": {
+     "name": "ТЕГЕРАН",
+     "lat": 35.6892,
+     "lon": 51.389,
+     "scale": "city",
+     "region": "Tehran, Iran",
+     "title": "Tehran"
+    }
+   },
+   "vis_key": "[[{\"a\": {\"caption\": \"кубометров\", \"label\": \"прошлые годы\", \"value\": \"300 млн\"}, \"b\": {\"caption\": \"кубометров\", \"label\": \"зима\", \"value\": \"430 млн\"}, \"para\": 4, \"source\": \"Кабинет министров Ирана\", \"title\": \"Рост суточного дефицита газа\", \"type\": \"before_after\"}, {\"highlight\": 0, \"kind\": \"bar\", \"para\": 8, \"points\": [[\"Газ\", 86.0], [\"Нефтяные станции\", 7.0], [\"Гидроэлектростанции\", 5.0], [\"АЭС Бушер\", 2.0]], \"source\": \"Al Jazeera\", \"title\": \"Структура генерации электроэнергии\", \"type\": \"chart\", \"unit\": \"%\"}, {\"para\": 13, \"quote\": \"Государство вынуждено выбирать, что пустить под нож в первую очередь: бытовой комфорт граждан, поставки сырья на нефтехимические заводы или загрузку металлургических комбинатов.\", \"source\": \"\", \"type\": \"pull\"}], {\"lat\": 35.6892, \"lon\": 51.389, \"name\": \"ТЕГЕРАН\", \"region\": \"Тегеран, Иран\", \"scale\": \"city\", \"title\": \"Тегеран\"}]"
+  }
+ },
+ {
   "kind": "note",
   "time_iso": "2026-12-06T10:39:35.180521+03:00",
   "rubric": "postsoviet",
@@ -15902,8 +16112,8 @@
     },
     {
      "name": "НИЖНИЙ НОВГОРОД",
-     "lat": 56.3269,
-     "lon": 44.0059,
+     "lat": 56.2965,
+     "lon": 43.9361,
      "scale": "country"
     },
     {
