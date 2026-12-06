@@ -1638,5 +1638,31 @@
   ],
   "message_id": 358,
   "slot": "2026-12-06 52 17 * * *"
+ },
+ {
+  "time_iso": "2026-12-06T22:11:29.909014+03:00",
+  "time": "06.12 22:11",
+  "rubric": "usa",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "сдвиг горизонта",
+   "разумные по одному"
+  ],
+  "topic_key": "wall-street-23-hour-trading-2026",
+  "headline": "Биржи Уолл-стрит открывают торги на двадцать три часа",
+  "fly": "Колокол замолчит",
+  "subhead": "Традиционная сессия уступает место круглосуточному конвейеру для глобальных инвесторов",
+  "final": "",
+  "actor": "nasdaq",
+  "main_title": "❗️🇺🇸#торги #сша \nСегодня - Nasdaq и NYSE запускают торги в режиме 23/5 (23 часа в день, 5 дней в неделю)\n\nТорги будут проходить с 21:00…",
+  "sources": [
+   "https://t.me/markettwits/396112",
+   "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+   "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+   "https://www.wsj.com/finance/stocks/stock-exchanges-will-be-open-all-night-traders-plan-to-wait-until-morning-7e2268d7?mod=rss_markets_main"
+  ],
+  "message_id": 359,
+  "slot": "2026-12-06 7 19 * * *"
  }
 ]
