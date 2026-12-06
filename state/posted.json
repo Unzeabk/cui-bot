@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-11-29T12:42:19.220065+03:00",
-  "time": "29.11 12:42",
-  "rubric": "abroad",
-  "form": "портрет",
-  "layout": "от предмета",
-  "optics": [
-   "теневой двойник",
-   "разумные по одному"
-  ],
-  "topic_key": "tether-kaspersky-bezrodnykh-stake",
-  "headline": "Бывший топ-менеджер Касперского оказался тайным совладельцем Tether",
-  "fly": "Вне зоны видимости",
-  "subhead": "Его фонд вместе с эмитентом USDT вкладывается в разработчиков инфраструктуры для биткоина.",
-  "final": "",
-  "actor": "tether",
-  "main_title": "Бывший топ-менеджер «Касперского» оказался владельцем тайной доли в компании, управляющей крупнейшим в мире стейблкоином",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/11/29/byvshiy-top-menedzher-kasperskogo-okazalsya-vladelcem-taynoy-doli-v-kompanii-a813187",
-   "https://t.me/banksta/106436"
-  ],
-  "message_id": 286,
-  "slot": "2026-11-29 37 9 * * *"
- },
- {
   "time_iso": "2026-11-29T13:58:13.734483+03:00",
   "time": "29.11 13:58",
   "rubric": "position",
@@ -1643,5 +1619,24 @@
   ],
   "message_id": 354,
   "slot": "2026-12-06 22 8 * * *"
+ },
+ {
+  "time_iso": "2026-12-06T13:58:07.352788+03:00",
+  "time": "06.12 13:58",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "business",
+  "headline": "Сделка профсоюзов с Mercedes лишь откладывает слом немецкой индустрии",
+  "fly": "Меньше денег, больше смен",
+  "final": "",
+  "main_title": "Mercedes rules out closing German factories after deal with unions",
+  "sources": [
+   "https://meduza.io/news/2026/12/06/mercedes-soglasilsya-ne-zakryvat-zavody-v-germanii-v-obmen-na-eto-sotrudniki-budut-rabotat-bolshe-bez-dopolnitelnoy-oplaty",
+   "https://www.ft.com/content/6ddd820f-3be2-463c-a0eb-6cd8c5ed07c9?syn-25a6b1a6=1",
+   "https://www.politico.eu/article/mercedes-rules-out-closing-german-factories-after-deal-with-unions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+  ],
+  "message_id": 355,
+  "slot": "2026-12-06 52 10 * * *"
  }
 ]
