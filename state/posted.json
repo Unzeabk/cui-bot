@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-11-29T08:41:46.737309+03:00",
-  "time": "29.11 08:41",
-  "rubric": "tech",
-  "form": "вопрос",
-  "layout": "от развязки",
-  "optics": [
-   "предел физики",
-   "спектакль"
-  ],
-  "topic_key": "sber-fotonnyy-процессор-ai",
-  "headline": "Зачем Сбер создал оптический чип для искусственного интеллекта?",
-  "fly": "Свет в конце тоннеля",
-  "subhead": "Схема берет на себя ресурсоёмкие матричные вычисления, но от традиционной электроники не избавляет.",
-  "final": "",
-  "actor": "sberbank",
-  "main_title": "Новый оптоэлектронный тензорный процессор Сбера выполняет триллион операций в секунду",
-  "sources": [
-   "https://www.ng.ru/news/851841.html",
-   "https://www.ng.ru/news/851842.html"
-  ],
-  "message_id": 284,
-  "slot": "2026-11-29 37 5 * * *"
- },
- {
   "time_iso": "2026-11-29T10:42:29.172684+03:00",
   "time": "29.11 10:42",
   "rubric": "europe",
@@ -1644,5 +1620,30 @@
   ],
   "message_id": 352,
   "slot": "2026-12-06 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-06T10:39:36.179098+03:00",
+  "time": "06.12 10:39",
+  "rubric": "postsoviet",
+  "form": "абсурд как явление",
+  "layout": "от предмета",
+  "optics": [
+   "спектакль",
+   "предел физики"
+  ],
+  "topic_key": "central-asia-electricity-spot-market-remit",
+  "headline": "Четыре страны создают биржу электричества на рвущихся советских проводах",
+  "fly": "По линии наименьшего сопротивления",
+  "subhead": "Тендер при поддержке Всемирного банка рассчитан на два года, но сети страдают от устаревшей инфраструктуры.",
+  "final": "",
+  "actor": "kazakhstan",
+  "main_title": "Central Asian states striving to improve electricity distribution network",
+  "sources": [
+   "https://eurasianet.org/central-asian-states-striving-to-improve-electricity-distribution-network",
+   "https://eurasianet.org/china-central-asia-transport-links-expanding-rapidly",
+   "https://thediplomat.com/2026/12/jai-ho-a-strategic-triad-is-finally-coming-together-in-the-indo-pacific/"
+  ],
+  "message_id": 353,
+  "slot": "2026-12-06 37 7 * * *"
  }
 ]
