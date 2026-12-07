@@ -1609,5 +1609,29 @@
   ],
   "message_id": 366,
   "slot": "2026-12-07 22 12 * * *"
+ },
+ {
+  "time_iso": "2026-12-07T17:11:10.570309+03:00",
+  "time": "07.12 17:11",
+  "rubric": "tech",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "предел физики",
+   "теневой двойник"
+  ],
+  "topic_key": "lg-energy-solution-cyberattack-2026",
+  "headline": "Крупнейший производитель батарей остановил заводы из-за атаки на облако",
+  "fly": "Код от выключателя",
+  "subhead": "Киберпреступники добрались до систем LG Energy Solution через общую IT-инфраструктуру",
+  "final": "",
+  "actor": "lg energy solution",
+  "main_title": "Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide",
+  "sources": [
+   "https://oilprice.com/Latest-Energy-News/World-News/Cyberattack-Forces-LG-Energy-Solution-to-Halt-Battery-Production-Worldwide.html",
+   "https://therecord.media/lg-energy-cyberattack-factories"
+  ],
+  "message_id": 367,
+  "slot": "2026-12-07 7 14 * * *"
  }
 ]
