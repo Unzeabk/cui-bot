@@ -1,5 +1,226 @@
 [
  {
+  "kind": "analysis",
+  "time_iso": "2026-12-07T15:45:59.738550+03:00",
+  "rubric": "",
+  "fly": "Мягкая посадка",
+  "headline": "Крупнейшие банки спасают «Самолет» за счёт акционеров",
+  "subhead": "Облигации девелопера взлетели на пятую часть, пока акции рушились. Госбанки и власти спешно переписывают законы ради одного должника.",
+  "paragraphs": [
+   "7 декабря 2026 года торговый стакан Московской биржи зафиксировал глубокий раскол внутри капитала одного эмитента. Котировки акций крупнейшего девелопера страны — группы «Самолет» — упали на [12,02% до 251,1 рубля](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) за бумагу, а на площадке Investing.com просадка достигала 22%. В ту же минуту биржевые облигации компании выпуска БО-П16 выросли на [17,88% до 571,5 рубля](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce), показав доходность к погашению в 134,67% годовых.",
+   "Разнонаправленное движение вызвала новость о согласовании комплексного плана санации и реструктуризации корпоративного долга. Держатели 15 выпусков биржевых облигаций с суммарным долгом на [80,9 млрд рублей](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) вздохнули с облегчением после двух случаев задержки выплат по купонам в 2026 году. В конце сентября компания объясняла задержку поздним зачислением средств, но к декабрю дефолтный риск стал очевиден всему рынку. Владельцы акций, напротив, увидели фактическую потерю стоимости бизнеса: финансовое спасение девелопера переносит весь денежный поток компании на обслуживание банковских обязательств.",
+   "Программа улучшения финансового профиля застройщика уже согласована с Минфином, Минстроем и Центральным банком ([Коммерсантъ](https://www.kommersant.ru/doc/9165291)). Всю текущую банковскую задолженность реструктурирует синдикат с участием «Сбера», ВТБ, Совкомбанка и Россельхозбанка с частичной капитализацией процентов. Для ускоренного запуска этой схемы Государственная дума сдвигает вступление в силу ФЗ № 253-ФЗ о добанкротной санации с июля 2027 года на январь 2027 года.",
+   "Спешное переписывание федерального законодательства под нужды одного заёмщика обнажило глубокую проблему всего девелоперского сектора. В этом разборе редакция раскрывает внутреннюю механику государственного вмешательства: кто в реальности оплатит заморозку кредитных выплат, почему чиновники предпочли ручную санацию прозрачной процедуре банкротства и как спасение одного гиганта подрывает доверие частных инвесторов к отечественному фондовому рынку.",
+   "Архитектура спасательной операции держится на соглашении о синдицированном кредите, в который вошли крупнейшие кредиторы страны — Сбербанк, ВТБ, Совкомбанк и Россельхозбанк. Банковский синдикат берет на себя реструктуризацию всей текущей корпоративной задолженности группы. Ключевой инструмент этой сделки — частичная капитализация начисленных процентов. Вместо вывода дефицитной ликвидности с операционных счетов застройщика кредиторы соглашаются прибавлять неоплаченные проценты к основному телу долга, снижая мгновенную финансовую нагрузку на компанию и защищая собственные балансы от формирования резких убытков.",
+   "Для юридической реализации такой схемы потребовалось прямое ускорение федерального законодательного процесса. В ноябре Государственная дума приняла в первом чтении законопроект, вносящий изменения в ФЗ № 253-ФЗ «О несостоятельности (банкротстве)» и вводящий механизм добанкротной санации. Изначально вступление нормативного акта в силу планировалось лишь на июль 2027 года. Однако согласованный с властями график реструктуризации потребовал сдвинуть нормативный срок на январь 2027 года — без этого спецрежима группа не смогла бы юридически закрепить новые условия перед кредиторами.",
+   "{\n  \"result\": \"По расчетам компании, комплексное соглашение о санации позволит перевести обязательства на условия, сопоставимые с договором синдицированного кредита, и сформировать достаточный денежный поток для выплат в ближайшие годы. Программу изменения финансового профиля уже официально согласовали Минфин, Минстрой и Центральный банк. Регуляторы и госбанки предотвращают кризис в инфраструктуре застройщика, представленного почти в 300 городах России и СНГ, однако цена этого спасения фиксируется на бирже: операционная выручка компании на годы вперёд уходит на обслуживание капитализированных процентов.\"\n}",
+   "Перспектива стандартной процедуры несостоятельности крупнейшего застройщика означала остановку площадок в [почти 300 городах](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) России и СНГ и массовую заморозку средств подрядчиков. С начала 2026 года, когда впервые проявились финансовые трудности группы, регуляторы искали способ избежать неконтролируемого дефолта. Компания уже дважды задерживала выплаты по доходам — в том числе в конце сентября 2026 года, когда срыв графика объяснили техническими причинами ([Коммерсантъ](https://www.kommersant.ru/doc/9165291)). Открытый дефолт по 15 выпускам облигаций на [80,9 млрд рублей](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) разрушил бы рынок корпоративного долга.",
+   "Здесь срабатывает механика «Разумных по одному»: каждый институциональный игрок действует логично и прагматично, но коллективный результат искажает рыночные механизмы. «Сбер», ВТБ, Совкомбанк и Россельхозбанк защищают собственные портфели от необходимости доначислять миллиардные резервы на возможные потери. Минфин, Минстрой и Центральный банк купируют социальные риски и предотвращают волну неплатежей в смежных отраслях. Однако эта прагматичная система защиты перекладывает всю финансовую ответственность на частных инвесторов, распределяя риски в пользу государственных и крупнейших частных кредиторов.",
+   "Заявленная цель санации — обеспечить достаточность денежного потока для обслуживания всех реструктурированных обязательств на ближайшие годы. Но юридическое подчинение компании кредиторам оставляет акционеров в роли заложников: операционный бизнес сохраняется, а капитализация размывается. Пока держатели облигаций БО-П16 фиксируют рост котировок на [17,88%](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce), биржевой стакан акций демонстрирует реальную цену государственной помощи. Ручное спасение системного игрока сохраняет стройки, но окончательно лишает инвесторов иллюзий о защищенности миноритарных долей.",
+   "Альтернатива административному спасению — банкротство по общей процедуре — неизбежно спровоцировала бы цепную реакцию во всем строительном секторе. Заморозка операций девелопера мгновенно заблокировала бы расчеты с тысячами подрядчиков, проектировщиков и поставщиков стройматериалов. Крупнейшие кредиторы, предоставившие средства под залог земельного банка и строящихся объектов, оказались бы перед необходимостью мгновенно формировать резервы на возможные потери. Именно страх перед системным сбоем в смежных отраслях заставил Минфин, Минстрой и Банк России оперативно поддержать схему санации.",
+   "В этой системе каждый институциональный участник действует строго рационально в рамках своих полномочий. Минстрой предотвращает заморозку площадок и рост числа обманутых дольщиков, Минфин защищает налоговые поступления регионов, а ЦБ купирует угрозу неплатежей в банковской системе. Кредитные организации — Сбербанк, ВТБ, Совкомбанк и Россельхозбанк — сохраняют качество кредитного портфеля, перенося выплаты на будущие периоды через капитализацию процентов. Однако сумма этих разумных шагов формирует коллизию, в которой институциональные риски перекладываются на наименее защищенных участников рынка.",
+   "В результате механизм добанкротной санации превращает застройщика в структуру с подчиненным капиталом. Операционный бизнес продолжается, стройки функционируют, а публичный долг формально обслуживается, но весь создаваемый денежный поток на ближайшие годы зафиксирован за банковским синдикатом. Акционеры девелопера оплачивают стабильность всей системы падением капитализации своих бумаг, оказываясь в положении последней инстанции, принимающей убытки от сдвига регуляторной модели.",
+   "Оговорка заключается в том, что комплексное соглашение о санации и ускоренный запуск ФЗ № 253-ФЗ с января 2027 года действительно дают девелоперу шансы избежать хаотичного разрушения. Реструктуризация задолженности перед «Сбером», ВТБ, Россельхозбанком и Совкомбанком с частичной капитализацией процентов сохраняет необходимую ликвидность на операционных счетах. Такой шаг позволяет компании генерировать денежный поток для обслуживания [15 выпусков облигаций](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) и закрыть текущие обязательства на ближайшие годы. Однако сгенерированные средства больше не принадлежат акционерному капиталу: их распределением отныне распоряжаются кредиторы, отмеряя ресурсы строго на поддержание жизнедеятельности стройплощадок.",
+   "В созданной конструкции регуляторы и государственные банки установили непреклонный приоритет публичного долга над долей владельцев компании. Взлет цены облигаций выпуска БО-П16 на [17,88% до 571,5 рубля](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) отчетливо показал, что держатели бумаг из общего долга в [80,9 млрд рублей](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) получили молчаливую гарантию регулятора. Девелопер продолжает работу в представительствах почти в 300 городах России и стран СНГ, предотвращая социальную напряженность на объектах. Однако сама экономика крупнейшего девелопера превращается из инвестиционного актива в подконтрольный механизм по обслуживанию накопленных процентных платежей, где капитал служит лишь подушкой безопасности для кредитных организаций.",
+   "Котировки на Московской бирже 7 декабря 2026 года подвели финальную черту под перераспределением прав. Спад котировок акций до [251,1 рубля](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) за бумагу зафиксировал рыночную оценку бизнеса, чьи будущие доходы заранее отписаны банковскому синдикату. Минфин, Минстрой и Центробанк предотвратили каскадный дефолт отрасли, ускоренно подвинув сроки внедрения законов о добанкротной санации. На площадке выиграли держатели долга, зафиксировавшие доходность в [134,67%](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) годовых, а всю цену государственной стабильности безоговорочно заплатили владельцы акций."
+  ],
+  "final": "",
+  "topic_key": "business",
+  "message_id": 366,
+  "cover": "cover-analysis-20261207-1538.jpg",
+  "telegraph": "https://cuibono.press/p/2026-12-07-business",
+  "place": {
+   "name": "Москва",
+   "lat": 55.75,
+   "lon": 37.61,
+   "scale": "country"
+  },
+  "seo_title": "Банки реструктурируют долг группы Самолет на 80,9 млрд рублей",
+  "seo_description": "Синдикат банков и власти согласовали программу санации группы «Самолет». Реструктуризация затронет облигационный долг компании на 80,9 млрд рублей.",
+  "entities": [
+   {
+    "name": "Самолет",
+    "type": "org"
+   },
+   {
+    "name": "Сбербанк",
+    "type": "org"
+   },
+   {
+    "name": "ВТБ",
+    "type": "org"
+   },
+   {
+    "name": "Банк России",
+    "type": "org"
+   },
+   {
+    "name": "реструктуризация долга",
+    "type": "topic"
+   }
+  ],
+  "visuals": {
+   "blocks": [
+    {
+     "title": "Ключевые вехи спасения группы Самолет",
+     "items": [
+      {
+       "date": "Конец сентября 2026 года",
+       "text": "Задержка выплат по купонам девелопера"
+      },
+      {
+       "date": "Ноябрь 2026 года",
+       "text": "Принятие законопроекта о добанкротной санации"
+      },
+      {
+       "date": "7 декабря 2026 года",
+       "text": "Обвал акций и рост облигаций на бирже"
+      },
+      {
+       "date": "Январь 2027 года",
+       "text": "Сдвинутый срок вступления в силу закона № 253-ФЗ"
+      }
+     ],
+     "type": "timeline",
+     "para": 1,
+     "source": ""
+    },
+    {
+     "title": "Сроки вступления закона о добанкротной санации",
+     "a": {
+      "label": "Изначально",
+      "value": "июль 2027 года",
+      "caption": "плановый срок вступления в силу ФЗ № 253-ФЗ"
+     },
+     "b": {
+      "label": "После решения",
+      "value": "январь 2027 года",
+      "caption": "ускоренный запуск под санацию девелопера"
+     },
+     "type": "before_after",
+     "para": 5,
+     "source": "ФЗ № 253-ФЗ, Госдума"
+    },
+    {
+     "title": "Распределение рисков и выгоды от санации",
+     "wins": [
+      {
+       "name": "Банковский синдикат",
+       "why": "защищает портфели от миллиардных резервов"
+      },
+      {
+       "name": "Регуляторы и ведомства",
+       "why": "купируют социальные риски и неплатежи в отрасли"
+      }
+     ],
+     "pays": [
+      {
+       "name": "Частные акционеры",
+       "why": "принимают обесценение долей и уход выручки кредиторам"
+      }
+     ],
+     "type": "players",
+     "para": 8,
+     "source": ""
+    }
+   ],
+   "v": 11,
+   "r": 6
+  },
+  "en": {
+   "title": "Are major banks rescuing Samolet at shareholders' expense?",
+   "subtitle": "The developer's bonds surged by a fifth while its shares collapsed. State banks and authorities are hastily rewriting laws for a single debtor.",
+   "description": "Major banks and Russian authorities rescue developer Samolet through debt restructuring and revised laws, shifting losses onto equity investors.",
+   "paragraphs": [
+    "On 7 December 2026, the Moscow Exchange order book recorded a deep split within the capital of a single issuer. Shares of the country's largest developer, the Samolet group, fell by [12.02% to 251.1 roubles](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) per share, while on Investing.com the drop reached 22%. At the same moment, the company's exchange-traded bonds of the BO-P16 issue rose by [17.88% to 571.5 roubles](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce), showing a yield to maturity of 134.67% per annum.",
+    "The diverging movement was triggered by news of an agreed comprehensive plan for bailout and corporate debt restructuring. Holders of 15 exchange-traded bond issues with a total debt of [80.9 billion roubles](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) breathed a sigh of relief after two instances of delayed coupon payments in 2026. In late September, the company attributed the delay to late fund crediting, but by December the default risk became obvious to the entire market. Share owners, by contrast, saw a factual loss of business value: the financial rescue of the developer shifts the company's entire cash flow to servicing banking obligations.",
+    "The developer's financial profile improvement program has already been agreed with the Finance Ministry, the Construction Ministry and the Central Bank ([Kommersant](https://www.kommersant.ru/doc/9165291)). All current bank debt is being restructured by a syndicate involving Sberbank, VTB, Sovcombank and Russian Agricultural Bank with partial capitalisation of interest. To expedite this scheme, the State Duma is shifting the entry into force of Federal Law No. 253-FZ on pre-bankruptcy bailout from July 2027 to January 2027.",
+    "The hurried rewriting of federal legislation for the needs of a single borrower has laid bare a deep problem in the entire development sector. In this analysis, the editorial board reveals the internal mechanics of state intervention: who will actually pay for the freeze on credit payments, why officials preferred manual bailout to a transparent bankruptcy procedure, and how the rescue of a single giant undermines private investors' trust in the domestic stock market.",
+    "The architecture of the rescue operation rests on a syndicated loan agreement that includes the country's largest lenders: Sberbank, VTB, Sovcombank and Russian Agricultural Bank. The banking syndicate takes on the restructuring of the group's entire current corporate debt. The key instrument of this deal is the partial capitalisation of accrued interest. Instead of withdrawing scarce liquidity from the developer's operational accounts, lenders agree to add unpaid interest to the principal debt, reducing the immediate financial burden on the company and protecting their own balance sheets from sharp losses.",
+    "The legal implementation of this scheme required the direct acceleration of the federal legislative process. In November, the State Duma adopted in the first reading a bill amending Federal Law No. 253-FZ \"On Insolvency (Bankruptcy)\" and introducing a pre-bankruptcy bailout mechanism. Initially, the regulatory act was scheduled to enter into force only in July 2027. However, the restructuring schedule agreed with the authorities required moving the regulatory deadline to January 2027 — without this special regime, the group could not legally formalise the new terms with creditors.",
+    "According to the company's calculations, the comprehensive bailout agreement will make it possible to transfer obligations to terms comparable to a syndicated loan agreement and generate sufficient cash flow for payments in the coming years. The financial profile modification program has already been officially approved by the Finance Ministry, the Construction Ministry and the Central Bank. Regulators and state banks are preventing a crisis in the infrastructure of the developer, which is present in almost 300 cities in Russia and the CIS, but the price of this rescue is fixed on the exchange: the company's operational revenue goes toward servicing capitalised interest for years ahead.",
+    "The prospect of a standard insolvency procedure for the largest developer meant the halt of sites in [almost 300 cities](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) in Russia and the CIS and a mass freeze of contractors' funds. Since the beginning of 2026, when the group's financial difficulties first appeared, regulators have been looking for a way to avoid an uncontrolled default. The company had already delayed income payments twice — including in late September 2026, when the schedule disruption was attributed to technical reasons ([Kommersant](https://www.kommersant.ru/doc/9165291)). An open default on 15 bond issues worth [80.9 billion roubles](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) would have destroyed the corporate debt market.",
+    "Here the mechanics of \"rational actors\" apply: each institutional player acts logically and pragmatically, but the collective result distorts market mechanisms. Sberbank, VTB, Sovcombank and Russian Agricultural Bank are protecting their own portfolios from the need to additionally provision billions for potential losses. The Finance Ministry, the Construction Ministry and the Central Bank are curbing social risks and preventing a wave of non-payments in related industries. However, this pragmatic protection system shifts all financial responsibility onto private investors, distributing risks in favour of state and major private lenders.",
+    "The stated goal of the bailout is to ensure sufficient cash flow to service all restructured obligations for the coming years. But the company's legal subordination to creditors leaves shareholders as hostages: the operational business is preserved, while capitalisation is diluted. While holders of BO-P16 bonds record a [17.88%](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) rise in quotes, the share order book demonstrates the real price of state aid. The manual rescue of a systemic player preserves construction sites, but finally deprives investors of illusions about the protection of minority stakes.",
+    "The alternative to administrative rescue — standard bankruptcy — would inevitably have triggered a chain reaction across the entire construction sector. Freezing the developer's operations would instantly block settlements with thousands of contractors, designers and building material suppliers. The largest lenders, who provided funds secured by land banks and under-construction properties, would face the need to instantly provision for potential losses. It was fear of a systemic failure in related industries that forced the Finance Ministry, the Construction Ministry and the Bank of Russia to promptly support the bailout scheme.",
+    "In this system, each institutional participant acts strictly rationally within their powers. The Construction Ministry prevents site freezes and an increase in the number of cheated equity holders, the Finance Ministry protects regional tax revenues, and the Central Bank curbs the threat of non-payments in the banking system. Credit organisations — Sberbank, VTB, Sovcombank and Russian Agricultural Bank — maintain the quality of their loan portfolios, deferring payments to future periods through interest capitalisation. However, the sum of these sensible steps creates a contradiction in which institutional risks are shifted onto the least protected market participants.",
+    "As a result, the pre-bankruptcy bailout mechanism turns the developer into a structure with subordinated capital. The operational business continues, construction sites function, and public debt is formally serviced, but all generated cash flow for the coming years is earmarked for the banking syndicate. The developer's shareholders pay for the stability of the entire system with a drop in the capitalisation of their shares, finding themselves in the position of the ultimate instance absorbing losses from the shift in the regulatory model.",
+    "The caveat is that the comprehensive bailout agreement and the accelerated launch of Federal Law No. 253-FZ from January 2027 do give the developer a chance to avoid chaotic destruction. Debt restructuring with Sberbank, VTB, Russian Agricultural Bank and Sovcombank with partial interest capitalisation preserves the necessary liquidity on operational accounts. Such a step allows the company to generate cash flow to service [15 bond issues](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) and close current obligations for the coming years. However, the generated funds no longer belong to share capital: their distribution is henceforth managed by creditors, allocating resources strictly to maintain the viability of construction sites.",
+    "In the created structure, regulators and state banks have established the relentless priority of public debt over the stake of the company's owners. The surge in the price of BO-P16 bonds by [17.88% to 571.5 roubles](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) clearly showed that holders of papers from the total debt of [80.9 billion roubles](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) received a tacit regulator guarantee. The developer continues operations in representative offices in almost 300 cities in Russia and the CIS, preventing social tension at sites. However, the very economics of the largest developer is turning from an investment asset into a controlled mechanism for servicing accumulated interest payments, where capital serves merely as a safety cushion for credit institutions.",
+    "Quotes on the Moscow Exchange on 7 December 2026 drew a final line under the redistribution of rights. The drop in share quotes to [251.1 roubles](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) per share recorded the market valuation of a business whose future income has been signed over in advance to the banking syndicate. The Finance Ministry, the Construction Ministry and the Central Bank prevented a cascading industry default by hastily advancing the implementation deadlines for pre-bankruptcy bailout laws. On the floor, debt holders won, locking in a yield of [134.67%](https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce) per annum, while the entire price of state stability was unconditionally paid by share owners."
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "visuals": {
+    "blocks": [
+     {
+      "title": "Key milestones in the rescue of the Samolet group",
+      "items": [
+       {
+        "date": "Late September 2026",
+        "text": "Delay in coupon payments by the developer"
+       },
+       {
+        "date": "November 2026",
+        "text": "Adoption of the bill on pre-bankruptcy bailouts"
+       },
+       {
+        "date": "December 7th 2026",
+        "text": "Share price collapse and bond rally on the exchange"
+       },
+       {
+        "date": "January 2027",
+        "text": "Brought-forward effective date of Federal Law No. 253-FZ"
+       }
+      ],
+      "type": "timeline",
+      "para": 1,
+      "source": ""
+     },
+     {
+      "title": "Timetable for the pre-bankruptcy bailout law",
+      "a": {
+       "label": "Originally",
+       "value": "July 2027",
+       "caption": "scheduled effective date of Federal Law No. 253-FZ"
+      },
+      "b": {
+       "label": "After decision",
+       "value": "January 2027",
+       "caption": "accelerated rollout for the developer bailout"
+      },
+      "type": "before_after",
+      "para": 5,
+      "source": "Federal Law No. 253-FZ, State Duma"
+     },
+     {
+      "title": "Distribution of risks and benefits from the bailout",
+      "wins": [
+       {
+        "name": "Banking syndicate",
+        "why": "shields portfolios from billions in provisions"
+       },
+       {
+        "name": "Regulators and agencies",
+        "why": "contain social risks and defaults in the sector"
+       }
+      ],
+      "pays": [
+       {
+        "name": "Private shareholders",
+        "why": "accept equity devaluation and diverted revenues to creditors"
+       }
+      ],
+      "type": "players",
+      "para": 8,
+      "source": ""
+     }
+    ],
+    "place": null
+   },
+   "vis_key": "[[{\"items\": [{\"date\": \"Конец сентября 2026 года\", \"text\": \"Задержка выплат по купонам девелопера\"}, {\"date\": \"Ноябрь 2026 года\", \"text\": \"Принятие законопроекта о добанкротной санации\"}, {\"date\": \"7 декабря 2026 года\", \"text\": \"Обвал акций и рост облигаций на бирже\"}, {\"date\": \"Январь 2027 года\", \"text\": \"Сдвинутый срок вступления в силу закона № 253-ФЗ\"}], \"para\": 1, \"source\": \"\", \"title\": \"Ключевые вехи спасения группы Самолет\", \"type\": \"timeline\"}, {\"a\": {\"caption\": \"плановый срок вступления в силу ФЗ № 253-ФЗ\", \"label\": \"Изначально\", \"value\": \"июль 2027 года\"}, \"b\": {\"caption\": \"ускоренный запуск под санацию девелопера\", \"label\": \"После решения\", \"value\": \"январь 2027 года\"}, \"para\": 5, \"source\": \"ФЗ № 253-ФЗ, Госдума\", \"title\": \"Сроки вступления закона о добанкротной санации\", \"type\": \"before_after\"}, {\"para\": 8, \"pays\": [{\"name\": \"Частные акционеры\", \"why\": \"принимают обесценение долей и уход выручки кредиторам\"}], \"source\": \"\", \"title\": \"Распределение рисков и выгоды от санации\", \"type\": \"players\", \"wins\": [{\"name\": \"Банковский синдикат\", \"why\": \"защищает портфели от миллиардных резервов\"}, {\"name\": \"Регуляторы и ведомства\", \"why\": \"купируют социальные риски и неплатежи в отрасли\"}]}], null]"
+  }
+ },
+ {
   "kind": "note",
   "time_iso": "2026-12-07T12:39:16.983692+03:00",
   "rubric": "property",
@@ -16792,9 +17013,9 @@
    "blocks": [],
    "places": [
     {
-     "name": "НАССАУ",
-     "lat": 25.048,
-     "lon": -77.3554,
+     "name": "ДУБАЙ",
+     "lat": 25.2048,
+     "lon": 55.2708,
      "scale": "country"
     },
     {
@@ -16805,8 +17026,8 @@
     },
     {
      "name": "НИЖНИЙ НОВГОРОД",
-     "lat": 56.2965,
-     "lon": 43.9361,
+     "lat": 56.3269,
+     "lon": 44.0059,
      "scale": "country"
     },
     {

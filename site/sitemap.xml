@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://cuibono.press/</loc><lastmod>2026-12-07</lastmod></url>
-<url><loc>https://cuibono.press/r/analysis</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://cuibono.press/r/analysis</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://cuibono.press/r/position</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://cuibono.press/r/week</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://cuibono.press/r/russia</loc><lastmod>2026-12-01</lastmod></url>
@@ -27,6 +27,10 @@
 <url><loc>https://cuibono.press/r/culture</loc><lastmod>2026-11-07</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-12</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-11</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://cuibono.press/t/samolet</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://cuibono.press/t/sberbank</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://cuibono.press/t/vtb</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://cuibono.press/t/bank-rossii</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://cuibono.press/t/tether</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://cuibono.press/t/usdt</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://cuibono.press/t/rossiya</loc><lastmod>2026-12-07</lastmod></url>
@@ -51,11 +55,8 @@
 <url><loc>https://cuibono.press/t/binance</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://cuibono.press/t/bitkoin</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://cuibono.press/t/fsb</loc><lastmod>2026-12-05</lastmod></url>
-<url><loc>https://cuibono.press/t/bank-rossii</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://cuibono.press/t/t-bank</loc><lastmod>2026-12-05</lastmod></url>
-<url><loc>https://cuibono.press/t/sberbank</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://cuibono.press/t/evrokomissiya</loc><lastmod>2026-12-05</lastmod></url>
-<url><loc>https://cuibono.press/t/vtb</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://cuibono.press/t/gosduma</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://cuibono.press/t/mvd</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://cuibono.press/t/fns</loc><lastmod>2026-12-05</lastmod></url>
@@ -91,6 +92,7 @@
 <url><loc>https://cuibono.press/t/ndfl</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/mintrans</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://cuibono.press/t/nizhegorodskaya-oblast</loc><lastmod>2026-11-02</lastmod></url>
+<url><loc>https://cuibono.press/p/2026-12-07-business</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-12-07-prodazha-doli-sovkomflota</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-12-07-usdt-record-wallet-freezes-2026</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-12-07-russia-china-second-gas-route</loc><lastmod>2026-12-07</lastmod></url>
@@ -340,6 +342,7 @@
 <url><loc>https://cuibono.press/data/indeks-mosbirzhi</loc></url>
 <url><loc>https://cuibono.press/data/zoloto</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://cuibono.press/data</loc></url>
+<url><loc>https://cuibono.press/en/2026-12-07-business</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://cuibono.press/en/2026-12-06-newmarkets</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://cuibono.press/en/2026-12-05-finance</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://cuibono.press/en/2026-12-04-finance</loc><lastmod>2026-12-04</lastmod></url>
@@ -358,14 +361,14 @@
 <url><loc>https://cuibono.press/en/2026-11-05-usa</loc><lastmod>2026-11-05</lastmod></url>
 <url><loc>https://cuibono.press/en/2026-11-03-usa</loc><lastmod>2026-11-03</lastmod></url>
 <url><loc>https://cuibono.press/en/2026-11-02-tech</loc><lastmod>2026-11-02</lastmod></url>
-<url><loc>https://cuibono.press/en/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://cuibono.press/en/</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://cuibono.press/data/igra</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://cuibono.press/perepechatka</loc></url>
 <url><loc>https://cuibono.press/data/zhestkost-cb</loc><lastmod>2026-11-05</lastmod></url>
 <url><loc>https://cuibono.press/data/dokumenty</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://cuibono.press/region/moskva</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://cuibono.press/region/sankt-peterburg</loc><lastmod>2026-11-30</lastmod></url>
-<url><loc>https://cuibono.press/region/moskovskaya-oblast</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://cuibono.press/region/moskovskaya-oblast</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://cuibono.press/region/tatarstan</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://cuibono.press/region/novosibirskaya-oblast</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://cuibono.press/region/krasnoyarskiy-kray</loc><lastmod>2026-12-01</lastmod></url>
