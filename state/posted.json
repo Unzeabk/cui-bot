@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-11-30T02:43:47.067320+03:00",
-  "time": "30.11 02:43",
-  "rubric": "europe",
-  "form": "невозможный факт",
-  "layout": "от цифры",
-  "optics": [
-   "обратный эффект",
-   "метрика-оборотень"
-  ],
-  "topic_key": "spain-elections-turnout-right-wing-victory",
-  "headline": "Рекордная явка в Испании лишила социалистов власти",
-  "fly": "Явка с поличным",
-  "subhead": "Педро Санчес рассчитывал спасти правительство высокой активностью избирателей, но рекордная явка сыграла в пользу правых",
-  "final": "",
-  "actor": "popular party",
-  "main_title": "Правые лидируют на выборах в Испании после обработки более 99% бюллетеней",
-  "sources": [
-   "https://tass.ru/mezhdunarodnaya-panorama/28367253",
-   "https://www.bbc.com/russian/articles/cvx2xyk2k9kzo?at_medium=RSS&at_campaign=rss",
-   "https://www.dw.com/ru/на-выборах-в-испании-лидируют-народная-партия-и-крайне-правая-голос/a-80093160?maca=rus-rss-ru-all-1126-rdf"
-  ],
-  "message_id": 292,
-  "slot": "2026-11-30 37 23 * * *"
- },
- {
   "time_iso": "2026-11-30T05:12:14.247662+03:00",
   "time": "30.11 05:12",
   "rubric": "business",
@@ -1661,5 +1636,29 @@
   ],
   "message_id": 361,
   "slot": "2026-12-07 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-07T05:09:23.801795+03:00",
+  "time": "07.12 05:09",
+  "rubric": "labour",
+  "form": "конец явления",
+  "layout": "от развязки",
+  "optics": [
+   "обратный эффект",
+   "лестница власти"
+  ],
+  "topic_key": "spetsrezhim-platformennye-zanyatye",
+  "headline": "Для платформенных занятых готовят отдельный налоговый режим",
+  "fly": "Конец тихой гавани",
+  "subhead": "Минфин и Минэкономразвития обсуждают механизм пенсионных и страховых взносов для работающих через цифровые сервисы.",
+  "final": "",
+  "actor": "minfin",
+  "main_title": "Минфин и Минэкономразвития обсуждают спецрежим для платформенных занятых",
+  "sources": [
+   "https://www.kommersant.ru/doc/9164844",
+   "https://www.vedomosti.ru/economics/articles/2026/12/07/1418433-spetsialnii-nalogovii-rezhim-dlya-platformennih-zanyatih"
+  ],
+  "message_id": 362,
+  "slot": "2026-12-07 7 2 * * *"
  }
 ]
