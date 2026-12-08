@@ -1,24 +1,5 @@
 [
  {
-  "time_iso": "2026-12-01T13:54:03.952950+03:00",
-  "time": "01.12 13:54",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "finance",
-  "headline": "Ставка останется двузначной до конца десятилетия",
-  "fly": "Долгий путь к однозначной",
-  "final": "",
-  "main_title": "ВТБ: ключевая ставка опустится ниже 10% только к 2030 году",
-  "sources": [
-   "https://frankmedia.ru/318942",
-   "https://www.finmarket.ru/main/article/6760399",
-   "https://www.vedomosti.ru/economics/characters/2026/11/30/1416363-stavka-velikii-pereraspredelitel-resursov"
-  ],
-  "message_id": 307,
-  "slot": "2026-12-01 52 10 * * *"
- },
- {
   "time_iso": "2026-12-01T15:56:55.721687+03:00",
   "time": "01.12 15:56",
   "rubric": "analysis",
@@ -1639,5 +1620,28 @@
   ],
   "message_id": 376,
   "slot": "2026-12-08 52 10 * * *"
+ },
+ {
+  "time_iso": "2026-12-08T15:41:34.369380+03:00",
+  "time": "08.12 15:41",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Предел физики",
+   "Обменник"
+  ],
+  "topic_key": "defense",
+  "headline": "Казна потратила триллион рублей на падающий поток новобранцев",
+  "fly": "Долг платежом страшен",
+  "final": "",
+  "main_title": "Медведев признал снижение темпов набора новобранцев на войну в Украине",
+  "sources": [
+   "https://novayagazeta.eu/articles/2026/12/08/bankrotam-razreshat-spisat-dolgi-i-sokhranit-imushchestvo-za-kontrakt-na-voinu-news",
+   "https://ru.themoscowtimes.com/2026/12/08/duma-razreshila-spisyvat-dolgi-bankrotov-soglasivshihsya-voevat-protiv-ukrainy-a813859",
+   "https://www.vedomosti.ru/politics/news/2026/12/08/1418969-kontrakt-minoboroni",
+   "https://t.me/agentstvonews/18620"
+  ],
+  "message_id": 377,
+  "slot": "2026-12-08 22 12 * * *"
  }
 ]
