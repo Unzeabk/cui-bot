@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-01T17:10:53.515940+03:00",
-  "time": "01.12 17:10",
-  "rubric": "postsoviet",
-  "form": "вопрос",
-  "layout": "от цифры",
-  "optics": [
-   "спектакль",
-   "обменник"
-  ],
-  "topic_key": "samruk-kazyna-goszakupki-2026",
-  "headline": "Как фонд «Самрук-Казына» сам себя контролирует в закупках",
-  "fly": "Внутрихолдинговая кооперация",
-  "subhead": "Пятьдесят семь процентов контрактов холдинга уходят без конкуренции внутри своей же системы",
-  "final": "",
-  "actor": "samрук-kazyna",
-  "main_title": "Токаев раскритиковал «Самрук-Казыну» за неконкурентные закупки",
-  "sources": [
-   "https://kz.kursiv.media/2026-12-01/zhnb-tokaev-poruchil-pravitelstvu-uchest-zamechaniya-pri-podgotovke-pravil-goszakupok/?utm_source=rss&utm_medium=rss&utm_campaign=zhnb-tokaev-poruchil-pravitelstvu-uchest-zamechaniya-pri-podgotovke-pravil-goszakupok",
-   "https://kz.kursiv.media/2026-12-01/lngr-tokayev-laws-december-1/?utm_source=rss&utm_medium=rss&utm_campaign=lngr-tokayev-laws-december-1",
-   "https://tengrinews.kz/kazakhstan_news/elektronnyie-nakladnyie-tsifrovaya-ekonomika-pravovaya-614334/"
-  ],
-  "message_id": 309,
-  "slot": "2026-12-01 7 14 * * *"
- },
- {
   "time_iso": "2026-12-01T19:44:48.983020+03:00",
   "time": "01.12 19:44",
   "rubric": "russia",
@@ -1644,5 +1619,29 @@
   ],
   "message_id": 378,
   "slot": "2026-12-08 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-08T19:51:05.121212+03:00",
+  "time": "08.12 19:51",
+  "rubric": "newmarkets",
+  "form": "неожиданная география",
+  "layout": "от развязки",
+  "optics": [
+   "метрика-оборотень",
+   "предел физики"
+  ],
+  "topic_key": "delhi-vehicle-scrapping-policy-2026",
+  "headline": "Правительство Дели выплатит миллиарды за утилизацию старых машин",
+  "fly": "Полный утиль",
+  "subhead": "Выплаты ограничены лимитами по категориям, а размер премии покрывает лишь малую часть стоимости нового транспорта.",
+  "final": "",
+  "actor": "delhi government",
+  "main_title": "Delhi to pay Rs 10,000 for old vehicles",
+  "sources": [
+   "https://economictimes.indiatimes.com/industry/transportation/roadways/delhi-earn-up-to-rs-10000-by-scrapping-your-old-car-bike-or-three-wheeler-check-how-the-new-vehicle-scrapping-policy-works/articleshow/136566716.cms",
+   "https://www.amic.ru/news/gosduma-prodlila-lineynuyu-amnistiyu-do-2031-goda-598412"
+  ],
+  "message_id": 379,
+  "slot": "2026-12-08 37 16 * * *"
  }
 ]
