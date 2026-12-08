@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-01T15:56:55.721687+03:00",
-  "time": "01.12 15:56",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Метрика-оборотень",
-   "Обменник"
-  ],
-  "topic_key": "economy",
-  "headline": "Российский бизнес поведут на биржу по отраслевой разнарядке",
-  "fly": "Колхоз дело добровольное",
-  "final": "",
-  "main_title": "Путин заявил о росте ВВП России более чем на 11% за четыре года",
-  "sources": [
-   "https://www.vedomosti.ru/economics/news/2026/12/01/1417008-putin-u-rossii-luchshii",
-   "https://www.pnp.ru/politics/putin-gosdolg-na-konec-goda-budet-menee-20-vvp.html",
-   "https://t.me/markettwits/395495",
-   "https://www.kommersant.ru/doc/9147029",
-   "https://iz.ru/2211405/2026-12-01/v-rossii-podgotoviat-otraslevye-plany-po-razmeshcheniiu-aktcii-na-fondovom-rynke",
-   "https://www.rbc.ru/politics/01/12/2026/6b0eb9a7d4f132c2e7504eaf"
-  ],
-  "message_id": 308,
-  "slot": "2026-12-01 22 12 * * *"
- },
- {
   "time_iso": "2026-12-01T17:10:53.515940+03:00",
   "time": "01.12 17:10",
   "rubric": "postsoviet",
@@ -1643,5 +1618,31 @@
   ],
   "message_id": 377,
   "slot": "2026-12-08 22 12 * * *"
+ },
+ {
+  "time_iso": "2026-12-08T17:14:52.011464+03:00",
+  "time": "08.12 17:14",
+  "rubric": "defense",
+  "form": "сухой тренд",
+  "layout": "от предмета",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "gosduma-spisanie-dolgov-kontrakt",
+  "headline": "Новый закон позволяет контрактникам списывать миллионные долги",
+  "fly": "За свой счёт",
+  "subhead": "Банкротство физических лиц получает военный выход",
+  "final": "",
+  "actor": "gosduma",
+  "main_title": "Госдума разрешила списывать долги участникам спецоперации при банкротстве",
+  "sources": [
+   "https://www.rbc.ru/rbcfreenews/66a3812c9a7947659f85e953",
+   "https://meduza.io/news/2026/12/08/gosduma-razreshila-spisyvat-do-desyati-millionov-rubley-dolgov-rossiyanam-kotorye-zaklyuchili-kontrakt-s-minoborony",
+   "https://iz.ru/2215548/gosduma-osvobodila-uchastnikov-svo-ot-dolgov-do-10-mln-rublei-izi",
+   "https://theins.ru/news/300391"
+  ],
+  "message_id": 378,
+  "slot": "2026-12-08 7 14 * * *"
  }
 ]
