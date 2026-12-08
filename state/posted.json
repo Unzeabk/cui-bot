@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-01T08:45:42.054177+03:00",
-  "time": "01.12 08:45",
-  "rubric": "finance",
-  "form": "странная мелочь",
-  "layout": "от предмета",
-  "optics": [
-   "обратный эффект",
-   "метрика-оборотень"
-  ],
-  "topic_key": "ipoteka-bpla-strahovanie-sber",
-  "headline": "Строчка про осколки ПВО стала обязательным условием ипотеки",
-  "fly": "Залоговое небо",
-  "subhead": "Доля госбанка в 71% делает требование стандартом для рынка, но защита не сработает при теракте.",
-  "final": "",
-  "actor": "vtb",
-  "main_title": "В ипотеку прилетели БПЛА // Банки расширяют требования к страховому покрытию новых рисков",
-  "sources": [
-   "https://www.kommersant.ru/doc/9146252"
-  ],
-  "message_id": 304,
-  "slot": "2026-12-01 37 5 * * *"
- },
- {
   "time_iso": "2026-12-01T10:42:05.456784+03:00",
   "time": "01.12 10:42",
   "rubric": "labour",
@@ -1648,5 +1625,28 @@
   ],
   "message_id": 373,
   "slot": "2026-12-08 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-08T10:43:38.095259+03:00",
+  "time": "08.12 10:43",
+  "rubric": "postsoviet",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "сдвиг горизонта",
+   "спектакль"
+  ],
+  "topic_key": "pinduoduo-kazakhstan-retail-upheaval",
+  "headline": "Бесплатная доставка из Китая меняет розничный рынок Казахстана",
+  "fly": "Товары почтой",
+  "subhead": "Покупатели переходят на новый сервис, а местные торговые сети предупреждают об угрозе банкротства",
+  "final": "",
+  "actor": "pinduoduo",
+  "main_title": "Predatory Chinese e-commerce practices causing upheaval in Kazakh retail sector",
+  "sources": [
+   "https://eurasianet.org/predatory-chinese-e-commerce-practices-causing-upheaval-in-kazakh-retail-sector-0"
+  ],
+  "message_id": 374,
+  "slot": "2026-12-08 37 7 * * *"
  }
 ]
