@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-02T00:45:17.283820+03:00",
-  "time": "02.12 00:45",
-  "rubric": "property",
-  "form": "невозможный факт",
-  "layout": "от развязки",
-  "optics": [
-   "лестница власти",
-   "предел физики"
-  ],
-  "topic_key": "konfiskaciya-patentov-na-lekarstva",
-  "headline": "Бизнес предложил передать Роспатенту права на иностранные лекарства",
-  "fly": "Без срока годности",
-  "subhead": "Инициатива затронет патенты фармкомпаний, не уходивших из России",
-  "final": "",
-  "actor": "delovaya rossiya",
-  "main_title": "Путину предложили конфисковать права на лекарства из «недружественных» стран",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/01/putinu-predlozhili-konfiskovat-prava-na-lekarstva-iz-nedruzhestvennyh-stran-a813387",
-   "https://t.me/thebell_io/40095"
-  ],
-  "message_id": 312,
-  "slot": "2026-12-02 37 21 * * *"
- },
- {
   "time_iso": "2026-12-02T02:45:37.202371+03:00",
   "time": "02.12 02:45",
   "rubric": "europe",
@@ -1643,5 +1619,29 @@
   ],
   "message_id": 381,
   "slot": "2026-12-09 37 21 * * *"
+ },
+ {
+  "time_iso": "2026-12-09T02:43:22.838990+03:00",
+  "time": "09.12 02:43",
+  "rubric": "europe",
+  "form": "странная мелочь",
+  "layout": "от предмета",
+  "optics": [
+   "разумные по одному",
+   "обратный эффект"
+  ],
+  "topic_key": "royal-russell-school-sanctions-fine-2026",
+  "headline": "Британская школа заплатит штраф за учебу детей чиновника",
+  "fly": "Плата за знания",
+  "subhead": "Самостоятельное признание уберегло от максимального штрафа, но не от ответственности за платежи родственников.",
+  "final": "",
+  "actor": "royal russell school",
+  "main_title": "London private school fined £140,000 for taking fees for children of jailed Putin ally",
+  "sources": [
+   "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally",
+   "https://novayagazeta.eu/articles/2026/12/08/britanskuiu-chastnuiu-shkolu-oshtrafovali-za-obuchenie-detei-osuzhdennogo-eks-gubernatora-sevastopolia-v-narushenie-sanktsii-news"
+  ],
+  "message_id": 382,
+  "slot": "2026-12-09 37 23 * * *"
  }
 ]
