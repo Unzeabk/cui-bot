@@ -1,5 +1,188 @@
 [
  {
+  "kind": "analysis",
+  "time_iso": "2026-12-08T15:41:27.430212+03:00",
+  "rubric": "",
+  "fly": "Долг платежом страшен",
+  "headline": "Казна потратила триллион рублей на падающий поток новобранцев",
+  "subhead": "Расходы на набор выросли более чем на четверть, а людей приходит меньше. Теперь платить за фронт заставят банки.",
+  "paragraphs": [
+   "Зампред Совета безопасности Дмитрий Медведев 8 декабря [отчитался](https://t.me/agentstvonews/18620) о результатах комплектования российских вооруженных сил: с начала 2026 года на службу поступили 422 тысячи человек. Из них контракт о прохождении военной службы [заключили](https://www.vedomosti.ru/politics/news/2026/12/08/1418969-kontrakt-minoboroni) более 392 тысяч граждан, а еще свыше 30 тысяч человек вступили в добровольческие формирования. На заседании профильной комиссии Совбеза чиновник представил эти сведения как результат нормальной работы пунктов отбора. Однако за сухими цифрами ведомства скрывается устойчивое замедление притока контрактников, которое государству приходится компенсировать решениями из смежных отраслей.",
+   "Синхронно с отчетом Совбеза Государственная дума [приняла](https://ru.themoscowtimes.com/2026/12/08/duma-razreshila-spisyvat-dolgi-bankrotov-soglasivshihsya-voevat-protiv-ukrainy-a813859) сразу во втором и третьем чтениях резонансный закон об особом банкротстве. Новая норма [позволяет](https://novayagazeta.eu/articles/2026/12/08/bankrotam-razreshat-spisat-dolgi-i-sokhranit-imushchestvo-za-kontrakt-na-voinu-news) гражданам, подпавшим под судебную или внесудебную процедуру несостоятельности до 1 ноября 2026 года, списать долги в размере до 10 млн рублей за согласие отправиться на фронт. Документ дополнительно защищает от изъятия имущество на аналогичную сумму, прекращая связанные поручительства, залоги и даже общие обязательства супругов.",
+   "Одновременность двух этих событий фиксирует принципиальный разворот в финансовой модели вербовки. Прямые казенные выплаты больше не дают прежней отдачи, вынуждая власти искать замену чистым деньгам в механизмах прощения частных долгов. В этом расследовании мы разбираемся, почему триллионные бюджетные вливания перестали наполнять армейские ряды и как государство переносит стоимость комплектования войск с бюджета на кредиторов и банковский сектор.",
+   "Убежденность профильных чиновников в том, что поток контрактников можно бесконечно стимулировать ростом разовых выплат, столкнулась с суровой бюджетной математикой. Оглашенные зампредом Совета безопасности данные зафиксировали официальный спад динамики комплектования войск: 422 тысячи человек за неполные двенадцать месяцев текущего года — это на 3% [меньше](https://t.me/agentstvonews/18620), чем фиксировалось на аналогичной встрече в прошлом году. Тогда ведомство отчиталось о 434 тысячах прибывших военнослужащих и добровольцев. При этом ключевой провал пришелся на добровольческие формирования, сократившиеся на 12%, в то время как количество прямых контрактов упало примерно на 2%.",
+   "Впрочем, независимые расчёты указывают на то, что реальное снижение темпов вербовки оказывается ощутимо глубже официальных заявлений властей. Согласно анализу немецкого экономиста Яниса Клюге, опирающемуся на отчетность региональных бюджетов, за одиннадцать месяцев 2026 года в армию удалось [привлечь](https://t.me/agentstvonews/18620) лишь 327 тысяч человек, что на 12% ниже показателей предыдущего года. Обострение проблемы проявилось в конце осени: в ноябре число подписавших контракт упало до 30,2 тысячи человек, показав снижение на 17% по [сравнению](https://ru.themoscowtimes.com/2026/12/08/duma-razreshila-spisyvat-dolgi-bankrotov-soglasivshihsya-voevat-protiv-ukrainy-a813859) с тем же месяцем 2025 года.",
+   "Главная аномалия сложившейся системы заключается в том, что сокращение притока новобранцев происходит одновременно с рекордным удорожанием вербовки. За одиннадцать месяцев 2026 года общие расходы государства на привлечение контрактников [выросли](https://t.me/agentstvonews/18620) на 28%. Региональные и федеральные бюджеты тратят всё большие суммы на единовременные выплаты и стимулирующие надбавки, но экономическая отдача от прямых денежных вливаний быстро падает. Финансовый механизм привлечения людей через прямые казенные выплаты упёрся в пределы своей эффективности, вынуждая правительство искать принципиально иные способы мотивации.",
+   "{\n  \"rewritten_paragraph\": \"По независимым оценкам, совокупные расходы государства на вербовку новобранцев в 2026 году [превысят](https://ru.themoscowtimes.com/2026/12/08/duma-razreshila-spisyvat-dolgi-bankrotov-soglasivshihsya-voevat-protiv-ukrainy-a813859) 1 трлн рублей с учетом муниципальных, региональных и корпоративных доплат. Астрономическая сумма превратила военные выплаты в отдельную статью перераспределения национального дохода, однако предельная отдача от каждого нового казенного рубля непрерывно падает. Прямое стимулирование подъемными выплатами окончательно исчерпало себя в качестве стимула массового пополнения войск. Чтобы поддержать ритмичное комплектование частей, системе потребовался принципиально иной инструмент, способный сформировать мощный финансовый стимул для граждан без дополнительной прямой нагрузки на казенный счет.\"\n}",
+   "Этим инструментом стала специфическая квазивалюта — полное аннулирование накопленных обязательств перед сторонними кредиторами. Согласно одобренному парламентом закону, граждане с делом о несостоятельности, начатым до 1 ноября 2026 года, при подписке контракта минимум на год [получают](https://novayagazeta.eu/articles/2026/12/08/bankrotam-razreshat-spisat-dolgi-i-sokhranit-imushchestvo-za-kontrakt-na-voinu-news) право списать требования на сумму до 10 млн рублей. Дополнительно арбитражный суд может [исключить](https://novayagazeta.eu/articles/2026/12/08/bankrotam-razreshat-spisat-dolgi-i-sokhranit-imushchestvo-za-kontrakt-na-voinu-news) из конкурсной массы имущество такой же стоимости — сверх уже защищенного законом единственного жилья. Одновременно законодатель прекращает связанные со списанными долгами залоги, поручительства и даже общие обязательства супругов.",
+   "Подобный механизм освобождает Минфин от новых расходов, перекладывая реальную экономическую стоимость комплектования армии на кредиторов. Аннулирование залоговых прав и поручительств превращается в чистый убыток для коммерческих банков, микрофинансовых организаций и коммерческих контрагентов должника. Государство научилось расплачиваться за пополнение армейских подразделений чужими активами, превратив судебную процедуру списания в негласную казенную субсидию. В результате финансовое бремя военной кампании выходит за пределы официальной бюджетной системы и напрямую переносится на российский банковский сектор.",
+   "Министерство обороны при этом продолжает демонстрировать внешнее спокойствие в ведомственных отчетах. Начальник Главного военно-политического управления ВС РФ генерал армии Виктор Горемыкин [заявил](https://www.vedomosti.ru/politics/news/2026/12/08/1418969-kontrakt-minoboroni) о выполнении годового плана по отбору граждан на службу по контракту на 89,3%, а по войскам беспилотных систем — на 98,7%. По его словам, ключевую роль в комплектовании войск играет сеть из 96 пунктов отбора в 87 регионах. Однако за официальной статистикой кроется математический тупик: чтобы закрыть плановую планку Кремля в [409 тысяч](https://ru.themoscowtimes.com/2026/12/08/duma-razreshila-spisyvat-dolgi-bankrotov-soglasivshihsya-voevat-protiv-ukrainy-a813859) человек за год, темпы набора в одном только декабре должны вырасти почти втрое по сравнению с ноябрьскими показателями.",
+   "Невозможность выдержать этот ритм с помощью прямых выплат заставила государство вернуться к механике взаимозачётов, напоминающей бартерную экономику 1990-х годов. Когда казенный рубль перестает привлекать достаточное количество рекрутов, роль универсальной валюты переходит к отпущению финансовых грехов. Новой ключевой базой для пополнения армейских подразделений становится многомиллионная армия неплательщиков. Согласно статистике «Федресурса», за десять лет существования института банкротства физлиц личную финансовую несостоятельность в России [оформили](https://ru.themoscowtimes.com/2026/12/08/duma-razreshila-spisyvat-dolgi-bankrotov-soglasivshihsya-voevat-protiv-ukrainy-a813859) 2,22 млн человек.",
+   "Этот резервуар продолжает расширяться высокими темпами: только за 2025 год банкротами в судебном порядке были [признаны](https://ru.themoscowtimes.com/2026/12/08/duma-razreshila-spisyvat-dolgi-bankrotov-soglasivshihsya-voevat-protiv-ukrainy-a813859) почти 568 тысяч россиян. Число таких дел растёт на 20–30% ежегодно, а в 97% случаев банкротство запускают сами граждане, упёршиеся в неплатежеспособность. Для закредитованного населения согласие на контракт становится единственным доступным способом спасти имущество от изъятия, а для власти этот массив разорившихся должников превращается в готовый мобилизационный ресурс, где прощение долгов работает эффективнее прямого денежного жалованья.",
+   "Конечно, списывать со счетов эффект долгового маневра было бы преждевременно. Пул из 568 тысяч судебных банкротов за один только прошлый год дает властям внушительный резерв рекрутов, способный на какое-то время перекрыть дефицит пехоты без объявления открытой мобилизации. Для семьи с долгом до 10 млн рублей прощение всех требований кредиторов и сохранение имущества перевешивают любые риски. В условиях, когда 97% дел о несостоятельности открываются по инициативе самих граждан, государство получает самопополняющийся ресурс попавших в тупик заемщиков.",
+   "Однако этот ресурс имеет чёткие пределы и несёт скрытую цену для всей экономики. Изъятие долгов из конкурсной массы на сумму до 10 млн рублей вместе с прекращением залогов и поручительств превращает списанные обязательства в прямые убытки банков и микрофинансовых организаций. Рост числа несостоятельных граждан на 20–30% ежегодно до сих пор оставался проблемой кредитного рынка, но теперь встроен в казенный механизм комплектования армии. В результате коммерческий сектор фактически субсидирует войсковой набор, компенсируя снижение эффективности триллиона рублей бюджетных трат.",
+   "{\n  \"text\": \"Принятый 8 декабря закон фиксирует исчерпание прежней модели вербовки. Когда прямые казенные выплаты привели к проседанию годового набора с 434 тысяч до 422 тысяч человек при удорожании вербовки на 28%, власти были вынуждены изменить систему расчётов. Государство исчерпало возможность привлекать рекрутов чистыми бюджетными деньгами и перешло к торговле иммунитетом от судебных приставов. Теперь за пополнение армейских рядов расплачивается кредитный сектор, а главным двигателем службы оказывается бегство от личного разорения.\"\n}"
+  ],
+  "final": "",
+  "topic_key": "defense",
+  "message_id": 377,
+  "cover": "cover-analysis-20261208-1536.jpg",
+  "telegraph": "https://cuibono.press/p/2026-12-08-defense",
+  "place": {
+   "name": "Москва",
+   "lat": 55.75,
+   "lon": 37.61,
+   "scale": "country"
+  },
+  "seo_title": "Расходы на контрактников в 2026 году превысили триллион рублей",
+  "seo_description": "Государство потратило более 1 трлн рублей на вербовку новобранцев, но приток людей упал. Власти разрешили списывать долги за контракт с армией.",
+  "entities": [
+   {
+    "name": "Дмитрий Медведев",
+    "type": "person"
+   },
+   {
+    "name": "Государственная дума",
+    "type": "org"
+   },
+   {
+    "name": "Министерство обороны",
+    "type": "org"
+   },
+   {
+    "name": "Янис Клюге",
+    "type": "person"
+   },
+   {
+    "name": "банк",
+    "type": "topic"
+   }
+  ],
+  "visuals": {
+   "blocks": [
+    {
+     "title": "Спад динамики набора контрактников",
+     "a": {
+      "label": "",
+      "value": "434 тысячи",
+      "caption": "прибывших в прошлом году"
+     },
+     "b": {
+      "label": "",
+      "value": "422 тысячи",
+      "caption": "прибывших в текущем году"
+     },
+     "type": "vs",
+     "para": 3,
+     "source": "Данные Совета безопасности"
+    },
+    {
+     "title": "Кто платит за вербовку",
+     "wins": [
+      {
+       "name": "Министерство обороны",
+       "why": "получает рекрутов без прямой бюджетной нагрузки"
+      },
+      {
+       "name": "Контрактник",
+       "why": "избавляется от долгов до 10 млн рублей"
+      }
+     ],
+     "pays": [
+      {
+       "name": "Банки и МФО",
+       "why": "несут убытки из-за списания залогов и поручительств"
+      }
+     ],
+     "type": "players",
+     "para": 8,
+     "source": ""
+    },
+    {
+     "quote": "Рост числа несостоятельных граждан на 20–30% ежегодно до сих пор оставался проблемой кредитного рынка, но теперь встроен в казенный механизм комплектования армии.",
+     "type": "pull",
+     "para": 13,
+     "source": ""
+    }
+   ],
+   "v": 11,
+   "r": 6
+  },
+  "en": {
+   "title": "The treasury spent a trillion roubles on a falling stream of recruits",
+   "subtitle": "Recruitment spending rose by over a quarter while recruit numbers fell. Now banks will be made to pay for the front.",
+   "description": "Russia's recruitment spending surged by 28% to over 1trn roubles as recruit numbers fell. Now banks will foot the bill through debt forgiveness.",
+   "paragraphs": [
+    "On 8 December, Dmitry Medvedev, deputy chairman of the Security Council, [reported](https://t.me/agentstvonews/18620) on the recruitment figures for the Russian armed forces: 422,000 people have enlisted since the start of 2026. Of these, more than 392,000 citizens [signed](https://www.vedomosti.ru/politics/news/2026/12/08/1418969-kontrakt-minoboroni) military service contracts, and over 30,000 joined volunteer units. At a meeting of the relevant Security Council commission, the official presented these figures as the result of the normal operation of recruitment centres. Yet behind the dry official numbers lies a sustained slowdown in contract recruits, which the state is having to offset through measures in related sectors.",
+    "Simultaneously with the Security Council's report, the State Duma [passed](https://ru.themoscowtimes.com/2026/12/08/duma-razreshila-spisyvat-dolgi-bankrotov-soglasivshihsya-voevat-protiv-ukrainy-a813859) a high-profile special bankruptcy law in its second and third readings at once. The new rule [allows](https://novayagazeta.eu/articles/2026/12/08/bankrotam-razreshat-spisat-dolgi-i-sokhranit-imushchestvo-za-kontrakt-na-voinu-news) citizens who entered judicial or out-of-court insolvency proceedings before 1 November 2026 to write off up to 10m roubles in debt in exchange for agreeing to go to the front. The law also protects assets of an equivalent value from seizure, terminating associated guarantees, collateral and even joint spousal obligations.",
+    "The timing of these two events marks a fundamental shift in the recruitment finance model. Direct state payouts no longer yield their former returns, forcing authorities to replace cash with private debt forgiveness. This investigation examines why trillion-rouble budget injections are no longer filling army ranks, and how the state is shifting the cost of troop recruitment from the budget onto creditors and the banking sector.",
+    "Officials' belief that the flow of contract soldiers could be endlessly boosted by raising lump-sum bonuses has run into harsh fiscal reality. The data released by the Security Council's deputy chairman showed an official drop in recruitment momentum: 422,000 people in under twelve months of this year is 3% [lower](https://t.me/agentstvonews/18620) than reported at the equivalent meeting last year. At that time, the ministry reported 434,000 incoming soldiers and volunteers. The main decline occurred in volunteer units, which shrank by 12%, while direct enlistment contracts fell by about 2%.",
+    "Independent calculations suggest that the real drop in recruitment rates is significantly sharper than official statements acknowledge. According to an analysis by Janis Kluge, a German economist, based on regional budget reporting, only 327,000 people were [recruited](https://t.me/agentstvonews/18620) into the army in the first eleven months of 2026, a 12% drop year on year. The problem worsened in late autumn: in November, the number of new contract signers fell to 30,200, down 17% [compared](https://ru.themoscowtimes.com/2026/12/08/duma-razreshila-spisyvat-dolgi-bankrotov-soglasivshihsya-voevat-protiv-ukrainy-a813859) with the same month in 2025.",
+    "The central anomaly of the current system is that the dwindling inflow of recruits coincides with record recruitment costs. In the first eleven months of 2026, total state spending on recruiting contract soldiers [rose](https://t.me/agentstvonews/18620) by 28%. Regional and federal budgets are spending ever larger sums on sign-on bonuses and incentives, but the economic return on direct cash injections is diminishing rapidly. The financial mechanism of attracting recruits through direct state bonuses has reached its limits, forcing the government to seek fundamentally different incentives.",
+    "Independent estimates suggest that total state expenditure on recruiting new soldiers in 2026 will [exceed](https://ru.themoscowtimes.com/2026/12/08/duma-razreshila-spisyvat-dolgi-bankrotov-soglasivshihsya-voevat-protiv-ukrainy-a813859) 1trn roubles, including municipal, regional and corporate top-ups. This vast sum has turned military bonuses into a distinct vehicle for national income redistribution. Yet the marginal return on each additional rouble spent is falling steadily. Direct sign-on incentives have exhausted their effectiveness as a driver of mass army replenishment. To maintain steady unit recruitment, the system required a fundamentally different mechanism capable of creating a strong financial incentive without imposing a direct extra burden on the treasury.",
+    "That mechanism took the form of a quasi-currency: the complete cancellation of accumulated debts to third-party creditors. Under the law passed by parliament, citizens facing insolvency proceedings initiated before 1 November 2026 who sign a military contract for at least one year [gain](https://novayagazeta.eu/articles/2026/12/08/bankrotam-razreshat-spisat-dolgi-i-sokhranit-imushchestvo-za-kontrakt-na-voinu-news) the right to write off up to 10m roubles in claims. In addition, an arbitration court may [exclude](https://novayagazeta.eu/articles/2026/12/08/bankrotam-razreshat-spisat-dolgi-i-sokhranit-imushchestvo-za-kontrakt-na-voinu-news) property of an equivalent value from the bankruptcy estate, over and above the primary residence already protected by law. The legislation simultaneously terminates pledges, guarantees and even joint spousal liabilities attached to the written-off debts.",
+    "This mechanism spares the Finance Ministry from new spending, shifting the real economic cost of military recruitment onto creditors. The cancellation of collateral rights and guarantees translates into a direct loss for commercial banks, microfinance organisations and commercial counterparties. The state has learned to pay for army expansion using third-party assets, turning court-ordered debt write-offs into an implicit state subsidy. As a result, the financial burden of the military campaign extends beyond the formal budget system, landing directly on Russia's banking sector.",
+    "The Defence Ministry, meanwhile, maintains an air of calm in its official reporting. General of the Army Viktor Goremykin, head of the Main Military-Political Directorate of the Russian Armed Forces, [stated](https://www.vedomosti.ru/politics/news/2026/12/08/1418969-kontrakt-minoboroni) that the annual target for contract recruitment was 89.3% fulfilled, and 98.7% fulfilled for unmanned systems troops. He cited a network of 96 selection centres across 87 regions as key to recruitment. Yet official statistics mask a mathematical dead end: to hit the Kremlin's annual target of [409,000](https://ru.themoscowtimes.com/2026/12/08/duma-razreshila-spisyvat-dolgi-bankrotov-soglasivshihsya-voevat-protiv-ukrainy-a813859) people, recruitment rates in December alone would need to nearly triple compared with November.",
+    "The impossibility of sustaining this pace through direct bonuses forced the state back to a system of offsets reminiscent of the 1990s barter economy. When state roubles no longer attract enough recruits, debt absolution becomes the universal currency. A multi-million pool of defaulters is becoming the new recruitment base. According to Fedresurs data, 2.22m citizens have [filed](https://ru.themoscowtimes.com/2026/12/08/duma-razreshila-spisyvat-dolgi-bankrotov-soglasivshihsya-voevat-protiv-ukrainy-a813859) for personal insolvency in Russia since the mechanism was introduced ten years ago.",
+    "This pool is expanding rapidly: nearly 568,000 Russians were declared bankrupt by courts in 2025 [alone](https://ru.themoscowtimes.com/2026/12/08/duma-razreshila-spisyvat-dolgi-bankrotov-soglasivshihsya-voevat-protiv-ukrainy-a813859). The number of cases grows by 20–30% each year, with citizens initiating 97% of filings themselves after reaching insolvency. For heavily indebted individuals, enlisting becomes the sole remaining way to protect assets from seizure. For the authorities, this bank of insolvent debtors becomes a ready-made recruitment pool where debt relief proves more potent than direct cash pay.",
+    "It would be premature to dismiss the effect of this debt manoeuvre. The pool of 568,000 court bankruptcies in the past year alone provides authorities with a substantial recruit reserve, capable of plugging infantry shortages for a time without declaring an overt mobilisation. For a family burdened with debts up to 10m roubles, full debt cancellation and asset preservation outweigh all risks. With 97% of insolvency cases initiated by citizens themselves, the state gains a self-replenishing supply of trapped borrowers.",
+    "Yet this resource has clear limits and carries a hidden cost for the wider economy. Removing debts up to 10m roubles from liquidation estates, combined with the cancellation of collateral and guarantees, turns written-off liabilities into direct losses for banks and microfinance organisations. An annual 20–30% rise in insolvent citizens was previously a problem for the credit market; now it is embedded into the state's military recruitment mechanism. The commercial sector is effectively subsidising troop recruitment, making up for the diminishing efficiency of a trillion roubles in budget spending.",
+    "The law passed on 8 December signals the exhaustion of the old recruitment model. When direct state payments coincided with a drop in annual intake from 434,000 to 422,000 people alongside a 28% increase in recruitment costs, the authorities were forced to alter the mechanism. Having run out of capacity to attract recruits through cash alone, the state turned to trading immunity from court bailiffs. Russia's credit sector now pays for army recruitment, and the primary driver of service has become an escape from financial ruin."
+   ],
+   "model": "gemini-3.6-flash",
+   "visuals": {
+    "blocks": [
+     {
+      "title": "Slowing recruitment of contract soldiers",
+      "a": {
+       "label": "",
+       "value": "434,000",
+       "caption": "recruited last year"
+      },
+      "b": {
+       "label": "",
+       "value": "422,000",
+       "caption": "recruited this year"
+      },
+      "type": "vs",
+      "para": 3,
+      "source": "Security Council data"
+     },
+     {
+      "title": "Who pays for recruitment",
+      "wins": [
+       {
+        "name": "Ministry of Defence",
+        "why": "gains recruits without direct budgetary burden"
+       },
+       {
+        "name": "Contract soldier",
+        "why": "clears debts of up to ₽10m"
+       }
+      ],
+      "pays": [
+       {
+        "name": "Banks and microfinance lenders",
+        "why": "incur losses from writing off collateral and guarantees"
+       }
+      ],
+      "type": "players",
+      "para": 8,
+      "source": ""
+     },
+     {
+      "quote": "The 20–30% annual rise in personal insolvencies was once a headache for the credit market; it is now a feature of the state’s army-recruitment mechanism.",
+      "type": "pull",
+      "para": 13,
+      "source": ""
+     }
+    ],
+    "place": null
+   },
+   "vis_key": "[[{\"a\": {\"caption\": \"прибывших в прошлом году\", \"label\": \"\", \"value\": \"434 тысячи\"}, \"b\": {\"caption\": \"прибывших в текущем году\", \"label\": \"\", \"value\": \"422 тысячи\"}, \"para\": 3, \"source\": \"Данные Совета безопасности\", \"title\": \"Спад динамики набора контрактников\", \"type\": \"vs\"}, {\"para\": 8, \"pays\": [{\"name\": \"Банки и МФО\", \"why\": \"несут убытки из-за списания залогов и поручительств\"}], \"source\": \"\", \"title\": \"Кто платит за вербовку\", \"type\": \"players\", \"wins\": [{\"name\": \"Министерство обороны\", \"why\": \"получает рекрутов без прямой бюджетной нагрузки\"}, {\"name\": \"Контрактник\", \"why\": \"избавляется от долгов до 10 млн рублей\"}]}, {\"para\": 13, \"quote\": \"Рост числа несостоятельных граждан на 20–30% ежегодно до сих пор оставался проблемой кредитного рынка, но теперь встроен в казенный механизм комплектования армии.\", \"source\": \"\", \"type\": \"pull\"}], null]"
+  }
+ },
+ {
   "kind": "position",
   "time_iso": "2026-12-08T13:57:46.919823+03:00",
   "rubric": "",
@@ -17562,8 +17745,8 @@
    "places": [
     {
      "name": "GEORGE TOWN",
-     "lat": 19.3133,
-     "lon": -81.2546,
+     "lat": 5.4164,
+     "lon": 100.3327,
      "scale": "country"
     },
     {
@@ -17574,8 +17757,8 @@
     },
     {
      "name": "NIZHNY NOVGOROD",
-     "lat": 56.2965,
-     "lon": 43.9361,
+     "lat": 56.3269,
+     "lon": 44.0059,
      "scale": "country"
     },
     {
