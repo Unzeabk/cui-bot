@@ -1624,5 +1624,29 @@
   ],
   "message_id": 372,
   "slot": "2026-12-08 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-08T08:43:16.595397+03:00",
+  "time": "08.12 08:43",
+  "rubric": "settlements",
+  "form": "вопрос",
+  "layout": "от цифры",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "a7-ghana-gold-oil-deal",
+  "headline": "Российская платежная система предложила Гане обменять нефть на золото",
+  "fly": "Золотой запас",
+  "subhead": "Подсказка: сделка на пять миллиардов долларов уперлась в неопределенность и санкции",
+  "final": "",
+  "actor": "a7",
+  "main_title": "Payments Firm A7 Discussed Gold-for-Oil Deal With Ghanaian Officials – FT",
+  "sources": [
+   "https://www.themoscowtimes.com/2026/12/07/payments-firm-a7-discussed-gold-for-oil-deal-with-ghanaian-officials-ft-a812467",
+   "https://thebell.io/a7-pytalas-zayti-vganu-zazolotom-iraschetami"
+  ],
+  "message_id": 373,
+  "slot": "2026-12-08 37 5 * * *"
  }
 ]
