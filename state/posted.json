@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-01T12:44:27.171135+03:00",
-  "time": "01.12 12:44",
-  "rubric": "regions",
-  "form": "сухой тренд",
-  "layout": "от развязки",
-  "optics": [
-   "предел физики",
-   "лестница власти"
-  ],
-  "topic_key": "metallurgiya-kaskadnye-bankrotstva-2026",
-  "headline": "Как металлургия уперлась в тарифы и защиту заводов",
-  "fly": "Своими силами",
-  "subhead": "Владелец «Новосталь-М» предупредил о каскадных банкротствах в отрасли",
-  "final": "",
-  "actor": "novostal-m",
-  "main_title": "«Беспрецедентный спад». Владелец одного из крупнейших металлургических холдингов России заявил об угрозе каскадных банкротств в отрасли",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/01/besprecedentnyy-spad-vladelec-odnogo-iz-krupneyshih-metallurgicheskih-holdingov-a813322",
-   "https://t.me/agentstvonews/18499",
-   "https://www.kommersant.ru/doc/9146094"
-  ],
-  "message_id": 306,
-  "slot": "2026-12-01 37 9 * * *"
- },
- {
   "time_iso": "2026-12-01T13:54:03.952950+03:00",
   "time": "01.12 13:54",
   "rubric": "position",
@@ -1647,5 +1622,22 @@
   ],
   "message_id": 375,
   "slot": "2026-12-08 37 9 * * *"
+ },
+ {
+  "time_iso": "2026-12-08T13:57:47.553710+03:00",
+  "time": "08.12 13:57",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "regulation",
+  "headline": "Отказ от старого номера заблокирует доступ к счетам",
+  "fly": "За чей счёт банкет",
+  "final": "",
+  "main_title": "ЦБ предложил ограничивать банковские операции при смене номера телефона",
+  "sources": [
+   "https://meduza.io/news/2026/12/08/tsb-predlozhil-ogranichivat-bankovskie-operatsii-pri-smene-nomera-telefona"
+  ],
+  "message_id": 376,
+  "slot": "2026-12-08 52 10 * * *"
  }
 ]
