@@ -1685,5 +1685,23 @@
   ],
   "message_id": 387,
   "slot": "2026-12-09 37 9 * * *"
+ },
+ {
+  "time_iso": "2026-12-09T13:58:41.926465+03:00",
+  "time": "09.12 13:58",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "budget",
+  "headline": "Рост доходов казны не спасает региональные бюджеты",
+  "fly": "Две стороны баланса",
+  "final": "",
+  "main_title": "Почему Путин анонсировал превышение плана ненефтегазовых доходов",
+  "sources": [
+   "https://www.vedomosti.ru/economics/articles/2026/12/09/1419116-putin-anonsiroval-previshenie-plana",
+   "https://www.vedomosti.ru/finance/news/2026/12/07/1418755-dosudebnii-poryadok-uregulirovaniya"
+  ],
+  "message_id": 388,
+  "slot": "2026-12-09 52 10 * * *"
  }
 ]
