@@ -1703,5 +1703,29 @@
   ],
   "message_id": 388,
   "slot": "2026-12-09 52 10 * * *"
+ },
+ {
+  "time_iso": "2026-12-09T17:11:45.839227+03:00",
+  "time": "09.12 17:11",
+  "rubric": "sanctions",
+  "form": "вопрос",
+  "layout": "от цифры",
+  "optics": [
+   "обратный эффект",
+   "лестница власти"
+  ],
+  "topic_key": "zapadnye-kompanii-nalogi-rossiya-2026",
+  "headline": "Западный бизнес заплатил в российский бюджет 80 миллиардов долларов",
+  "fly": "Плата за присутствие",
+  "subhead": "Шестнадцать из двадцати крупнейших иностранных налогоплательщиков базируются в странах «семёрки» и Евросоюза.",
+  "final": "",
+  "actor": "the times",
+  "main_title": "The Times: Оставшиеся в России западные компании заплатили $80 млрд налогов в бюджет Путина с начала войны",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/09/the-times-ostavshiesya-v-rossii-zapadnye-kompanii-zaplatili-80-mlrd-nalogov-v-a813967",
+   "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
+  ],
+  "message_id": 389,
+  "slot": "2026-12-09 7 14 * * *"
  }
 ]
