@@ -1640,5 +1640,28 @@
   ],
   "message_id": 384,
   "slot": "2026-12-09 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-09T10:44:10.311422+03:00",
+  "time": "09.12 10:44",
+  "rubric": "regulation",
+  "form": "абсурд как явление",
+  "layout": "от цифры",
+  "optics": [
+   "спектакль",
+   "обратный эффект"
+  ],
+  "topic_key": "rosprirodnadzor-marketpleysy-krasnoknizhnye-zveri",
+  "headline": "Маркетплейсы блокируют карточки с продажей диких животных",
+  "fly": "Редкий вид в корзине",
+  "subhead": "Сотня заблокированных объявлений не мешает выявлять новые случаи каждый месяц.",
+  "final": "",
+  "actor": "rosprirodnadzor",
+  "main_title": "Росприроднадзор призвал маркетплейсы блокировать продажу краснокнижных зверей",
+  "sources": [
+   "https://www.pnp.ru/social/rosprirodnadzor-prizval-marketpleysy-blokirovat-prodazhu-krasnoknizhnykh-zverey.html"
+  ],
+  "message_id": 385,
+  "slot": "2026-12-09 37 7 * * *"
  }
 ]
