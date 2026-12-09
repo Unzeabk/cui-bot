@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-02T17:10:16.173268+03:00",
-  "time": "02.12 17:10",
-  "rubric": "postsoviet",
-  "form": "вопрос",
-  "layout": "от цифры",
-  "optics": [
-   "предел физики",
-   "обменник"
-  ],
-  "topic_key": "mvf-uzbekistan-rost-deficit-2026",
-  "headline": "Как восьмипроцентный рост экономики Узбекистана уперся в дефицит бюджета",
-  "fly": "Не покладая рук",
-  "subhead": "МВФ настаивает на жестком ограничении расходов, несмотря на высокие темпы",
-  "final": "",
-  "actor": "imf",
-  "main_title": "МВФ назвал главные риски для экономики Узбекистана",
-  "sources": [
-   "https://kun.uz/ru/news/2026/12/02/mvf-nazval-glavnye-riski-dlya-ekonomiki-uzbekistana-63214",
-   "https://www.gazeta.uz/ru/2026/12/02/imf-uzb-budget/"
-  ],
-  "message_id": 316,
-  "slot": "2026-12-02 7 14 * * *"
- },
- {
   "time_iso": "2026-12-02T19:38:53.773197+03:00",
   "time": "02.12 19:38",
   "rubric": "defense",
@@ -1727,5 +1703,30 @@
   ],
   "message_id": 389,
   "slot": "2026-12-09 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-09T19:43:07.885224+03:00",
+  "time": "09.12 19:43",
+  "rubric": "postsoviet",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "лестница власти",
+   "жертвенная бухгалтерия"
+  ],
+  "topic_key": "armenia-constitution-referendum-2027",
+  "headline": "Мирный договор с Баку упёрлся в шесть голосов",
+  "fly": "Шесть шагов до мира",
+  "subhead": "Власти Армении планируют совместить конституционный плебисцит с выбором между ЕАЭС и Евросоюзом в 2027 году.",
+  "final": "",
+  "actor": "pashinyan",
+  "main_title": "Constitutional ratification battle commences in Armenia",
+  "sources": [
+   "https://eurasianet.org/constitutional-ratification-battle-commences-in-armenia",
+   "https://eurasianet.org/united-states-solidifies-its-economic-and-security-position-in-caucasus",
+   "https://ru.themoscowtimes.com/2026/12/09/armeniya-anonsirovala-referendum-o-chlenstve-v-es-i-eaes-v-2027-godu-a813986"
+  ],
+  "message_id": 390,
+  "slot": "2026-12-09 37 16 * * *"
  }
 ]
