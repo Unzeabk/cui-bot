@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-03T00:42:30.775473+03:00",
-  "time": "03.12 00:42",
-  "rubric": "china",
-  "form": "вопрос",
-  "layout": "от развязки",
-  "optics": [
-   "обменник",
-   "предел физики"
-  ],
-  "topic_key": "metallurgi-sertifikatsiya-kitay-investitsii",
-  "headline": "Как китайский металлопрокат столкнулся с новыми правилами Минпромторга",
-  "fly": "Защита по коду",
-  "subhead": "Пекин как раз ужесточил надзор за инвестициями, а российские металлурги потребовали жесткой сертификации",
-  "final": "",
-  "actor": "minpromtorg",
-  "main_title": "Металлурги попросили Минпромторг ввести сертификацию металлоконструкций",
-  "sources": [
-   "https://www.vedomosti.ru/business/articles/2026/12/03/1417539-metallurgi-poprosili-vvesti-sertifikatsiyu",
-   "https://www.kommersant.ru/doc/9147397"
-  ],
-  "message_id": 319,
-  "slot": "2026-12-03 37 21 * * *"
- },
- {
   "time_iso": "2026-12-03T02:45:18.292834+03:00",
   "time": "03.12 02:45",
   "rubric": "sanctions",
@@ -1754,5 +1730,30 @@
   ],
   "message_id": 393,
   "slot": "2026-12-10 37 21 * * *"
+ },
+ {
+  "time_iso": "2026-12-10T02:41:17.681037+03:00",
+  "time": "10.12 02:41",
+  "rubric": "abroad",
+  "form": "конец явления",
+  "layout": "от развязки",
+  "optics": [
+   "спектакль",
+   "жертвенная бухгалтерия"
+  ],
+  "topic_key": "estonia-real-estate-ban-russians-2026",
+  "headline": "Эстония закрыла покупку недвижимости россиянам без постоянного ВНЖ",
+  "fly": "Дверь на засов",
+  "subhead": "Запрет не затронет аренду и больше 70 тысяч граждан России с бессрочным правом на проживание.",
+  "final": "",
+  "actor": "riigikogu",
+  "main_title": "Россиянам и белорусам без долгосрочного ВНЖ Эстонии запретили приобретать недвижимость в стране",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/10/rossiyanam-i-belorusam-bez-dolgosrochnogo-vnzh-estonii-zapretili-priobretat-a813999",
+   "https://theins.ru/news/300469",
+   "https://meduza.io/news/2026/12/09/estoniya-zapretit-rossiyanam-bez-vida-na-zhitelstvo-pokupat-nedvizhimost-v-strane-takie-zhe-zaprety-deystvuyut-v-litve-i-latvii"
+  ],
+  "message_id": 394,
+  "slot": "2026-12-10 37 23 * * *"
  }
 ]
