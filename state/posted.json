@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-02T05:14:50.447069+03:00",
-  "time": "02.12 05:14",
-  "rubric": "usa",
-  "form": "странная мелочь",
-  "layout": "от развязки",
-  "optics": [
-   "лестница власти",
-   "спектакль"
-  ],
-  "topic_key": "jensen-huang-congress-testimony",
-  "headline": "Двенадцать часов допроса не помешали росту Nvidia",
-  "fly": "Двенадцать часов на Капитолии",
-  "subhead": "Совет директоров вернул главу компании на пост еще до того, как он ответил в Конгрессе на вопросы о шпионаже",
-  "final": "",
-  "actor": "nvidia",
-  "main_title": "Глава Nvidia Дженсен Хуанг заявил, что не делился чувствительной информацией со своей любовницей Элис Хуанг и не считал ее шпионкой",
-  "sources": [
-   "https://theins.ru/news/300178",
-   "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
-   "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
-  ],
-  "message_id": 314,
-  "slot": "2026-12-02 7 2 * * *"
- },
- {
   "time_iso": "2026-12-02T10:43:32.114082+03:00",
   "time": "02.12 10:43",
   "rubric": "sanctions",
@@ -1641,5 +1616,29 @@
   ],
   "message_id": 383,
   "slot": "2026-12-09 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-09T08:43:59.375322+03:00",
+  "time": "09.12 08:43",
+  "rubric": "finance",
+  "form": "конец явления",
+  "layout": "от развязки",
+  "optics": [
+   "жертвенная бухгалтерия",
+   "лестница власти"
+  ],
+  "topic_key": "raiffeisen-leasing-portfolio-sale-2026",
+  "headline": "Австрийский банк распродаёт российский лизинговый портфель по частям",
+  "fly": "Выход без комиссии",
+  "subhead": "Реальная сумма сделки окажется ниже 2 млрд рублей из-за уже внесенных платежей.",
+  "final": "",
+  "actor": "raiffeisen",
+  "main_title": "«ПР-лизинг» выкупает часть лизингового портфеля «Райффайзен-лизинга»",
+  "sources": [
+   "https://frankmedia.ru/320390",
+   "https://www.kommersant.ru/doc/9166536"
+  ],
+  "message_id": 384,
+  "slot": "2026-12-09 37 5 * * *"
  }
 ]
