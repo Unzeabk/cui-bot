@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-12-02T10:43:32.114082+03:00",
-  "time": "02.12 10:43",
-  "rubric": "sanctions",
-  "form": "сухой тренд",
-  "layout": "от предмета",
-  "optics": [
-   "спектакль",
-   "обменник"
-  ],
-  "topic_key": "velikobritaniya-vvela-sanktsii-buro-1440-2026",
-  "headline": "Лондон остановил орбиту «Бюро 1440» и цифровой контур связи",
-  "fly": "Связь пропала",
-  "subhead": "Под британские санкции попали разработчик спутников и поставщики фильтрации трафика",
-  "final": "",
-  "actor": "uk government",
-  "main_title": "Великобритания ввела санкции против разработчика «российского аналога Starlink» и компании, поставляющей оборудование для фильтрации трафика",
-  "sources": [
-   "https://meduza.io/news/2026/12/02/velikobritaniya-vvela-sanktsii-protiv-razrabotchika-rossiyskogo-analoga-starlink-i-kompanii-postavlyayuschey-oborudovanie-dlya-filtratsii-trafika",
-   "https://www.vedomosti.ru/politics/news/2026/12/02/1417223-vvela-sanktsii",
-   "https://frankmedia.ru/319181",
-   "https://www.interfax.ru/business/1132787"
-  ],
-  "message_id": 315,
-  "slot": "2026-12-02 37 7 * * *"
- },
- {
   "time_iso": "2026-12-02T17:10:16.173268+03:00",
   "time": "02.12 17:10",
   "rubric": "postsoviet",
@@ -1663,5 +1637,28 @@
   ],
   "message_id": 385,
   "slot": "2026-12-09 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-09T11:32:45.261998+03:00",
+  "time": "09.12 11:32",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Обратный эффект",
+   "Жертвенная бухгалтерия"
+  ],
+  "topic_key": "economy",
+  "headline": "Российские нефтяники оплатят превращение экспортных портов в импортные",
+  "fly": "Реверсивное движение",
+  "final": "",
+  "main_title": "Власти приготовились увеличить закупку бензина за рубежом после остановки почти 50% мощностей НПЗ из-за украинских ударов",
+  "sources": [
+   "https://thebell.io/import-benzina-perestaet-byt-vremennym-regiony-urezhut-zhkkh-i-dorogi-rossiya-pokupaet-u-kitaya-glubokovodnykh-robotov",
+   "https://ru.themoscowtimes.com/2026/12/09/vlasti-prigotovilis-uvelichit-zakupku-benzina-za-rubezhom-posle-ostanovki-pochti-a813922",
+   "https://www.kommersant.ru/doc/9166471",
+   "https://www.e1.ru/text/economics/2026/12/09/76820535/"
+  ],
+  "message_id": 386,
+  "slot": "2026-12-09 22 8 * * *"
  }
 ]
