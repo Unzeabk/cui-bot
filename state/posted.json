@@ -1,23 +1,5 @@
 [
  {
-  "time_iso": "2026-12-02T21:01:02.906402+03:00",
-  "time": "02.12 21:01",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "finance",
-  "headline": "Программе долгосрочных сбережений не хватает защиты от инфляции",
-  "fly": "ПОЗИЦИЯ · Мнение редакции",
-  "final": "",
-  "main_title": "Лазейку для сверхлимитных выплат по ОСАГО закроют",
-  "sources": [
-   "https://www.vedomosti.ru/economics/news/2026/12/02/1417493-programmi-dolgosrochnih-sberezhenii",
-   "https://www.finmarket.ru/main/article/6761234"
-  ],
-  "message_id": 318,
-  "slot": "2026-12-02 52 17 * * *"
- },
- {
   "time_iso": "2026-12-03T00:42:30.775473+03:00",
   "time": "03.12 00:42",
   "rubric": "china",
@@ -1724,5 +1706,30 @@
   ],
   "message_id": 391,
   "slot": "2026-12-09 52 17 * * *"
+ },
+ {
+  "time_iso": "2026-12-09T22:15:11.135860+03:00",
+  "time": "09.12 22:15",
+  "rubric": "settlements",
+  "form": "странная мелочь",
+  "layout": "от цифры",
+  "optics": [
+   "обратный эффект",
+   "теневой двойник"
+  ],
+  "topic_key": "rossiya-import-benzina-nayara-2026",
+  "headline": "Почему бензин для российских АЗС плывёт из Индии",
+  "fly": "Индийский крюк",
+  "subhead": "Морской маршрут в 26 тысяч километров покрывает лишь 1% внутреннего спроса",
+  "final": "",
+  "actor": "rosneft",
+  "main_title": "«Энергетический мост» длиной 26 000 км. Россия привлекла индийский НПЗ «Роснефти» для восполнения дефицита топлива",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/09/energeticheskiy-most-dlinoy-26-000-km-rossiya-privlekla-indiyskiy-npz-rosnefti-a813993",
+   "https://t.me/agentstvonews/18657",
+   "https://ru.themoscowtimes.com/2026/12/09/v-rossii-uskorilsya-rost-cen-na-benzin-posle-novoy-volny-udarov-po-npz-a813995"
+  ],
+  "message_id": 392,
+  "slot": "2026-12-09 7 19 * * *"
  }
 ]
