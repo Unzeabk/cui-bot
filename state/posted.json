@@ -1660,5 +1660,30 @@
   ],
   "message_id": 386,
   "slot": "2026-12-09 22 8 * * *"
+ },
+ {
+  "time_iso": "2026-12-09T12:41:27.793730+03:00",
+  "time": "09.12 12:41",
+  "rubric": "labour",
+  "form": "невозможный факт",
+  "layout": "от предмета",
+  "optics": [
+   "лестница власти",
+   "метрика-оборотень"
+  ],
+  "topic_key": "patrioticheskoe-vospitanie-kompanii-2026",
+  "headline": "Директора российских компаний начнут отвечать за патриотизм сотрудников",
+  "fly": "Воспитание чувств",
+  "subhead": "Требование дополнит системные KPI для губернаторов и создаст для предприятий новые регуляторные риски.",
+  "final": "",
+  "actor": "vedomosti",
+  "main_title": "В России руководителей компаний обяжут отвечать за патриотическое воспитание сотрудников",
+  "sources": [
+   "https://meduza.io/news/2026/12/09/v-rossii-rukovoditeli-kompaniy-obyazhut-otvechat-za-patrioticheskoe-vospitanie-sotrudnikov",
+   "https://theins.ru/news/300424",
+   "https://t.me/agentstvonews/18637"
+  ],
+  "message_id": 387,
+  "slot": "2026-12-09 37 9 * * *"
  }
 ]
