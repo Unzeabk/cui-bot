@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-02T19:38:53.773197+03:00",
-  "time": "02.12 19:38",
-  "rubric": "defense",
-  "form": "сухой тренд",
-  "layout": "от предмета",
-  "optics": [
-   "лестница власти",
-   "обменник"
-  ],
-  "topic_key": "minoborony-sovet-tehnologicheskogo-sotrudnichestva",
-  "headline": "Минобороны собирает науку и бизнес под новые военные технологии",
-  "fly": "Двойное назначение",
-  "subhead": "Андрей Белоусов возглавил совет для быстрого перевода гражданских разработок на фронт",
-  "final": "",
-  "actor": "minoborony",
-  "main_title": "Минобороны России объединит науку и бизнес ради военных технологий будущего",
-  "sources": [
-   "https://ura.news/news/1053149443",
-   "https://www.ft.com/content/39f74159-f6e3-499c-a2cf-f470f5ca7a1b?syn-25a6b1a6=1"
-  ],
-  "message_id": 317,
-  "slot": "2026-12-02 37 16 * * *"
- },
- {
   "time_iso": "2026-12-02T21:01:02.906402+03:00",
   "time": "02.12 21:01",
   "rubric": "position",
@@ -1728,5 +1704,25 @@
   ],
   "message_id": 390,
   "slot": "2026-12-09 37 16 * * *"
+ },
+ {
+  "time_iso": "2026-12-09T20:55:53.681131+03:00",
+  "time": "09.12 20:55",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "budget",
+  "headline": "Минфин слишком рано рапортует о закрытии программы заимствований",
+  "fly": "План выполнен",
+  "final": "",
+  "main_title": "О непроведении 16 и 23 декабря 2026 года аукционов по размещению ОФЗ",
+  "sources": [
+   "https://www.vedomosti.ru/finance/news/2026/12/08/1418885-likvidnie-aktivi-fnb-sostavili",
+   "https://t.me/minfin/9641",
+   "https://t.me/minfin/9640",
+   "https://www.vedomosti.ru/economics/news/2026/12/09/1419416-inflyatsiya-uskorilas"
+  ],
+  "message_id": 391,
+  "slot": "2026-12-09 52 17 * * *"
  }
 ]
