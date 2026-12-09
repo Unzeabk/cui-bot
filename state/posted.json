@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-02T02:45:37.202371+03:00",
-  "time": "02.12 02:45",
-  "rubric": "europe",
-  "form": "конец явления",
-  "layout": "от цифры",
-  "optics": [
-   "предел физики",
-   "жертвенная бухгалтерия"
-  ],
-  "topic_key": "ford-zakryvaet-zavod-v-kelne",
-  "headline": "Ford сворачивает выпуск машин в Германии спустя век",
-  "fly": "Фиеста подошла к концу",
-  "subhead": "Списание завода обойдётся дороже всей его недавней электрической модернизации.",
-  "final": "",
-  "actor": "ford",
-  "main_title": "Ford to End German Carmaking: “The Most Expensive Place to Build a Car”",
-  "sources": [
-   "https://oilprice.com/Energy/Energy-General/Ford-to-End-German-Carmaking-The-Most-Expensive-Place-to-Build-a-Car.html",
-   "https://www.wsj.com/opinion/germany-ford-cologne-closes-electric-vehicles-21681ae0?mod=rss_worldnews",
-   "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs"
-  ],
-  "message_id": 313,
-  "slot": "2026-12-02 37 23 * * *"
- },
- {
   "time_iso": "2026-12-02T05:14:50.447069+03:00",
   "time": "02.12 05:14",
   "rubric": "usa",
@@ -1643,5 +1618,28 @@
   ],
   "message_id": 382,
   "slot": "2026-12-09 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-09T05:24:02.787985+03:00",
+  "time": "09.12 05:24",
+  "rubric": "world",
+  "form": "сухой тренд",
+  "layout": "от цифры",
+  "optics": [
+   "пузырь веры",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "global-debt-ai-boom-2026",
+  "headline": "Гонка искусственного интеллекта разогнала мировой долг до рекорда",
+  "fly": "Жизнь взаймы",
+  "subhead": "Бюджеты соревнуются за инвесторов с создателями нейросетей. Впереди рефинансирование старых займов по новым ставкам.",
+  "final": "",
+  "actor": "imf",
+  "main_title": "Мировой долг достиг рекордных $372 трлн на фоне гонки за искусственным интеллектом",
+  "sources": [
+   "https://kz.kursiv.media/2026-12-09/tsse-mirovoi-dolg-dostig-rekordnyh-372-trln-na-fone-gonki-za-iskusstvennym-intellektom/?utm_source=rss&utm_medium=rss&utm_campaign=tsse-mirovoi-dolg-dostig-rekordnyh-372-trln-na-fone-gonki-za-iskusstvennym-intellektom"
+  ],
+  "message_id": 383,
+  "slot": "2026-12-09 7 2 * * *"
  }
 ]
