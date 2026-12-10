@@ -1736,5 +1736,29 @@
   ],
   "message_id": 401,
   "slot": "2026-12-10 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-12-11T00:40:06.037656+03:00",
+  "time": "11.12 00:40",
+  "rubric": "newmarkets",
+  "form": "невозможный факт",
+  "layout": "от развязки",
+  "optics": [
+   "обратный эффект",
+   "слепое пятно"
+  ],
+  "topic_key": "neftegaz-dohody-zaliv-2026",
+  "headline": "Военный кризис в Заливе принёс нефтяникам триллион долларов",
+  "fly": "Пир во время блокады",
+  "subhead": "Рекордные доходы совпали с уязвимостью главных торговых путей.",
+  "final": "",
+  "actor": "opec",
+  "main_title": "Oil and Gas Reaps $1 Trillion Windfall as Gulf Disruption Forces Supply Route Rethink",
+  "sources": [
+   "https://gcaptain.com/oil-and-gas-reaps-1-trillion-windfall-as-gulf-disruption-forces-supply-route-rethink/",
+   "https://oilprice.com/Latest-Energy-News/World-News/US-Claims-Iran-Has-Lost-35-Billion-in-Oil-Revenue.html"
+  ],
+  "message_id": 402,
+  "slot": "2026-12-11 37 21 * * *"
  }
 ]
