@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-04T00:46:15.695783+03:00",
-  "time": "04.12 00:46",
-  "rubric": "property",
-  "form": "сухой тренд",
-  "layout": "от развязки",
-  "optics": [
-   "лестница власти",
-   "предел физики"
-  ],
-  "topic_key": "kadastrovaya-stoimost-2-goda",
-  "headline": "Правительство переходит на двухлетний цикл кадастровой оценки недвижимости",
-  "fly": "В кассу по расписанию",
-  "subhead": "Кабинет министров одобрил законопроект, который сокращает периодичность переоценки объектов с четырех до двух лет",
-  "final": "",
-  "actor": "pravitelstvo",
-  "main_title": "Правительство решило вдвое чаще повышать кадастровую стоимость недвижимости, чтобы увеличить сбор налогов",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/03/pravitelstvo-reshilo-vdvoe-chashche-povyshat-kadastrovuyu-stoimost-nedvizhimosti-a813593",
-   "https://www.kommersant.ru/doc/9149289"
-  ],
-  "message_id": 328,
-  "slot": "2026-12-04 37 21 * * *"
- },
- {
   "time_iso": "2026-12-04T02:40:39.772741+03:00",
   "time": "04.12 02:40",
   "rubric": "finance",
@@ -1760,5 +1736,29 @@
   ],
   "message_id": 402,
   "slot": "2026-12-11 37 21 * * *"
+ },
+ {
+  "time_iso": "2026-12-11T02:42:20.193331+03:00",
+  "time": "11.12 02:42",
+  "rubric": "economy",
+  "form": "вопрос",
+  "layout": "от предмета",
+  "optics": [
+   "разумные по одному",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "neisparvnye-poluvagony-remont-rzhd",
+  "headline": "Почему операторам стало выгоднее бросать вагоны на путях?",
+  "fly": "Поезд дальше не идёт",
+  "subhead": "На запасных путях застряла пятая часть самого массового парка.",
+  "final": "",
+  "actor": "icocenter",
+  "main_title": "Доля неисправных полувагонов выросла к декабрю до 21%",
+  "sources": [
+   "https://www.kommersant.ru/doc/9168466",
+   "https://www.kommersant.ru/doc/9168431"
+  ],
+  "message_id": 403,
+  "slot": "2026-12-11 37 23 * * *"
  }
 ]
