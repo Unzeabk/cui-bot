@@ -1,53 +1,5 @@
 [
  {
-  "time_iso": "2026-12-03T05:13:33.695305+03:00",
-  "time": "03.12 05:13",
-  "rubric": "europe",
-  "form": "вопрос",
-  "layout": "от предмета",
-  "optics": [
-   "жертвенная бухгалтерия",
-   "лестница власти"
-  ],
-  "topic_key": "usa-poland-military-base-cost-2026",
-  "headline": "Сколько Варшава готова заплатить за присутствие американских войск",
-  "fly": "База под расчёт",
-  "subhead": "Варшаве предстоит покрыть больше половины расходов на постоянную базу США, пока Пентагон считает ротацию более дешёвой.",
-  "final": "",
-  "actor": "bloomberg",
-  "main_title": "США оценили стоимость размещения войск в Польше // Bloomberg: США оценили размещение постоянных войск в Польше в $8,6 млрд",
-  "sources": [
-   "https://www.kommersant.ru/doc/9148457"
-  ],
-  "message_id": 321,
-  "slot": "2026-12-03 7 2 * * *"
- },
- {
-  "time_iso": "2026-12-03T08:42:47.029031+03:00",
-  "time": "03.12 08:42",
-  "rubric": "economy",
-  "form": "сухой тренд",
-  "layout": "от цифры",
-  "optics": [
-   "предел физики",
-   "обменник"
-  ],
-  "topic_key": "prodazhi-avto-noyabr-2026",
-  "headline": "Как ноябрьское падение авторынка затормозило годовой рост",
-  "fly": "Не докрутили гайки",
-  "subhead": "Спрос уперся в отсутствие льготных кредитов и дорогие машины",
-  "final": "",
-  "actor": "autostat",
-  "main_title": "Продажи автомобилей в РФ в ноябре упали на 14,5% — Автостат",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/03/prodazhi-avtomobiley-v-rf-v-noyabre-upali-na-14-5-avtostat-a813493",
-   "https://t.me/markettwits/395791",
-   "https://www.vedomosti.ru/auto/articles/2026/12/03/1417540-prodazhi-novih-legkovih-avtomobilei-upali"
-  ],
-  "message_id": 322,
-  "slot": "2026-12-03 37 5 * * *"
- },
- {
   "time_iso": "2026-12-03T10:39:11.043982+03:00",
   "time": "03.12 10:39",
   "rubric": "postsoviet",
@@ -1756,5 +1708,29 @@
   ],
   "message_id": 395,
   "slot": "2026-12-10 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-10T10:39:50.155029+03:00",
+  "time": "10.12 10:39",
+  "rubric": "business",
+  "form": "неожиданная география",
+  "layout": "от цифры",
+  "optics": [
+   "обменник",
+   "лестница власти"
+  ],
+  "topic_key": "otp-bank-vyvod-dividendov-2026",
+  "headline": "Будапешт пытается забрать у Москвы четверть банковской прибыли",
+  "fly": "Уйти нельзя остаться",
+  "subhead": "Европейский регулятор одновременно требует от группы за два года сократить российский кредитный портфель на 65%.",
+  "final": "",
+  "actor": "otp group",
+  "main_title": "OTP Group имеет виды на российскую прибыль // Венгерская финансовая группа рассчитывает на дивиденды от ОТП-банка",
+  "sources": [
+   "https://www.kommersant.ru/doc/9167483",
+   "https://thebell.io/otp-bank-obsuzhdal-s-tsb-vyvod-dividendov-iz-rossii-a-etsb-trebuet-ot-nego-sokratit-rossiyskiy-biznes"
+  ],
+  "message_id": 396,
+  "slot": "2026-12-10 37 7 * * *"
  }
 ]
