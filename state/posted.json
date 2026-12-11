@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-05T00:46:08.638434+03:00",
-  "time": "05.12 00:46",
-  "rubric": "labour",
-  "form": "неожиданная география",
-  "layout": "от развязки",
-  "optics": [
-   "предел физики",
-   "жертвенная бухгалтерия"
-  ],
-  "topic_key": "orgnabor-migrantov-mvd-2028",
-  "headline": "МВД сделает обязательный оргнабор мигрантов только для визовых стран",
-  "fly": "Вход строго по приглашениям",
-  "subhead": "Строгий порядок въезда под конкретного работодателя коснется 200 тысяч человек вместо 6 миллионов.",
-  "final": "",
-  "actor": "mvd",
-  "main_title": "Оргнабор ограниченной численности // С 2028 года организованный набор станет обязательным только для визовых трудовых мигрантов",
-  "sources": [
-   "https://www.kommersant.ru/doc/9163928"
-  ],
-  "message_id": 338,
-  "slot": "2026-12-05 37 21 * * *"
- },
- {
   "time_iso": "2026-12-05T02:41:53.928528+03:00",
   "time": "05.12 02:41",
   "rubric": "tech",
@@ -1743,5 +1720,29 @@
   ],
   "message_id": 412,
   "slot": "2026-12-12 37 21 * * *"
+ },
+ {
+  "time_iso": "2026-12-12T02:42:55.411479+03:00",
+  "time": "12.12 02:42",
+  "rubric": "culture",
+  "form": "вопрос",
+  "layout": "от предмета",
+  "optics": [
+   "лестница власти",
+   "спектакль"
+  ],
+  "topic_key": "mark-varshaver-lenkom-otstavka-2026",
+  "headline": "Почему отставка театрального директора совпала с арестом имущества",
+  "fly": "Своя сцена",
+  "subhead": "Медицинская формулировка писем вступает в спор с материальной базой",
+  "final": "",
+  "actor": "lenkom",
+  "main_title": "Президент «Ленкома» Марк Варшавер покинул свой пост. «Коммерсант» сообщал, что против него возбуждено дело о мошенничестве",
+  "sources": [
+   "https://meduza.io/news/2026/12/11/prezident-lenkoma-mark-varshaver-pokinul-svoy-post-kommersant-soobschal-chto-protiv-nego-vozbuzhdeno-delo-o-moshennichestve",
+   "https://novayagazeta.eu/articles/2026/12/11/prezident-lenkoma-mark-varshaver-pokinul-dolzhnost-po-sobstvennomu-zhelaniiu-news"
+  ],
+  "message_id": 413,
+  "slot": "2026-12-12 37 23 * * *"
  }
 ]
