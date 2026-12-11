@@ -1677,5 +1677,31 @@
   ],
   "message_id": 406,
   "slot": "2026-12-11 52 10 * * *"
+ },
+ {
+  "time_iso": "2026-12-11T15:37:53.783538+03:00",
+  "time": "11.12 15:37",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Метрика-оборотень",
+   "Жертвенная бухгалтерия"
+  ],
+  "topic_key": "budget",
+  "headline": "Минфин сократил дефицит перед тратами декабря",
+  "fly": "Цыплят считают в декабре",
+  "final": "",
+  "main_title": "Предварительная оценка исполнения федерального бюджета за январь-ноябрь 2026 года",
+  "sources": [
+   "https://t.me/minfin/9648",
+   "https://t.me/minfin/9647",
+   "https://thebell.io/eksport-rossiyskikh-energonositeley-vnoyabre-okazalsya-minimalnym-zavsyu-voynu",
+   "https://thebell.io/dobycha-nefti-v-rossii-v-noyabre-upala-pochti-na-9-iz-za-ukrainskikh-udarov-po-npz",
+   "https://www.vedomosti.ru/economics/articles/2026/12/11/1419912-chto-govoril-putin-ob-ekonomike",
+   "https://www.bloomberg.com/news/articles/2026-12-11/russia-s-budget-gap-reaches-2-of-gdp-as-putin-plays-down-risks",
+   "https://ru.themoscowtimes.com/2026/12/11/minfin-soobshchil-o-sokrashchenii-dyry-v-byudzhete-do-4-7-trilliona-rubley-a814141"
+  ],
+  "message_id": 407,
+  "slot": "2026-12-11 22 12 * * *"
  }
 ]
