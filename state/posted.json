@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-04T17:12:31.087688+03:00",
-  "time": "04.12 17:12",
-  "rubric": "world",
-  "form": "сухой тренд",
-  "layout": "от цифры",
-  "optics": [
-   "предел физики",
-   "разумные по одному"
-  ],
-  "topic_key": "urals-discount-us-oil-production",
-  "headline": "Рекордная добыча в США перевесила ракетные удары по танкерам",
-  "fly": "Нарушенный баланс",
-  "subhead": "Скидка на российскую Urals выросла до 26%, несмотря на падение экспорта из Персидского залива",
-  "final": "",
-  "actor": "mmi",
-  "main_title": "‼️🔥ЦЕНА URALS В НОЯБРЕ РУХНУЛА НА 30%, А ДИСКОНТ К BRENT РАСШИРИЛСЯ ДО 26%",
-  "sources": [
-   "https://t.me/russianmacro/23820",
-   "https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html"
-  ],
-  "message_id": 335,
-  "slot": "2026-12-04 7 14 * * *"
- },
- {
   "time_iso": "2026-12-04T19:40:46.350298+03:00",
   "time": "04.12 19:40",
   "rubric": "business",
@@ -1726,5 +1702,28 @@
   ],
   "message_id": 408,
   "slot": "2026-12-11 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-11T19:42:13.122993+03:00",
+  "time": "11.12 19:42",
+  "rubric": "tech",
+  "form": "неожиданная география",
+  "layout": "от цифры",
+  "optics": [
+   "обратный эффект",
+   "спектакль"
+  ],
+  "topic_key": "openai-filial-v-kitae-postavki",
+  "headline": "OpenAI открыла филиал в закрытом для неё Китае",
+  "fly": "За Великой стеной",
+  "subhead": "В Вашингтоне компания требует санкций, а в Шанхае нанимает подрядчиков Apple.",
+  "final": "",
+  "actor": "openai",
+  "main_title": "OpenAI открыла первую «дочку» в материковом Китае",
+  "sources": [
+   "https://frankmedia.ru/321175"
+  ],
+  "message_id": 409,
+  "slot": "2026-12-11 37 16 * * *"
  }
 ]
