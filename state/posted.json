@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-04T22:11:50.339684+03:00",
-  "time": "04.12 22:11",
-  "rubric": "sanctions",
-  "form": "абсурд как явление",
-  "layout": "от предмета",
-  "optics": [
-   "обратный эффект",
-   "теневой двойник"
-  ],
-  "topic_key": "tenevoy-flot-rossiyskiy-reestr-2026",
-  "headline": "Теневой флот меняет удобные флаги на российский реестр",
-  "fly": "Без лишних приборов",
-  "subhead": "Власти освободили регистрируемые суда от ГЛОНАСС и лицензий на перевозку опасных грузов.",
-  "final": "",
-  "actor": "mintrans",
-  "main_title": "Путин упростил процедуру перерегистрации судов под флаг России. Суда «теневого флота» десятками меняют регистрацию из-за санкций",
-  "sources": [
-   "https://theins.ru/news/300282",
-   "https://www.vedomosti.ru/economics/news/2026/12/03/1417666-umenshit-obem"
-  ],
-  "message_id": 337,
-  "slot": "2026-12-04 7 19 * * *"
- },
- {
   "time_iso": "2026-12-05T00:46:08.638434+03:00",
   "time": "05.12 00:46",
   "rubric": "labour",
@@ -1742,5 +1718,30 @@
   ],
   "message_id": 411,
   "slot": "2026-12-11 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-12-12T00:41:24.440813+03:00",
+  "time": "12.12 00:41",
+  "rubric": "finance",
+  "form": "абсурд как явление",
+  "layout": "от цифры",
+  "optics": [
+   "обратный эффект",
+   "разумные по одному"
+  ],
+  "topic_key": "goldman-sachs-bitcoin-etf-neos",
+  "headline": "Скупка чужих криптофондов принесла банку проблемы вместо быстрого старта",
+  "fly": "С чужого плеча",
+  "subhead": "Купив второго управляющего за год, Goldman Sachs отозвал заявку на собственный биткоин-ETF.",
+  "final": "",
+  "actor": "goldman sachs",
+  "main_title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+  "sources": [
+   "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "https://t.me/markettwits/396969",
+   "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  ],
+  "message_id": 412,
+  "slot": "2026-12-12 37 21 * * *"
  }
 ]
