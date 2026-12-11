@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-12-04T05:11:58.106863+03:00",
-  "time": "04.12 05:11",
-  "rubric": "europe",
-  "form": "конец явления",
-  "layout": "от предмета",
-  "optics": [
-   "спектакль",
-   "сдвиг горизонта"
-  ],
-  "topic_key": "vizovye-ogranicheniya-es-rossiyane-2026",
-  "headline": "Евросоюз сворачивает эпоху доступных туристических виз",
-  "fly": "Шенгенская грамота",
-  "subhead": "Франция намерена срезать выдачу вдвое, хотя действующий Визовый кодекс ЕС запрещает запреты по паспорту.",
-  "final": "",
-  "actor": "eu ministers",
-  "main_title": "EU Ministers Agree to Further Tighten Visa Restrictions for Russians",
-  "sources": [
-   "https://www.themoscowtimes.com/2026/12/03/eu-ministers-agree-to-further-tighten-visa-restrictions-for-russians-a812445",
-   "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
-   "https://www.ng.ru/news/852238.html",
-   "https://thebell.io/es-dogovorilsya-sokratit-vydachu-viz-rossiyanam-do-minimuma-frantsiya-sobiraetsya-urezat-ee-vdvoe"
-  ],
-  "message_id": 330,
-  "slot": "2026-12-04 7 2 * * *"
- },
- {
   "time_iso": "2026-12-04T08:42:40.686904+03:00",
   "time": "04.12 08:42",
   "rubric": "newmarkets",
@@ -1757,5 +1731,28 @@
   ],
   "message_id": 404,
   "slot": "2026-12-11 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-11T08:47:03.102488+03:00",
+  "time": "11.12 08:47",
+  "rubric": "regulation",
+  "form": "сухой тренд",
+  "layout": "от цифры",
+  "optics": [
+   "жертвенная бухгалтерия",
+   "лестница власти"
+  ],
+  "topic_key": "etor-porogi-investitsiy-2026",
+  "headline": "Минвостокразвития подняло порог федеральных льгот в двести раз",
+  "fly": "Плата за вход",
+  "subhead": "Малому бизнесу на Дальнем Востоке оставили региональные налоги и землю без торгов.",
+  "final": "",
+  "actor": "etorp",
+  "main_title": "В единый режим — разный вход // Пороги инвестиций для резидентов ЕТОР дифференцируют по регионам и отраслям",
+  "sources": [
+   "https://www.kommersant.ru/doc/9167427"
+  ],
+  "message_id": 405,
+  "slot": "2026-12-11 37 5 * * *"
  }
 ]
