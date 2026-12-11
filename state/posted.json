@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-12-04T02:40:39.772741+03:00",
-  "time": "04.12 02:40",
-  "rubric": "finance",
-  "form": "вопрос",
-  "layout": "от цифры",
-  "optics": [
-   "пузырь веры",
-   "предел физики"
-  ],
-  "topic_key": "bitkoin-upal-kvantovaya-ugroza-ai",
-  "headline": "Как предупреждение ИИ-гигантов обрушило рынок криптовалют",
-  "fly": "Взломать систему",
-  "subhead": "Министр финансов назвал рубль единственной нужной валютой внутри страны",
-  "final": "",
-  "actor": "nsa",
-  "main_title": "Квантовый скачок // Курс биткойна обновил многомесячный минимум из-за угрозы взлома криптозащиты",
-  "sources": [
-   "https://www.kommersant.ru/doc/9149288",
-   "https://theins.ru/news/300244",
-   "https://t.me/thebell_io/40123",
-   "https://thebell.io/bigtekhi-ipravitelstvo-ssha-prizvali-srochno-obnovit-kriptozashchitu"
-  ],
-  "message_id": 329,
-  "slot": "2026-12-04 37 23 * * *"
- },
- {
   "time_iso": "2026-12-04T05:11:58.106863+03:00",
   "time": "04.12 05:11",
   "rubric": "europe",
@@ -1760,5 +1734,28 @@
   ],
   "message_id": 403,
   "slot": "2026-12-11 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-11T05:11:08.081719+03:00",
+  "time": "11.12 05:11",
+  "rubric": "labour",
+  "form": "странная мелочь",
+  "layout": "от развязки",
+  "optics": [
+   "обратный эффект",
+   "предел физики"
+  ],
+  "topic_key": "vypilaty-veteranam-trudoustroystvo-2026",
+  "headline": "Строка о контракте снижает шансы на собеседование",
+  "fly": "Рынок без запаса",
+  "subhead": "Бюджетные расходы на поддержку растут, но государственная помощь не гарантирует трудоустройство в частном секторе.",
+  "final": "",
+  "actor": "mintrud",
+  "main_title": "Bloomberg: К 2029 году выплаты ветеранам в РФ получат 5,5 млн человек",
+  "sources": [
+   "https://www.dw.com/ru/bloomberg-к-2029-году-выплаты-ветеранам-в-рф-получат-5-5-млн-человек/a-80195105?maca=rus-rss-ru-all-1126-rdf"
+  ],
+  "message_id": 404,
+  "slot": "2026-12-11 7 2 * * *"
  }
 ]
