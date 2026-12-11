@@ -1703,5 +1703,28 @@
   ],
   "message_id": 407,
   "slot": "2026-12-11 22 12 * * *"
+ },
+ {
+  "time_iso": "2026-12-11T17:15:04.004927+03:00",
+  "time": "11.12 17:15",
+  "rubric": "economy",
+  "form": "вопрос",
+  "layout": "от развязки",
+  "optics": [
+   "предел физики",
+   "обменник"
+  ],
+  "topic_key": "toplivny-dempfer-2026-balans",
+  "headline": "Как мировой рост цен разогнал выплаты по топливному демпферу",
+  "fly": "Топливо без сдачи",
+  "subhead": "Минфин переписывает формулу субсидий после скачка экспортного спреда",
+  "final": "",
+  "actor": "reuters",
+  "main_title": "Дорогие нефтепродукты на мировом рынке нарушили баланс российского топливного демпфера — расчёт Рейтер",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/11/dorogie-nefteprodukty-na-mirovom-rynke-narushili-balans-rossiyskogo-toplivnogo-a814159"
+  ],
+  "message_id": 408,
+  "slot": "2026-12-11 7 14 * * *"
  }
 ]
