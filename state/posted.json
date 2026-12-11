@@ -1,101 +1,5 @@
 [
  {
-  "time_iso": "2026-12-04T08:42:40.686904+03:00",
-  "time": "04.12 08:42",
-  "rubric": "newmarkets",
-  "form": "неожиданная география",
-  "layout": "от цифры",
-  "optics": [
-   "обратный эффект",
-   "сдвиг горизонта"
-  ],
-  "topic_key": "rbi-rate-hike-india-2026",
-  "headline": "Центробанк Индии поднял ставку вдвое сильнее прогнозов рынка",
-  "fly": "Погасить скорость",
-  "subhead": "При росте ВВП почти на 8% инфляция держится выше целевой планки регулятора.",
-  "final": "",
-  "actor": "rbi",
-  "main_title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-  "sources": [
-   "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-   "https://www.bloomberg.com/news/articles/2026-12-04/indian-bonds-drop-as-rbi-surprises-with-50-basis-point-rate-hike",
-   "https://www.bloomberg.com/news/articles/2026-12-04/india-s-rbi-delivers-bigger-than-forecast-half-point-hike"
-  ],
-  "message_id": 331,
-  "slot": "2026-12-04 37 5 * * *"
- },
- {
-  "time_iso": "2026-12-04T10:48:09.015368+03:00",
-  "time": "04.12 10:48",
-  "rubric": "finance",
-  "form": "невозможный факт",
-  "layout": "от развязки",
-  "optics": [
-   "теневой двойник",
-   "жертвенная бухгалтерия"
-  ],
-  "topic_key": "sber-vzhukh-iphone-apple-watch-2026",
-  "headline": "Сбер вернул оплату с iPhone вопреки запретам Apple",
-  "fly": "Вжух и готово",
-  "subhead": "Технология BLE обошла закрытый NFC, но потребует поддержки протокола в терминальной сети.",
-  "final": "",
-  "actor": "sberbank",
-  "main_title": "«Сбер» вернул бесконтактную оплату на Apple Watch по всей России",
-  "sources": [
-   "https://www.rbc.ru/rbcfreenews/68acb0979a7947f1e7f29d5e",
-   "https://t.me/banksta/106840"
-  ],
-  "message_id": 332,
-  "slot": "2026-12-04 37 7 * * *"
- },
- {
-  "time_iso": "2026-12-04T11:30:52.771376+03:00",
-  "time": "04.12 11:30",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Жертвенная бухгалтерия",
-   "Теневой двойник"
-  ],
-  "topic_key": "finance",
-  "headline": "Сбербанк закладывает государственные облигации в Центробанк за триллионы",
-  "fly": "Рука руку моет",
-  "final": "",
-  "main_title": "ЦБ впервые с марта 2025 года проведет месячные аукционы репо",
-  "sources": [
-   "https://www.interfax.ru/business/1133343",
-   "https://www.vedomosti.ru/finance/articles/2026/12/03/1417515-tsb-provedet-mesyachnie-auktsioni-repo",
-   "https://www.cbr.ru/press/PR/?file=639318226199861438DKP.htm",
-   "https://www.vedomosti.ru/finance/articles/2026/12/03/1417511-sberbank-predyavlyaet-spros-na-refinansirovanie"
-  ],
-  "message_id": 333,
-  "slot": "2026-12-04 22 8 * * *"
- },
- {
-  "time_iso": "2026-12-04T12:42:33.630253+03:00",
-  "time": "04.12 12:42",
-  "rubric": "regulation",
-  "form": "странная мелочь",
-  "layout": "от предмета",
-  "optics": [
-   "обратный эффект",
-   "предел физики"
-  ],
-  "topic_key": "povyshenie-platy-za-chastoty-mintsifry-2026",
-  "headline": "Плата за радиочастоты для операторов вырастет в 2,7 раза",
-  "fly": "В эфире пауза",
-  "subhead": "Минцифры рассчитывает стимулировать 5G скидками, но операторы предупреждают о сокращении инвестиций.",
-  "final": "",
-  "actor": "mintsifry",
-  "main_title": "Минцифры предложило повысить плату за частоты для операторов связи в 2,7 раза за пять лет. Это приведет к росту тарифов",
-  "sources": [
-   "https://novayagazeta.eu/articles/2026/12/04/mintsifry-predlozhilo-povysit-platu-za-chastoty-dlia-operatorov-sviazi-v-27-raza-za-piat-let-eto-privedet-k-rostu-tarifov-news",
-   "https://thebell.io/chto-govoryat-o-smerti-bitkoina-operatoram-podnimut-platu-za-chastoty-nedvizhimost-otsenyat-vdvoe-chashche"
-  ],
-  "message_id": 334,
-  "slot": "2026-12-04 37 9 * * *"
- },
- {
   "time_iso": "2026-12-04T17:12:31.087688+03:00",
   "time": "04.12 17:12",
   "rubric": "world",
@@ -1754,5 +1658,24 @@
   ],
   "message_id": 405,
   "slot": "2026-12-11 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-11T13:54:05.135931+03:00",
+  "time": "11.12 13:54",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "sanctions",
+  "headline": "Продажа зарубежных активов «Лукойла» не приносит живых денег",
+  "fly": "Замороженные активы",
+  "final": "",
+  "main_title": "Алекперов: деньги от продажи части зарубежных активов «Лукойла» заблокированы",
+  "sources": [
+   "https://www.vedomosti.ru/business/news/2026/12/11/1420072-prodazhi-aktivov",
+   "https://theins.ru/news/300524",
+   "https://www.rbc.ru/quote/11/12/2026/6b1bcb3facf87734375da24c"
+  ],
+  "message_id": 406,
+  "slot": "2026-12-11 52 10 * * *"
  }
 ]
