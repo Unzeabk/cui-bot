@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-12-04T19:40:46.350298+03:00",
-  "time": "04.12 19:40",
-  "rubric": "business",
-  "form": "портрет",
-  "layout": "от развязки",
-  "optics": [
-   "пузырь веры",
-   "теневой двойник"
-  ],
-  "topic_key": "sec-freedom-holding-turlov-2026",
-  "headline": "Тимур Турлов построил биржевую империю на несуществующих акциях",
-  "fly": "Нарисуем — будем жить",
-  "subhead": "Рынок сразу списал $3 млрд капитализации брокера, хотя его основатель назвал иск «глупостью»",
-  "final": "",
-  "actor": "freedom holding",
-  "main_title": "SEC обвинила Freedom Holding и Тимура Турлова в мошенничестве",
-  "sources": [
-   "https://frankmedia.ru/319756",
-   "https://thebell.io/sec-obvinila-freedom-holding-timura-turlova-v-moshennichestve-aktsii-brokera-do-otkrytiya-torgov-padali-bolshe-chem-vdvoe",
-   "https://t.me/banksta/106882",
-   "https://t.me/markettwits/396027"
-  ],
-  "message_id": 336,
-  "slot": "2026-12-04 37 16 * * *"
- },
- {
   "time_iso": "2026-12-04T22:11:50.339684+03:00",
   "time": "04.12 22:11",
   "rubric": "sanctions",
@@ -1725,5 +1699,23 @@
   ],
   "message_id": 409,
   "slot": "2026-12-11 37 16 * * *"
+ },
+ {
+  "time_iso": "2026-12-11T20:58:24.119262+03:00",
+  "time": "11.12 20:58",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "russia",
+  "headline": "Календарная пауза в боях не создаёт долгосрочного мира",
+  "fly": "Праздник по расписанию",
+  "final": "",
+  "main_title": "Трамп и Путин договорились о новогоднем и рождественском перемирии между Россией и Украиной",
+  "sources": [
+   "https://novayagazeta.eu/articles/2026/12/11/tramp-i-putin-dogovorilis-o-novogodnem-i-rozhdestvenskom-peremirii-mezhdu-rossiei-i-ukrainoi-news",
+   "https://www.rbc.ru/quote/11/12/2026/6b1c305daa1a7ee49d2f15fe"
+  ],
+  "message_id": 410,
+  "slot": "2026-12-11 52 17 * * *"
  }
 ]
