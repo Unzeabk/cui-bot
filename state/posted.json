@@ -1,55 +1,5 @@
 [
  {
-  "time_iso": "2026-12-05T17:15:50.178362+03:00",
-  "time": "05.12 17:15",
-  "rubric": "europe",
-  "form": "абсурд как явление",
-  "layout": "от цифры",
-  "optics": [
-   "обратный эффект",
-   "предел физики"
-  ],
-  "topic_key": "eu-scrap-export-restrictions-2026",
-  "headline": "Брюссель закрывает экспорт лома ради борьбы с Китаем",
-  "fly": "Вторичное непервично",
-  "subhead": "Ограничения на вывоз сырья вводят раньше, чем в союзе появятся заводы для его переработки",
-  "final": "",
-  "actor": "eu commission",
-  "main_title": "EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence",
-  "sources": [
-   "https://www.politico.eu/article/eu-exports-critical-minerals-scrap-metal-tackle-chinese-dependence/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-  ],
-  "message_id": 344,
-  "slot": "2026-12-05 7 14 * * *"
- },
- {
-  "time_iso": "2026-12-05T18:33:56.084532+03:00",
-  "time": "05.12 18:33",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Обратный эффект",
-   "Теневой двойник"
-  ],
-  "topic_key": "finance",
-  "headline": "Бесплатная рассрочка загоняет покупателей в банковские кредиты",
-  "fly": "Разделяй и властвуй",
-  "final": "",
-  "main_title": "Рост рынка сервисов рассрочки замедлился после введения регулирования",
-  "sources": [
-   "https://www.vedomosti.ru/politics/news/2026/12/05/1418318-sbili-324-bpla",
-   "https://t.me/markettwits/396079",
-   "https://meduza.io/news/2026/12/05/postoyanno-prozhivayuschih-za-granitsey-rossiyan-nachali-zaochno-stavit-na-voinskiy-uchet-posle-poezdok-v-rf",
-   "https://www.dw.com/ru/живущих-за-рубежом-россиян-ставят-на-воинский-учет-после-визитов-в-рф/a-80149695?maca=rus-rss-ru-all-1126-rdf",
-   "https://www.bloomberg.com/news/videos/2026-12-05/americans-are-stacking-buy-now-pay-later-loans-video",
-   "https://www.vedomosti.ru/finance/articles/2026/12/04/1418085-rost-rinka-servisov",
-   "https://theins.ru/news/300298",
-   "https://www.kommersant.ru/doc/9164451"
-  ],
-  "message_id": 345,
-  "slot": "2026-12-05 22 15 * * *"
- },
- {
   "time_iso": "2026-12-05T19:41:36.394852+03:00",
   "time": "05.12 19:41",
   "rubric": "postsoviet",
@@ -1813,5 +1763,30 @@
   ],
   "message_id": 421,
   "slot": "2026-12-12 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-12T19:44:14.116875+03:00",
+  "time": "12.12 19:44",
+  "rubric": "newmarkets",
+  "form": "неожиданная география",
+  "layout": "от развязки",
+  "optics": [
+   "обменник",
+   "лестница власти"
+  ],
+  "topic_key": "turtsiya-indoneziya-s400-f35",
+  "headline": "Турецкая оборонная сделка с США прошла через Джакарту",
+  "fly": "Восточный экспресс",
+  "subhead": "Передача систем ПВО требует согласия Москвы на реэкспорт. Вдобавок к комплексам Анкара отдаёт Индонезии бывший президентский лайнер.",
+  "final": "",
+  "actor": "middle east eye",
+  "main_title": "Турция договорилась продать Индонезии российские комплексы С-400, из-за которых лишилась американских истребителей F-35 — Middle East Eye",
+  "sources": [
+   "https://theins.ru/news/300585",
+   "https://www.ng.ru/news/852797.html",
+   "https://www.interfax.ru/world/1135214"
+  ],
+  "message_id": 422,
+  "slot": "2026-12-12 37 16 * * *"
  }
 ]
