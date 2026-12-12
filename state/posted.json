@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-05T02:41:53.928528+03:00",
-  "time": "05.12 02:41",
-  "rubric": "tech",
-  "form": "сухой тренд",
-  "layout": "от цифры",
-  "optics": [
-   "пузырь веры",
-   "сдвиг горизонта"
-  ],
-  "topic_key": "openai-vyruchka-plany-2026",
-  "headline": "Выручка OpenAI застряла перед гигантскими выплатами поставщикам",
-  "fly": "Мнимые величины",
-  "subhead": "Обязательства по аренде мощностей в пятнадцать раз превышают годовой доход.",
-  "final": "",
-  "actor": "openai",
-  "main_title": "OpenAI два месяца не может нарастить выручку и отстает от собственного плана почти на 20%",
-  "sources": [
-   "https://thebell.io/openai-dva-mesyatsa-ne-mozhet-narastit-vyruchku-i-otstaet-ot-sobstvennogo-plana-pochti-na-20",
-   "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1"
-  ],
-  "message_id": 339,
-  "slot": "2026-12-05 37 23 * * *"
- },
- {
   "time_iso": "2026-12-05T08:43:14.399850+03:00",
   "time": "05.12 08:43",
   "rubric": "world",
@@ -1744,5 +1720,30 @@
   ],
   "message_id": 413,
   "slot": "2026-12-12 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-12T05:16:25.346668+03:00",
+  "time": "12.12 05:16",
+  "rubric": "world",
+  "form": "конец явления",
+  "layout": "от развязки",
+  "optics": [
+   "пузырь веры",
+   "предел физики"
+  ],
+  "topic_key": "padenie-tsen-na-neft-iran-izrail",
+  "headline": "Конец военной коалиции Трампа и Нетаньяху уронил нефть",
+  "fly": "По вере вашей",
+  "subhead": "Трейдеры поверили в скорый мир, но Ормузский пролив остаётся заперт.",
+  "final": "",
+  "actor": "brent",
+  "main_title": "Oil tumbles to four-month low over Iran peace hopes",
+  "sources": [
+   "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
+   "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+   "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
+  ],
+  "message_id": 414,
+  "slot": "2026-12-12 7 2 * * *"
  }
 ]
