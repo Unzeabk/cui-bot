@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-05T08:43:14.399850+03:00",
-  "time": "05.12 08:43",
-  "rubric": "world",
-  "form": "конец явления",
-  "layout": "от предмета",
-  "optics": [
-   "обратный эффект",
-   "теневой двойник"
-  ],
-  "topic_key": "vzryv-tankera-ormuzskiy-proliv",
-  "headline": "Ормузский пролив теряет статус защищённого торгового коридора",
-  "fly": "Тонкое место",
-  "subhead": "Военное сопровождение не спасает танкеры от рискованных перегрузок сырья на внешних рейдах.",
-  "final": "",
-  "actor": "centcom",
-  "main_title": "Вблизи Ормузского пролива произошел взрыв на нефтяном танкере",
-  "sources": [
-   "https://kz.kursiv.media/2026-12-05/svvo-vblizi-ormuzskogo-proliva-proizoshel-vzryv-na-neftyanom-tankere/?utm_source=rss&utm_medium=rss&utm_campaign=svvo-vblizi-ormuzskogo-proliva-proizoshel-vzryv-na-neftyanom-tankere",
-   "https://news.am/ru/news/1079218",
-   "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/"
-  ],
-  "message_id": 340,
-  "slot": "2026-12-05 37 5 * * *"
- },
- {
   "time_iso": "2026-12-05T10:42:24.366383+03:00",
   "time": "05.12 10:42",
   "rubric": "budget",
@@ -1770,5 +1745,28 @@
   ],
   "message_id": 415,
   "slot": "2026-12-12 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-12T10:41:03.639833+03:00",
+  "time": "12.12 10:41",
+  "rubric": "tech",
+  "form": "невозможный факт",
+  "layout": "от развязки",
+  "optics": [
+   "теневой двойник",
+   "предел физики"
+  ],
+  "topic_key": "vtorichny-rynok-pk-defitsit-ai",
+  "headline": "Доля подержанных компьютеров на торговых площадках достигла 75%",
+  "fly": "Вторая свежесть",
+  "subhead": "К 2028 году с мирового рынка могут полностью исчезнуть системные блоки дешевле $500.",
+  "final": "",
+  "actor": "rosstat",
+  "main_title": "Новые ПК зверски подорожали. Россияне переходят на подержанные",
+  "sources": [
+   "https://www.cnews.ru/news/top/2026-12-11_rossiyan_zagnali_v_ugolnovye"
+  ],
+  "message_id": 416,
+  "slot": "2026-12-12 37 7 * * *"
  }
 ]
