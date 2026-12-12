@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-06T00:48:14.377917+03:00",
-  "time": "06.12 00:48",
-  "rubric": "tech",
-  "form": "вопрос",
-  "layout": "от предмета",
-  "optics": [
-   "пузырь веры",
-   "предел физики"
-  ],
-  "topic_key": "binance-post-quantum-upgrade-nsa",
-  "headline": "Зачем криптобиржи прячут кошельки от квантовых компьютеров?",
-  "fly": "За семью замками",
-  "subhead": "Угрозы реального взлома пока нет, но предупреждение АНБ США уже обвалило рынок на 200 млрд долларов.",
-  "final": "",
-  "actor": "binance",
-  "main_title": "Binance announces post-quantum upgrade for blockchain security",
-  "sources": [
-   "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-   "https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning"
-  ],
-  "message_id": 349,
-  "slot": "2026-12-06 37 21 * * *"
- },
- {
   "time_iso": "2026-12-06T02:43:30.312337+03:00",
   "time": "06.12 02:43",
   "rubric": "usa",
@@ -1746,5 +1721,31 @@
   ],
   "message_id": 423,
   "slot": "2026-12-13 37 21 * * *"
+ },
+ {
+  "time_iso": "2026-12-13T02:40:33.149415+03:00",
+  "time": "13.12 02:40",
+  "rubric": "russia",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "обменник",
+   "лестница власти"
+  ],
+  "topic_key": "putin-coca-cola-trump-zvonok",
+  "headline": "Российские активы Coca-Cola уцелели благодаря звонку Трампа",
+  "fly": "Праздник по спецсвязи",
+  "subhead": "Кремль согласился не трогать заводы напитков в обмен на неформальные обещания Белого дома.",
+  "final": "",
+  "actor": "vladimir putin",
+  "main_title": "Хроника «прямой линии» Владимира Путина. Президента спросили, когда закончится война, четкого ответа он не дал",
+  "sources": [
+   "https://www.bbc.co.uk/russian/live/cw4gnyzrdxr7t?at_medium=RSS&at_campaign=rss",
+   "https://www.theguardian.com/world/2026/dec/12/ukraine-war-briefing-putin-agrees-to-holiday-ceasefire-and-prisoner-swap-in-constructive-trump-call",
+   "https://en.mercopress.com/2026/12/12/russia-and-ukraine-agree-new-year-and-orthodox-christmas-truce-trump-says?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "https://www.themoscowtimes.com/2026/12/11/putin-agrees-to-holiday-ceasefire-in-ukraine-a812512"
+  ],
+  "message_id": 424,
+  "slot": "2026-12-13 37 23 * * *"
  }
 ]
