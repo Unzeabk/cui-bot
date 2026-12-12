@@ -1,70 +1,5 @@
 [
  {
-  "time_iso": "2026-12-05T19:41:36.394852+03:00",
-  "time": "05.12 19:41",
-  "rubric": "postsoviet",
-  "form": "невозможный факт",
-  "layout": "от развязки",
-  "optics": [
-   "предел физики",
-   "теневой двойник"
-  ],
-  "topic_key": "trans-caspian-digital-cable",
-  "headline": "Казахстан и Азербайджан проложили интернет в обход России",
-  "fly": "Концы в воду",
-  "subhead": "Кабель по дну Каспия должен увести трафик от слежки ФСБ. Но отремонтировать его без разрешения Москвы нечем.",
-  "final": "",
-  "actor": "azerbaijan",
-  "main_title": "Commentary: Azerbaijan and Kazakhstan launch trans-Caspian digital cable",
-  "sources": [
-   "https://eurasianet.org/commentary-azerbaijan-and-kazakhstan-launch-trans-caspian-digital-cable"
-  ],
-  "message_id": 346,
-  "slot": "2026-12-05 37 16 * * *"
- },
- {
-  "time_iso": "2026-12-05T20:54:31.203160+03:00",
-  "time": "05.12 20:54",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "labour",
-  "headline": "Упрощение правил не удержит зарубежных специалистов в России",
-  "fly": "Открытые двери",
-  "final": "",
-  "main_title": "Нефтегазовые доходы бюджета в ноябре резко выросли // Мониторинг государственных финансов",
-  "sources": [
-   "https://www.kommersant.ru/doc/9149168",
-   "https://www.kommersant.ru/doc/9164478",
-   "https://frankmedia.ru/319788"
-  ],
-  "message_id": 347,
-  "slot": "2026-12-05 52 17 * * *"
- },
- {
-  "time_iso": "2026-12-05T22:13:10.069954+03:00",
-  "time": "05.12 22:13",
-  "rubric": "newmarkets",
-  "form": "странная мелочь",
-  "layout": "от цифры",
-  "optics": [
-   "спектакль",
-   "обменник"
-  ],
-  "topic_key": "saudi-purple-gold-coin-2027",
-  "headline": "Саудовская Аравия отчеканит монету из хрупкого фиолетового золота",
-  "fly": "Цветущие пустыни",
-  "subhead": "Сплав золота и алюминия ломается от удара, поэтому для рынка выпускают полимерную купюру.",
-  "final": "",
-  "actor": "saudi central bank",
-  "main_title": "Саудовская Аравия выпустит первую в мире монету из редкого фиолетового золота",
-  "sources": [
-   "https://kz.kursiv.media/2026-12-05/nvbr-saudovskaya-araviya-vypustit-pervuyu-v-mire-monetu-iz-redkogo-fioletovogo-zolota/?utm_source=rss&utm_medium=rss&utm_campaign=nvbr-saudovskaya-araviya-vypustit-pervuyu-v-mire-monetu-iz-redkogo-fioletovogo-zolota"
-  ],
-  "message_id": 348,
-  "slot": "2026-12-05 7 19 * * *"
- },
- {
   "time_iso": "2026-12-06T00:48:14.377917+03:00",
   "time": "06.12 00:48",
   "rubric": "tech",
@@ -1788,5 +1723,28 @@
   ],
   "message_id": 422,
   "slot": "2026-12-12 37 16 * * *"
+ },
+ {
+  "time_iso": "2026-12-13T00:43:59.461295+03:00",
+  "time": "13.12 00:43",
+  "rubric": "postsoviet",
+  "form": "абсурд как явление",
+  "layout": "от предмета",
+  "optics": [
+   "спектакль",
+   "жертвенная бухгалтерия"
+  ],
+  "topic_key": "gruziya-waico-kitay-ai",
+  "headline": "Китайский альянс искусственного интеллекта оставил Тбилиси без вето",
+  "fly": "Восток — дело техническое",
+  "subhead": "Рамочную конвенцию Совета Европы об искусственном интеллекте Тбилиси подписал еще в 2024 году, но так и не ратифицировал.",
+  "final": "",
+  "actor": "parlament georgii",
+  "main_title": "Georgia Joins China-Initiated AI Organization Amid Concerns Over Safeguards",
+  "sources": [
+   "https://civil.ge/archives/763849"
+  ],
+  "message_id": 423,
+  "slot": "2026-12-13 37 21 * * *"
  }
 ]
