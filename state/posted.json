@@ -1,24 +1,5 @@
 [
  {
-  "time_iso": "2026-12-05T13:57:03.184754+03:00",
-  "time": "05.12 13:57",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "budget",
-  "headline": "Правительство должно сохранить бесплатный доступ к госзакупкам",
-  "fly": "Все ходы записаны",
-  "final": "",
-  "main_title": "В России начнут брать плату за выгрузку открытых данных о госзакупках и ограничат их распространение",
-  "sources": [
-   "https://t.me/agentstvonews/18575",
-   "https://novayagazeta.eu/articles/2026/12/05/v-rossii-nachnut-brat-platu-za-vygruzku-otkrytykh-dannykh-o-goszakupkakh-i-ogranichat-ikh-rasprostranenie-news",
-   "https://www.rbc.ru/rbcfreenews/6a0e195b9a7947029ac97c48"
-  ],
-  "message_id": 343,
-  "slot": "2026-12-05 52 10 * * *"
- },
- {
   "time_iso": "2026-12-05T17:15:50.178362+03:00",
   "time": "05.12 17:15",
   "rubric": "europe",
@@ -1807,5 +1788,30 @@
   ],
   "message_id": 420,
   "slot": "2026-12-12 52 10 * * *"
+ },
+ {
+  "time_iso": "2026-12-12T17:11:02.712500+03:00",
+  "time": "12.12 17:11",
+  "rubric": "property",
+  "form": "странная мелочь",
+  "layout": "от цифры",
+  "optics": [
+   "теневой двойник",
+   "обменник"
+  ],
+  "topic_key": "ixcellerate-vremennoe-upravlenie-sber",
+  "headline": "Десять процентов мощностей могут стоить британскому холдингу бизнеса",
+  "fly": "Стойка на выбывание",
+  "subhead": "Оператор заявляет о соблюдении правил, но рискует передачей активов после отказа продать бизнес.",
+  "final": "",
+  "actor": "ixcellerate",
+  "main_title": "Оператора дата-центров IXcellerate могут передать во временное управление — «Интерфакс»",
+  "sources": [
+   "https://frankmedia.ru/321168",
+   "https://www.kommersant.ru/doc/9168434",
+   "https://www.finmarket.ru/main/article/6768924"
+  ],
+  "message_id": 421,
+  "slot": "2026-12-12 7 14 * * *"
  }
 ]
