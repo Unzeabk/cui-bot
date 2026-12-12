@@ -328,7 +328,75 @@
     "Saving what was left of the complex came at the cost of human life. Luka Causic, head of the Interior Ministry's Emergency Management Sector, confirmed that bodies were recovered during rubble clearance in the residential sector and announced that a firefighter had died in the line of duty. Fire crews worked metres from the smouldering wreckage of facility T3, dousing the area around Block B continuously. A stray spark near the main explosive stores would have reduced the entire Baric industrial hub to a crater and multiplied the death toll tenfold.",
     "A wall of fire between the destroyed production sector and the chemical tanks was halted by maximum effort. An automated drying installation, designed to operate without human intervention for safety, destroyed the workshop upon failing and crippled the plant's core capacity. The state-owned arms manufacturer must now rebuild its production base for explosive charges amid an acute shortage of floorspace. On a critical night, the line between a contained accident and total destruction was held by rescue crews at the walls of the surviving warehouse block, bearing the brunt of failing machinery."
    ],
-   "model": "gemini-3.8-flash"
+   "model": "gemini-3.8-flash",
+   "visuals": {
+    "blocks": [
+     {
+      "quote": "The drying line was deemed the site's most secure and isolated unit: explosive compounds are brought to condition here prior to packaging and dispatch to storage.",
+      "type": "pull",
+      "para": 0,
+      "source": ""
+     },
+     {
+      "title": "Casualties of the plant blast",
+      "unit": "people",
+      "points": [
+       [
+        "Total casualties",
+        700.0
+       ],
+       [
+        "Emergency care centre",
+        300.0
+       ],
+       [
+        "Injured children",
+        60.0
+       ],
+       [
+        "Children in inpatient care",
+        24.0
+       ]
+      ],
+      "highlight": 0,
+      "kind": "bar",
+      "type": "chart",
+      "para": 11,
+      "source": "Ministry of Internal Affairs of Serbia"
+     },
+     {
+      "title": "Relief operation participants",
+      "wins": [
+       {
+        "name": "Fire and rescue service",
+        "why": "Prevented the fire from spreading to Block B"
+       }
+      ],
+      "pays": [
+       {
+        "name": "Emergency personnel",
+        "why": "Line of duty deaths"
+       },
+       {
+        "name": "Residents of Baric",
+        "why": "Destroyed homes and evacuation"
+       }
+      ],
+      "type": "players",
+      "para": 14,
+      "source": ""
+     }
+    ],
+    "place": {
+     "name": "БАРИЧ",
+     "lat": 44.6547,
+     "lon": 20.2458,
+     "scale": "city",
+     "region": "Belgrade, Serbia",
+     "title": "Baric"
+    }
+   },
+   "vis_key": "[[{\"para\": 0, \"quote\": \"Линия сушки считалась самым защищенным и изолированным узлом площадки: взрывчатые составы здесь доводят до кондиции перед фасовкой и отправкой на складские мощности.\", \"source\": \"\", \"type\": \"pull\"}, {\"highlight\": 0, \"kind\": \"bar\", \"para\": 11, \"points\": [[\"Всего пострадавших\", 700.0], [\"Центр неотложной помощ\", 300.0], [\"Пострадавших детей\", 60.0], [\"Детей в стационарах\", 24.0]], \"source\": \"Министерство внутренних дел Сербии\", \"title\": \"Структура пострадавших при взрыве на заводе\", \"type\": \"chart\", \"unit\": \"человек\"}, {\"para\": 14, \"pays\": [{\"name\": \"Сотрудники экстренных служб\", \"why\": \"Гибель личного состава при исполнении долга\"}, {\"name\": \"Жители Барича\", \"why\": \"Разрушенные дома и эвакуация\"}], \"source\": \"\", \"title\": \"Участники ликвидации последствий\", \"type\": \"players\", \"wins\": [{\"name\": \"Пожарно-спасательная служба\", \"why\": \"Удержали огонь от перехода на Блок Б\"}]}], {\"lat\": 44.6547, \"lon\": 20.2458, \"name\": \"БАРИЧ\", \"region\": \"Белград, Сербия\", \"scale\": \"city\", \"title\": \"Барич\"}]"
   }
  },
  {
@@ -21026,6 +21094,47 @@
    }
   ],
   "visuals": {
+   "blocks": [],
+   "places": [
+    {
+     "name": "НАССАУ",
+     "lat": 25.048,
+     "lon": -77.3554,
+     "scale": "country"
+    },
+    {
+     "name": "БЕЛГРАД",
+     "lat": 44.7866,
+     "lon": 20.4489,
+     "scale": "country"
+    },
+    {
+     "name": "НИЖНИЙ НОВГОРОД",
+     "lat": 56.2965,
+     "lon": 43.9361,
+     "scale": "country"
+    },
+    {
+     "name": "МОСКВА",
+     "lat": 55.7558,
+     "lon": 37.6173,
+     "scale": "country"
+    },
+    {
+     "name": "ТАШКЕНТ",
+     "lat": 41.2995,
+     "lon": 69.2401,
+     "scale": "country"
+    },
+    {
+     "name": "АНКАРА",
+     "lat": 39.9334,
+     "lon": 32.8597,
+     "scale": "country"
+    }
+   ],
+   "v": 11,
+   "r": 6,
    "place": {
     "name": "НПЗ «ЛУКОЙЛА»",
     "lat": 56.15,
