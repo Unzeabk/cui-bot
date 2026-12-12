@@ -1745,5 +1745,30 @@
   ],
   "message_id": 414,
   "slot": "2026-12-12 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-12T08:42:07.526137+03:00",
+  "time": "12.12 08:42",
+  "rubric": "sanctions",
+  "form": "сухой тренд",
+  "layout": "от цифры",
+  "optics": [
+   "сдвиг горизонта",
+   "спектакль"
+  ],
+  "topic_key": "es-22-paket-sanktsii-vizy-2027",
+  "headline": "Евросоюз отложил запрет туристических виз до 2027 года",
+  "fly": "До лучших времён",
+  "subhead": "Экономические санкции зафиксировали сразу на три года вперёд, но от тотального визового бана пока отказались.",
+  "final": "",
+  "actor": "eu",
+  "main_title": "В 22-й пакет санкций не войдут ограничения на выдачу виз россиянам",
+  "sources": [
+   "https://frankmedia.ru/321180",
+   "https://meduza.io/news/2026/12/11/v-es-soglasovali-22-y-paket-sanktsiy-on-ogranichit-v-ezd-rossiyskih-voennyh-i-zapretit-sportsmenam-iz-rossii-vystupat-v-evrope",
+   "https://thebell.io/es-zapretit-vezd-rossiyskim-uchastnikam-voyny-drugikh-vizovykh-ogranicheniy-dlya-rossiyan-v-novom-pakete-sanktsiy-net"
+  ],
+  "message_id": 415,
+  "slot": "2026-12-12 37 5 * * *"
  }
 ]
