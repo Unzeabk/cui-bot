@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-05T12:41:14.669608+03:00",
-  "time": "05.12 12:41",
-  "rubric": "economy",
-  "form": "вопрос",
-  "layout": "от предмета",
-  "optics": [
-   "метрика-оборотень",
-   "сдвиг горизонта"
-  ],
-  "topic_key": "defolty-korporativnyh-kreditov-cb",
-  "headline": "Почему российские банки готовятся к триллионам корпоративных дефолтов?",
-  "fly": "Лист ожидания",
-  "subhead": "Официальная отчётность показывает падение проблемных долгов, но риск-модели закладывают масштабные скрытые неплатежи.",
-  "final": "",
-  "actor": "cbr",
-  "main_title": "«Значительное ухудшение». Российские банки ожидают дефолтов по кредитам компаний на 5,5 триллиона рублей",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/04/znachitelnoe-uhudshenie-rossiyskie-banki-ozhidayut-defoltov-po-kreditam-kompaniy-a813693",
-   "https://www.vedomosti.ru/finance/articles/2026/12/04/1418045-otsenki-kreditosposobnosti-biznesa",
-   "https://www.vedomosti.ru/finance/articles/2026/12/04/1418047-dolya-problemnoi-zadolzhennosti"
-  ],
-  "message_id": 342,
-  "slot": "2026-12-05 37 9 * * *"
- },
- {
   "time_iso": "2026-12-05T13:57:03.184754+03:00",
   "time": "05.12 13:57",
   "rubric": "position",
@@ -1791,5 +1766,27 @@
   ],
   "message_id": 418,
   "slot": "2026-12-12 37 9 * * *"
+ },
+ {
+  "time_iso": "2026-12-12T12:59:28.388018+03:00",
+  "time": "12.12 12:59",
+  "rubric": "week",
+  "form": "неделя",
+  "optics": [],
+  "topic_key": "nedelya-2026-50",
+  "headline": "Неделя: Минфин, G20, Сербия, Чита, OpenAI, Конгресс США",
+  "fly": "",
+  "final": "",
+  "main_title": "Россия и Украина договорились о перемирии на Новый год и Рождество",
+  "sources": [
+   "https://www.rbc.ru/rbcfreenews/6b1d13a7cf25908bfa1cca99",
+   "https://www.bfm.ru/news/626717",
+   "https://www.vedomosti.ru/economics/articles/2026/12/11/1420110-o-gosdolge-defitsite-i-kontrole",
+   "https://www.bfm.ru/news/626720",
+   "https://www.chita.ru/text/auto/2026/12/12/76828654/",
+   "https://t.me/markettwits/396974"
+  ],
+  "message_id": 419,
+  "slot": "2026-12-12 52 9 * * 6"
  }
 ]
