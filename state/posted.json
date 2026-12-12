@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-05T10:42:24.366383+03:00",
-  "time": "05.12 10:42",
-  "rubric": "budget",
-  "form": "абсурд как явление",
-  "layout": "от развязки",
-  "optics": [
-   "жертвенная бухгалтерия",
-   "предел физики"
-  ],
-  "topic_key": "avansovyy-platezh-migranty-semya-2027",
-  "headline": "Госдума обязала мигрантов платить авансовый налог за семьи",
-  "fly": "Семейный тариф",
-  "subhead": "Без аванса за иждивенцев аннулируют патент, а за доход ниже минимума — вид на жительство.",
-  "final": "",
-  "actor": "gosduma",
-  "main_title": "Володин: С 1 января мигрантов обяжут вносить платеж за себя и свою семью",
-  "sources": [
-   "https://www.pnp.ru/social/volodin-s-1-yanvarya-migrantov-obyazhut-vnosit-platezh-za-sebya-i-svoyu-semyu.html",
-   "https://www.kommersant.ru/doc/9164332",
-   "https://www.ng.ru/news/852322.html"
-  ],
-  "message_id": 341,
-  "slot": "2026-12-05 37 7 * * *"
- },
- {
   "time_iso": "2026-12-05T12:41:14.669608+03:00",
   "time": "05.12 12:41",
   "rubric": "economy",
@@ -1768,5 +1743,29 @@
   ],
   "message_id": 416,
   "slot": "2026-12-12 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-12T11:34:42.413272+03:00",
+  "time": "12.12 11:34",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Предел физики",
+   "Разумные по одному"
+  ],
+  "topic_key": "europe",
+  "headline": "Завод сербской оборонки взорвался на самом безопасном участке",
+  "fly": "Из одной искры",
+  "final": "",
+  "main_title": "На оборонном заводе под Белградом произошли несколько взрывов. Пострадали более 600 человек",
+  "sources": [
+   "https://ngs.ru/text/incidents/2026/12/12/76828659/",
+   "https://www.dw.com/ru/взрывы-на-заводе-в-сербии-около-300-пострадавших-поступили-в-больницы/a-80207064?maca=rus-rss-ru-all-1126-rdf",
+   "https://www.bbc.com/russian/articles/cq1md1zr1v2no?at_medium=RSS&at_campaign=rss",
+   "https://ura.news/news/1053152342",
+   "https://meduza.io/news/2026/12/12/na-oboronnom-zavode-pod-belgradom-proizoshli-neskolko-vzryvov-est-postradavshie"
+  ],
+  "message_id": 417,
+  "slot": "2026-12-12 22 8 * * *"
  }
 ]
