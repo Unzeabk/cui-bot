@@ -1767,5 +1767,29 @@
   ],
   "message_id": 417,
   "slot": "2026-12-12 22 8 * * *"
+ },
+ {
+  "time_iso": "2026-12-12T12:43:43.148524+03:00",
+  "time": "12.12 12:43",
+  "rubric": "defense",
+  "form": "сухой тренд",
+  "layout": "от предмета",
+  "optics": [
+   "лестница власти",
+   "предел физики"
+  ],
+  "topic_key": "transportno-stabilizatsionnye-formirovaniya",
+  "headline": "Минтранс сможет принудительно отправлять частные фуры в зоны КТО",
+  "fly": "Без права на разворот",
+  "subhead": "Кабмин рассчитывает привлекать коммерческий транспорт без введения военного положения.",
+  "final": "",
+  "actor": "pravitelstvo",
+  "main_title": "Российский бизнес обяжут по распоряжению чиновников доставлять грузы в зону военных действий и ремонтировать дороги",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/12/rossiyskiy-biznes-obyazhut-po-rasporyazheniyu-chinovnikov-dostavlyat-gruzy-v-a814188",
+   "https://rg.ru/2026/12/12/mintransu-hotiat-dat-pravo-otpravliat-perevozchikov-v-zony-specrezhima.html"
+  ],
+  "message_id": 418,
+  "slot": "2026-12-12 37 9 * * *"
  }
 ]
