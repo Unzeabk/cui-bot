@@ -1788,5 +1788,24 @@
   ],
   "message_id": 419,
   "slot": "2026-12-12 52 9 * * 6"
+ },
+ {
+  "time_iso": "2026-12-12T13:55:05.654626+03:00",
+  "time": "12.12 13:55",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "regions",
+  "headline": "Красноярский край выбрал вербовку вместо медицины",
+  "fly": "Врачебная тайна",
+  "final": "",
+  "main_title": "Власти Красноярского края решили уволить почти 2 тысячи медиков и сотрудников госбольниц ради экономии средств",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/12/vsu-atakovali-krupnogo-proizvoditelya-mikroshem-dlya-raket-i-reb-i-porazili-a814186",
+   "https://theins.ru/news/300575",
+   "https://ru.themoscowtimes.com/2026/12/12/vlasti-krasnoyarskogo-kraya-reshili-uvolit-pochti-2-tysyachi-medikov-i-a814189"
+  ],
+  "message_id": 420,
+  "slot": "2026-12-12 52 10 * * *"
  }
 ]
