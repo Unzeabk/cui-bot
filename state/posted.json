@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-12-06T22:11:29.909014+03:00",
-  "time": "06.12 22:11",
-  "rubric": "usa",
-  "form": "сухой тренд",
-  "layout": "от развязки",
-  "optics": [
-   "сдвиг горизонта",
-   "разумные по одному"
-  ],
-  "topic_key": "wall-street-23-hour-trading-2026",
-  "headline": "Биржи Уолл-стрит открывают торги на двадцать три часа",
-  "fly": "Колокол замолчит",
-  "subhead": "Традиционная сессия уступает место круглосуточному конвейеру для глобальных инвесторов",
-  "final": "",
-  "actor": "nasdaq",
-  "main_title": "❗️🇺🇸#торги #сша \nСегодня - Nasdaq и NYSE запускают торги в режиме 23/5 (23 часа в день, 5 дней в неделю)\n\nТорги будут проходить с 21:00…",
-  "sources": [
-   "https://t.me/markettwits/396112",
-   "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
-   "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
-   "https://www.wsj.com/finance/stocks/stock-exchanges-will-be-open-all-night-traders-plan-to-wait-until-morning-7e2268d7?mod=rss_markets_main"
-  ],
-  "message_id": 359,
-  "slot": "2026-12-06 7 19 * * *"
- },
- {
   "time_iso": "2026-12-07T00:40:57.395810+03:00",
   "time": "07.12 00:40",
   "rubric": "newmarkets",
@@ -1714,5 +1688,29 @@
   ],
   "message_id": 431,
   "slot": "2026-12-13 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-12-14T00:42:44.473695+03:00",
+  "time": "14.12 00:42",
+  "rubric": "regulation",
+  "form": "странная мелочь",
+  "layout": "от цифры",
+  "optics": [
+   "предел физики",
+   "лестница власти"
+  ],
+  "topic_key": "limit-zarubezhnogo-trafika-50gb",
+  "headline": "Лимит в пятьдесят гигабайтов подчинит операторов министерству",
+  "fly": "Канал на замке",
+  "subhead": "В ведомстве обещают, что большинство пользователей не заметят изменений. Но связистам придется выполнять новые условия лицензирования и пропускать внешние данные через системы фильтрации.",
+  "final": "",
+  "actor": "mintsyfry",
+  "main_title": "Власти обсуждают введение лимита в 50 Гб зарубежного трафика на мобильных сетях",
+  "sources": [
+   "https://www.kommersant.ru/doc/9183875",
+   "https://www.kommersant.ru/doc/9183870"
+  ],
+  "message_id": 432,
+  "slot": "2026-12-14 37 21 * * *"
  }
 ]
