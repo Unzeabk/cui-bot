@@ -1,47 +1,5 @@
 [
  {
-  "time_iso": "2026-12-06T13:58:07.352788+03:00",
-  "time": "06.12 13:58",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "business",
-  "headline": "Сделка профсоюзов с Mercedes лишь откладывает слом немецкой индустрии",
-  "fly": "Меньше денег, больше смен",
-  "final": "",
-  "main_title": "Mercedes rules out closing German factories after deal with unions",
-  "sources": [
-   "https://meduza.io/news/2026/12/06/mercedes-soglasilsya-ne-zakryvat-zavody-v-germanii-v-obmen-na-eto-sotrudniki-budut-rabotat-bolshe-bez-dopolnitelnoy-oplaty",
-   "https://www.ft.com/content/6ddd820f-3be2-463c-a0eb-6cd8c5ed07c9?syn-25a6b1a6=1",
-   "https://www.politico.eu/article/mercedes-rules-out-closing-german-factories-after-deal-with-unions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-  ],
-  "message_id": 355,
-  "slot": "2026-12-06 52 10 * * *"
- },
- {
-  "time_iso": "2026-12-06T17:11:12.382620+03:00",
-  "time": "06.12 17:11",
-  "rubric": "property",
-  "form": "вопрос",
-  "layout": "от развязки",
-  "optics": [
-   "лестница власти",
-   "предел физики"
-  ],
-  "topic_key": "rubens-eremitazh-interpole",
-  "headline": "Почему Интерпол охраняет Рубенса, который висит в Эрмитаже?",
-  "fly": "Вход с чёрного хода",
-  "subhead": "Суд закрепил за коллекционером полотно, за которым охотится немецкая прокуратура",
-  "final": "",
-  "actor": "sud",
-  "main_title": "Cуд в Москве признал за россиянином право собственности на картину Рубенса, которую разыскивал Интерпол",
-  "sources": [
-   "https://www.fontanka.ru/2026/12/06/76814434/"
-  ],
-  "message_id": 356,
-  "slot": "2026-12-06 7 14 * * *"
- },
- {
   "time_iso": "2026-12-06T19:44:25.686039+03:00",
   "time": "06.12 19:44",
   "rubric": "sanctions",
@@ -1750,5 +1708,29 @@
   ],
   "message_id": 429,
   "slot": "2026-12-13 37 9 * * *"
+ },
+ {
+  "time_iso": "2026-12-13T19:42:39.118560+03:00",
+  "time": "13.12 19:42",
+  "rubric": "settlements",
+  "form": "вопрос",
+  "layout": "от развязки",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "set-a7-10-mlrd-usdt",
+  "headline": "Как компания Илана Шора обшла санкции на миллиарды",
+  "fly": "Чемоданный перевод",
+  "subhead": "Машины в Москва-Сити не успевали пересчитывать наличные для закупки токенов",
+  "final": "",
+  "actor": "a7",
+  "main_title": "FT: Связанная с Кремлем криптосеть провела $10 млрд в обход санкций",
+  "sources": [
+   "https://www.dw.com/ru/ft-связанная-с-кремлем-криптосеть-провела-10-млрд-в-обход-санкций/a-80212812?maca=rus-rss-ru-all-1126-rdf",
+   "https://ru.themoscowtimes.com/2026/12/13/tenevaya-kriptoset-kremlya-otmyla-10-mlrd-cherez-usdt-kriptu-pokupali-na-birzhe-a814200"
+  ],
+  "message_id": 430,
+  "slot": "2026-12-13 37 16 * * *"
  }
 ]
