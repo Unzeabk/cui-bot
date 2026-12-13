@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-06T02:43:30.312337+03:00",
-  "time": "06.12 02:43",
-  "rubric": "usa",
-  "form": "странная мелочь",
-  "layout": "от цифры",
-  "optics": [
-   "метрика-оборотень",
-   "предел физики"
-  ],
-  "topic_key": "us-jobs-drop-november-2026",
-  "headline": "Безработица в США упала за счёт ушедших соискателей",
-  "fly": "С глаз долой",
-  "subhead": "ФРС готовится снова поднять ставку, хотя реальные зарплаты американцев уже падают.",
-  "final": "",
-  "actor": "bls",
-  "main_title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
-  "sources": [
-   "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
-   "https://www.bloomberg.com/news/articles/2026-12-05/world-economy-latest-us-employers-cut-jobs-unexpectedly-in-november"
-  ],
-  "message_id": 350,
-  "slot": "2026-12-06 37 23 * * *"
- },
- {
   "time_iso": "2026-12-06T05:17:38.714245+03:00",
   "time": "06.12 05:17",
   "rubric": "europe",
@@ -1747,5 +1723,31 @@
   ],
   "message_id": 424,
   "slot": "2026-12-13 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-13T05:13:04.280223+03:00",
+  "time": "13.12 05:13",
+  "rubric": "europe",
+  "form": "чему учит",
+  "layout": "от предмета",
+  "optics": [
+   "разумные по одному",
+   "предел физики"
+  ],
+  "topic_key": "belgii-byudzhetny-krizis-de-vever",
+  "headline": "Чему бельгийский бюджетный тупик учит европейские коалиции",
+  "fly": "Невыполнимое расписание",
+  "subhead": "Пока партии защищали обещания избирателям, инфляция раздула бюджетную дыру ещё на 3 млрд евро",
+  "final": "",
+  "actor": "bart de wever",
+  "main_title": "Belgian government collapses over budget crisis",
+  "sources": [
+   "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1",
+   "https://kz.kursiv.media/2026-12-12/nvbr-korol-belgii-otpravil-v-otstavku-pravitelstvo-de-vevera-iz-za-byudzhetnogo-krizisa/?utm_source=rss&utm_medium=rss&utm_campaign=nvbr-korol-belgii-otpravil-v-otstavku-pravitelstvo-de-vevera-iz-za-byudzhetnogo-krizisa",
+   "https://meduza.io/news/2026/12/12/premier-ministr-belgii-ushel-v-otstavku-pravitelstvo-strany-uzhe-neskolko-mesyatsev-ne-mozhet-prinyat-byudzhet",
+   "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+  ],
+  "message_id": 425,
+  "slot": "2026-12-13 7 2 * * *"
  }
 ]
