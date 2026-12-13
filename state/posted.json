@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-06T10:39:36.179098+03:00",
-  "time": "06.12 10:39",
-  "rubric": "postsoviet",
-  "form": "абсурд как явление",
-  "layout": "от предмета",
-  "optics": [
-   "спектакль",
-   "предел физики"
-  ],
-  "topic_key": "central-asia-electricity-spot-market-remit",
-  "headline": "Четыре страны создают биржу электричества на рвущихся советских проводах",
-  "fly": "По линии наименьшего сопротивления",
-  "subhead": "Тендер при поддержке Всемирного банка рассчитан на два года, но сети страдают от устаревшей инфраструктуры.",
-  "final": "",
-  "actor": "kazakhstan",
-  "main_title": "Central Asian states striving to improve electricity distribution network",
-  "sources": [
-   "https://eurasianet.org/central-asian-states-striving-to-improve-electricity-distribution-network",
-   "https://eurasianet.org/china-central-asia-transport-links-expanding-rapidly",
-   "https://thediplomat.com/2026/12/jai-ho-a-strategic-triad-is-finally-coming-together-in-the-indo-pacific/"
-  ],
-  "message_id": 353,
-  "slot": "2026-12-06 37 7 * * *"
- },
- {
   "time_iso": "2026-12-06T11:36:22.073980+03:00",
   "time": "06.12 11:36",
   "rubric": "analysis",
@@ -1750,5 +1725,29 @@
   ],
   "message_id": 427,
   "slot": "2026-12-13 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-13T11:34:15.644453+03:00",
+  "time": "13.12 11:34",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Лестница власти",
+   "Предел физики"
+  ],
+  "topic_key": "usa",
+  "headline": "Ставленник Трампа обрушил рынок акций собственного президента",
+  "fly": "Свой среди чужих",
+  "final": "",
+  "main_title": "«Они хотят, чтобы в нашей стране дела шли плохо?» // Дональд Трамп обвинил ФРС США в обрушении фондовых рынков — оценки СМИ",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2026-12-12/world-economy-latest-fed-raises-rates-signals-additional-tightening-in-2027",
+   "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+   "https://www.economist.com/united-states/2026/12/12/a-budget-brawl-exposed-deep-divides-among-republicans",
+   "https://novayagazeta.eu/articles/2026/12/13/kongress-i-tramp-soglasovali-vremennyi-biudzhet-ssha-i-predotvratili-shatdaun-news",
+   "https://www.kommersant.ru/doc/9168730"
+  ],
+  "message_id": 428,
+  "slot": "2026-12-13 22 8 * * *"
  }
 ]
