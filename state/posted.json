@@ -1,48 +1,5 @@
 [
  {
-  "time_iso": "2026-12-06T19:44:25.686039+03:00",
-  "time": "06.12 19:44",
-  "rubric": "sanctions",
-  "form": "неожиданная география",
-  "layout": "от предмета",
-  "optics": [
-   "спектакль",
-   "предел физики"
-  ],
-  "topic_key": "tranzit-litva-kaliningrad-koridory",
-  "headline": "Литва готовит спецмаршруты для калининградского автотранзита",
-  "fly": "Дорожная грамота",
-  "subhead": "Закрыть границу Вильнюсу мешает соглашение с ЕС, поэтому там вводят жесткий контроль на двух трассах.",
-  "final": "",
-  "actor": "mvd litva",
-  "main_title": "СМИ: в Литве разработали обязательные автомаршруты для транзита россиян в Калининградскую область",
-  "sources": [
-   "https://www.fontanka.ru/2026/12/06/76814600/",
-   "https://lenta.ru/news/2026/12/06/litva-podgotovila-obyazatelnye-marshruty-tranzita-rossiyan-v-kaliningradskuyu-oblast/",
-   "https://www.kommersant.ru/doc/9164748"
-  ],
-  "message_id": 357,
-  "slot": "2026-12-06 37 16 * * *"
- },
- {
-  "time_iso": "2026-12-06T20:55:56.473246+03:00",
-  "time": "06.12 20:55",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "economy",
-  "headline": "Лимиты на бензин стали новой нормой для заправок",
-  "fly": "Топливный голод",
-  "final": "",
-  "main_title": "«Татнефть» ограничила продажу бензина на заправках по всей России — и запретила набирать его в канистры",
-  "sources": [
-   "https://www.amic.ru/news/aleksandr-novak-rasskazal-o-neprostoy-situacii-na-toplivnom-rynke-598253",
-   "https://meduza.io/news/2026/12/06/tatneft-ogranichila-prodazhu-benzina-na-zapravkah-po-vsey-rossii-i-zapretila-nabirat-ego-v-kanistry"
-  ],
-  "message_id": 358,
-  "slot": "2026-12-06 52 17 * * *"
- },
- {
   "time_iso": "2026-12-06T22:11:29.909014+03:00",
   "time": "06.12 22:11",
   "rubric": "usa",
@@ -1732,5 +1689,30 @@
   ],
   "message_id": 430,
   "slot": "2026-12-13 37 16 * * *"
+ },
+ {
+  "time_iso": "2026-12-13T22:11:31.750459+03:00",
+  "time": "13.12 22:11",
+  "rubric": "postsoviet",
+  "form": "конец явления",
+  "layout": "от предмета",
+  "optics": [
+   "жертвенная бухгалтерия",
+   "лестница власти"
+  ],
+  "topic_key": "uzbekistan-otmena-ekostandartov-benzin",
+  "headline": "Ташкент свернул экологическую реформу ради наполнения заправок",
+  "fly": "Дым отечества",
+  "subhead": "В страну вернётся топливо с пятидесятикратным содержанием серы.",
+  "final": "",
+  "actor": "pravitelstvo uzbekistana",
+  "main_title": "Узбекистан ограничивает экспорт бензина и упрощает импорт",
+  "sources": [
+   "https://kun.uz/ru/news/2026/12/13/uzbekistan-ogranichivaet-eksport-benzina-i-uproshchaet-import-64621",
+   "https://www.gazeta.uz/ru/2026/12/13/benzin-import/",
+   "https://www.gazeta.uz/ru/2026/12/13/petrol-uzbekistan-export/"
+  ],
+  "message_id": 431,
+  "slot": "2026-12-13 7 19 * * *"
  }
 ]
