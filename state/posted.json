@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-06T05:17:38.714245+03:00",
-  "time": "06.12 05:17",
-  "rubric": "europe",
-  "form": "итог срока",
-  "layout": "от развязки",
-  "optics": [
-   "предел физики",
-   "жертвенная бухгалтерия"
-  ],
-  "topic_key": "deficit-budzheta-germanii-2027",
-  "headline": "Дефицит бюджета Германии впервые превысит двести миллиардов евро",
-  "fly": "Жизнь не по средствам",
-  "subhead": "К 2030 году четыре пятых федерального бюджета будут уходить на соцсферу, оборону и проценты по долгу.",
-  "final": "",
-  "actor": "german government",
-  "main_title": "IW: Дефицит госбюджета ФРГ в 2027 году впервые превысит 200 млрд евро",
-  "sources": [
-   "https://www.dw.com/ru/iw-дефицит-госбюджета-фрг-в-2027-году-впервые-превысит-200-млрд-евро/a-80150962?maca=rus-rss-ru-all-1126-rdf",
-   "https://t.me/banksta/106960",
-   "https://t.me/banksta/106959"
-  ],
-  "message_id": 351,
-  "slot": "2026-12-06 7 2 * * *"
- },
- {
   "time_iso": "2026-12-06T08:41:21.167569+03:00",
   "time": "06.12 08:41",
   "rubric": "sanctions",
@@ -1749,5 +1724,29 @@
   ],
   "message_id": 425,
   "slot": "2026-12-13 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-13T08:42:56.610335+03:00",
+  "time": "13.12 08:42",
+  "rubric": "world",
+  "form": "вопрос",
+  "layout": "от цифры",
+  "optics": [
+   "жертвенная бухгалтерия",
+   "лестница власти"
+  ],
+  "topic_key": "tankery-ormuz-ssha-iran",
+  "headline": "Зачем Вашингтон гонит под иранские ракеты больше танкеров?",
+  "fly": "Семь футов под огнём",
+  "subhead": "Минэнерго США рассчитывает сбить стоимость бензина за счет рисков частных судовладельцев.",
+  "final": "",
+  "actor": "bloomberg",
+  "main_title": "US Wants More Oil Tankers Through Strait Of Hormuz",
+  "sources": [
+   "https://gcaptain.com/us-wants-more-oil-tankers-through-strait-of-hormuz/",
+   "https://gcaptain.com/at-50-polar-star-heads-south-for-record-antarctic-mission-as-u-s-awaits-new-icebreakers/"
+  ],
+  "message_id": 426,
+  "slot": "2026-12-13 37 5 * * *"
  }
 ]
