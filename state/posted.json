@@ -1,27 +1,5 @@
 [
  {
-  "time_iso": "2026-12-06T11:36:22.073980+03:00",
-  "time": "06.12 11:36",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Предел физики",
-   "Жертвенная бухгалтерия"
-  ],
-  "topic_key": "newmarkets",
-  "headline": "Иран впервые за 47 лет останется без нефтяных денег",
-  "fly": "В темноте и в обиде",
-  "final": "",
-  "main_title": "ЦРУ: Иран впервые за 47 лет не получит доходов от продажи нефти",
-  "sources": [
-   "https://www.vedomosti.ru/business/news/2026/12/06/1418375-tsru-iran-vpervie",
-   "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-   "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says"
-  ],
-  "message_id": 354,
-  "slot": "2026-12-06 22 8 * * *"
- },
- {
   "time_iso": "2026-12-06T13:58:07.352788+03:00",
   "time": "06.12 13:58",
   "rubric": "position",
@@ -1749,5 +1727,28 @@
   ],
   "message_id": 428,
   "slot": "2026-12-13 22 8 * * *"
+ },
+ {
+  "time_iso": "2026-12-13T12:44:58.186239+03:00",
+  "time": "13.12 12:44",
+  "rubric": "usa",
+  "form": "невозможный факт",
+  "layout": "от цифры",
+  "optics": [
+   "теневой двойник",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "texas-taps-rainy-day-fund-gold",
+  "headline": "Техас начал копить собственное золото против доллара",
+  "fly": "Золотой стандарт на дому",
+  "subhead": "Слитки обеспечат независимую электронную систему расчетов.",
+  "final": "",
+  "actor": "texas comptroller",
+  "main_title": "Texas taps rainy-day fund for $500M gold buy",
+  "sources": [
+   "https://www.mining.com/texas-taps-rainy-day-fund-for-500m-gold-buy/"
+  ],
+  "message_id": 429,
+  "slot": "2026-12-13 37 9 * * *"
  }
 ]
