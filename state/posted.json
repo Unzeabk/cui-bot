@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-06T08:41:21.167569+03:00",
-  "time": "06.12 08:41",
-  "rubric": "sanctions",
-  "form": "сухой тренд",
-  "layout": "от цифры",
-  "optics": [
-   "теневой двойник",
-   "разумные по одному"
-  ],
-  "topic_key": "nvidia-postavki-posredniki-yle",
-  "headline": "Триста компаний наладили ввоз чипов Nvidia в Россию",
-  "fly": "С миру по чипу",
-  "subhead": "В цепочки параллельного импорта попали даже две компании из Финляндии.",
-  "final": "",
-  "actor": "nvidia",
-  "main_title": "Расследование Yle: Продукция Nvidia поставляется в РФ в обход санкций",
-  "sources": [
-   "https://www.dw.com/ru/расследование-yle-продукция-nvidia-поставляется-в-рф-в-обход-санкций/a-80151396?maca=rus-rss-ru-all-1126-rdf"
-  ],
-  "message_id": 352,
-  "slot": "2026-12-06 37 5 * * *"
- },
- {
   "time_iso": "2026-12-06T10:39:36.179098+03:00",
   "time": "06.12 10:39",
   "rubric": "postsoviet",
@@ -1748,5 +1725,30 @@
   ],
   "message_id": 426,
   "slot": "2026-12-13 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-13T10:42:51.153032+03:00",
+  "time": "13.12 10:42",
+  "rubric": "regions",
+  "form": "неожиданная география",
+  "layout": "от предмета",
+  "optics": [
+   "предел физики",
+   "лестница власти"
+  ],
+  "topic_key": "udary-po-okb-planeta-novgorod",
+  "headline": "Выпуск российских ракет упёрся в новгородский завод",
+  "fly": "Тонкая пайка",
+  "subhead": "Украина бьёт по производителям компонентов, рассчитывая затормозить финальную сборку оружия.",
+  "final": "",
+  "actor": "vsu",
+  "main_title": "Война в Украине: 27 погибших в Запорожской области; ВСУ заявили об ударе по оборонному заводу в Великом Новгороде",
+  "sources": [
+   "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
+   "https://thebell.io/27-chelovek-pogibli-v-rezultate-rossiyskogo-udara-po-zaporozhyu",
+   "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
+  ],
+  "message_id": 427,
+  "slot": "2026-12-13 37 7 * * *"
  }
 ]
