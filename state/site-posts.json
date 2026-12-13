@@ -1,5 +1,67 @@
 [
  {
+  "kind": "note",
+  "time_iso": "2026-12-13T12:44:56.940434+03:00",
+  "rubric": "usa",
+  "fly": "Золотой стандарт на дому",
+  "headline": "Техас начал копить собственное золото против доллара",
+  "subhead": "Слитки обеспечат независимую электронную систему расчетов.",
+  "paragraphs": [
+   "Техас потратил почти [500 млн долларов](https://www.mining.com/texas-taps-rainy-day-fund-for-500m-gold-buy/) из фонда экономической стабилизации на покупку физического золота. В хранилище близ Остина доставили 334 стандартных слитка высшей пробы. Это первая прямая закупка слитков штатом за всю его современную историю.",
+   "Сделка пришлась на неудачный для инвесторов сезон. Золото в американской валюте подешевело за год на 16%. Однако казначей штата объясняет вложения необходимостью защиты от обесценения доллара.",
+   "Покупка составляет менее двух процентов от стабилизационного фонда штата. Остин рассчитывает на снижение издержек по сравнению с биржевыми фондами: собственное хранилище позволяет властям владеть металлом напрямую.",
+   "Федеральный резерв поднял базовую ставку до 4,25%, но Техас преследует иную цель. Закон позволяет властям запустить собственную электронную систему расчетов с золотым покрытием. Платежные нормы вступают в силу первого мая."
+  ],
+  "final": "",
+  "topic_key": "texas-taps-rainy-day-fund-gold",
+  "message_id": 429,
+  "cover": "cover-20261213-1244.jpg",
+  "telegraph": "",
+  "place": {
+   "name": "Остин",
+   "lat": 30.27,
+   "lon": -97.74,
+   "scale": "region"
+  },
+  "seo_title": "Техас купил золото на 500 млн долларов для защиты от инфляции",
+  "seo_description": "Техас впервые купил физическое золото на 500 млн долларов из стабилизационного фонда для создания независимой электронной системы расчетов.",
+  "entities": [
+   {
+    "name": "Техас",
+    "type": "place"
+   },
+   {
+    "name": "Остин",
+    "type": "place"
+   },
+   {
+    "name": "Федеральный резерв",
+    "type": "org"
+   },
+   {
+    "name": "золото",
+    "type": "instrument"
+   },
+   {
+    "name": "доллар",
+    "type": "instrument"
+   }
+  ],
+  "visuals": {
+   "blocks": [],
+   "place": {
+    "name": "ОСТИН",
+    "lat": 30.2672,
+    "lon": -97.7431,
+    "scale": "city",
+    "region": "Техас, США",
+    "title": "Остин"
+   },
+   "v": 11,
+   "r": 6
+  }
+ },
+ {
   "kind": "analysis",
   "time_iso": "2026-12-13T11:34:14.722226+03:00",
   "rubric": "",
@@ -185,7 +247,110 @@
     "Yet cheaper commodities do not resolve the structural challenge facing the central bank. Falling oil prices merely mask persistent price rises in services and food, where earlier logistical disruptions have become entrenched. At the same time, fiscal appropriations for warships and defence AI programmes continue to pump public liquidity into the economy, intensifying competition for scarce capacity. With supercore inflation at peak levels, any premature rate cut would inevitably unleash another burst of inflation.",
     "Mr Trump's attempt to bend macroeconomic reality by appointing loyalists has run up against the laws of institutional physics. Once in the Fed chair, Mr Warsh answered to the mandate of protecting the currency's purchasing power. Defending Wall Street records and the borrowing appetites of tech giants gave way to the risk of eroding ordinary wages. The president’s appointee chose to lock down the financial system with tighter policy. Installed at the central bank, he has set about saving the dollar, leaving campaign promises and stock charts outside his door."
    ],
-   "model": "gemini-3.8-flash"
+   "model": "gemini-3.8-flash",
+   "visuals": {
+    "blocks": [
+     {
+      "value": "4–4.25%",
+      "pct": 4.25,
+      "caption": "annualised Fed benchmark interest rate",
+      "type": "share",
+      "para": 0,
+      "source": "Fed"
+     },
+     {
+      "title": "Sides of the monetary standoff",
+      "wins": [
+       {
+        "name": "Federal Reserve Board of Governors",
+        "why": "defends the dollar's purchasing power"
+       }
+      ],
+      "pays": [
+       {
+        "name": "Stockmarket",
+        "why": "loses market capitalisation due to dear borrowing costs"
+       },
+       {
+        "name": "Employees",
+        "why": "face price rises outpacing wages"
+       }
+      ],
+      "type": "players",
+      "para": 6,
+      "source": ""
+     },
+     {
+      "type": "chart",
+      "kind": "line",
+      "para": 14,
+      "title": "Central bank's policy rate over the year",
+      "unit": "% per annum, at month-end",
+      "points": [
+       [
+        "Jan",
+        16.0
+       ],
+       [
+        "Feb",
+        15.5
+       ],
+       [
+        "Mar",
+        15.0
+       ],
+       [
+        "Apr",
+        14.5
+       ],
+       [
+        "May",
+        14.5
+       ],
+       [
+        "Jun",
+        14.25
+       ],
+       [
+        "Jul",
+        14.0
+       ],
+       [
+        "Aug",
+        14.0
+       ],
+       [
+        "Sep",
+        14.0
+       ],
+       [
+        "Oct",
+        14.0
+       ],
+       [
+        "Nov",
+        14.0
+       ],
+       [
+        "Dec",
+        14.0
+       ]
+      ],
+      "highlight": 11,
+      "source": "Bank of Russia",
+      "context": true
+     }
+    ],
+    "place": {
+     "name": "ВАШИНГТОН",
+     "lat": 38.8951,
+     "lon": -77.0364,
+     "scale": "country",
+     "region": "District of Columbia, America",
+     "title": "Washington"
+    }
+   },
+   "vis_key": "[[{\"caption\": \"годовых составила базовая учетная ставка ФРС\", \"para\": 0, \"pct\": 4.25, \"source\": \"ФРС\", \"type\": \"share\", \"value\": \"4–4,25%\"}, {\"para\": 6, \"pays\": [{\"name\": \"Фондовый рынок\", \"why\": \"теряет капитализацию из-за дорогих кредитов\"}, {\"name\": \"Наемные работники\", \"why\": \"сталкиваются с ростом цен, опережающим зарплаты\"}], \"source\": \"\", \"title\": \"Стороны монетарного противостояния\", \"type\": \"players\", \"wins\": [{\"name\": \"Совет управляющих ФРС\", \"why\": \"защищает покупательную способность доллара\"}]}, {\"context\": true, \"highlight\": 11, \"kind\": \"line\", \"para\": 14, \"points\": [[\"янв\", 16.0], [\"фев\", 15.5], [\"мар\", 15.0], [\"апр\", 14.5], [\"май\", 14.5], [\"июн\", 14.25], [\"июл\", 14.0], [\"авг\", 14.0], [\"сен\", 14.0], [\"окт\", 14.0], [\"ноя\", 14.0], [\"дек\", 14.0]], \"source\": \"Банк России\", \"title\": \"Ключевая ставка ЦБ за год\", \"type\": \"chart\", \"unit\": \"% годовых, на конец месяца\"}], {\"lat\": 38.8951, \"lon\": -77.0364, \"name\": \"ВАШИНГТОН\", \"region\": \"Округ Колумбия, США\", \"scale\": \"country\", \"title\": \"Вашингтон\"}]"
   }
  },
  {
@@ -21736,8 +21901,8 @@
     },
     {
      "name": "НИЖНИЙ НОВГОРОД",
-     "lat": 56.3269,
-     "lon": 44.0059,
+     "lat": 56.2965,
+     "lon": 43.9361,
      "scale": "country"
     },
     {
