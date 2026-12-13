@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-07T00:40:57.395810+03:00",
-  "time": "07.12 00:40",
-  "rubric": "newmarkets",
-  "form": "невозможный факт",
-  "layout": "от предмета",
-  "optics": [
-   "теневой двойник",
-   "обменник"
-  ],
-  "topic_key": "turkey-israel-oil-trade",
-  "headline": "Турецкая нефть для Израиля идет через средиземноморский Джейхан",
-  "fly": "Конец связи",
-  "subhead": "Анкара отрицает любую торговлю, но азербайджанские танкеры продолжают отгрузку топлива",
-  "final": "",
-  "actor": "erdogan admin",
-  "main_title": "Turkey claims reports of growing trade with Israel “entirely false” disinformation",
-  "sources": [
-   "https://www.intellinews.com/turkey-claims-reports-of-growing-trade-with-israel-entirely-false-disinformation/"
-  ],
-  "message_id": 360,
-  "slot": "2026-12-07 37 21 * * *"
- },
- {
   "time_iso": "2026-12-07T02:40:40.439963+03:00",
   "time": "07.12 02:40",
   "rubric": "defense",
@@ -1712,5 +1689,31 @@
   ],
   "message_id": 432,
   "slot": "2026-12-14 37 21 * * *"
+ },
+ {
+  "time_iso": "2026-12-14T02:40:12.307685+03:00",
+  "time": "14.12 02:40",
+  "rubric": "finance",
+  "form": "сухой тренд",
+  "layout": "от предмета",
+  "optics": [
+   "метрика-оборотень",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "vlozheniya-v-bumagi-obognali-depozity",
+  "headline": "Вложения в ценные бумаги впервые обогнали прирост вкладов",
+  "fly": "Охота за купоном",
+  "subhead": "Четыре пятых биржевого притока составила покупка чужих долгов.",
+  "final": "",
+  "actor": "mosbirzha",
+  "main_title": "❗️🇷🇺#акции #облигации #депозиты #россия",
+  "sources": [
+   "https://t.me/markettwits/397021",
+   "https://www.interfax.ru/business/1135346",
+   "https://t.me/markettwits/397020",
+   "https://t.me/markettwits/397018"
+  ],
+  "message_id": 433,
+  "slot": "2026-12-14 37 23 * * *"
  }
 ]
