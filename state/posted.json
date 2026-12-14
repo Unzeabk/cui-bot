@@ -1,51 +1,5 @@
 [
  {
-  "time_iso": "2026-12-07T12:39:18.319216+03:00",
-  "time": "07.12 12:39",
-  "rubric": "property",
-  "form": "вопрос",
-  "layout": "от цифры",
-  "optics": [
-   "жертвенная бухгалтерия",
-   "спектакль"
-  ],
-  "topic_key": "prodazha-doli-sovkomflota",
-  "headline": "Зачем казна отдаёт долю в главном танкерном флоте?",
-  "fly": "Семь футов под контролем",
-  "subhead": "Сделка сохранит за государством 75% плюс одну акцию, отдавая инвесторам лишь право на дивиденды.",
-  "final": "",
-  "actor": "rosimushchestvo",
-  "main_title": "Организатором продажи доли «Совкомфлота» выбран «ВТБ капитал трейдинг»",
-  "sources": [
-   "https://www.kommersant.ru/doc/9165139",
-   "https://t.me/markettwits/396187",
-   "https://t.me/markettwits/396183"
-  ],
-  "message_id": 365,
-  "slot": "2026-12-07 37 9 * * *"
- },
- {
-  "time_iso": "2026-12-07T15:46:41.877363+03:00",
-  "time": "07.12 15:46",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Жертвенная бухгалтерия",
-   "Разумные по одному"
-  ],
-  "topic_key": "business",
-  "headline": "Крупнейшие банки спасают «Самолет» за счёт акционеров",
-  "fly": "Мягкая посадка",
-  "final": "",
-  "main_title": "Акции «Самолета» упали более чем на 12% на планах санации",
-  "sources": [
-   "https://www.kommersant.ru/doc/9165291",
-   "https://www.rbc.ru/quote/07/12/2026/6b169b3a14226b0ea335b8ce"
-  ],
-  "message_id": 366,
-  "slot": "2026-12-07 22 12 * * *"
- },
- {
   "time_iso": "2026-12-07T17:11:10.570309+03:00",
   "time": "07.12 17:11",
   "rubric": "tech",
@@ -1715,5 +1669,30 @@
   ],
   "message_id": 437,
   "slot": "2026-12-14 22 8 * * *"
+ },
+ {
+  "time_iso": "2026-12-14T17:16:29.276339+03:00",
+  "time": "14.12 17:16",
+  "rubric": "china",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "лестница власти",
+   "предел физики"
+  ],
+  "topic_key": "japan-defense-budget-413bn",
+  "headline": "Япония планирует пятилетний оборонный бюджет в 66,3 триллиона иен",
+  "fly": "Восток дело тонкое",
+  "subhead": "Расходы на безопасность вырастут с 43 триллионов в текущем цикле",
+  "final": "",
+  "actor": "nikkei asia",
+  "main_title": "Japan ramps 5-year defense budget to $413bn under dual US, China pressure",
+  "sources": [
+   "https://asia.nikkei.com/politics/defense/japan-ramps-5-year-defense-budget-to-413bn-under-dual-us-china-pressure",
+   "https://en.mercopress.com/2026/12/14/trump-hosts-g20-at-his-doral-club-with-xi-meeting-in-focus?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "https://www.themoscowtimes.com/2026/12/14/fm-lavrov-arrives-in-miami-for-g20-summit-a812516"
+  ],
+  "message_id": 438,
+  "slot": "2026-12-14 7 14 * * *"
  }
 ]
