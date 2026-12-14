@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-07T17:11:10.570309+03:00",
-  "time": "07.12 17:11",
-  "rubric": "tech",
-  "form": "сухой тренд",
-  "layout": "от развязки",
-  "optics": [
-   "предел физики",
-   "теневой двойник"
-  ],
-  "topic_key": "lg-energy-solution-cyberattack-2026",
-  "headline": "Крупнейший производитель батарей остановил заводы из-за атаки на облако",
-  "fly": "Код от выключателя",
-  "subhead": "Киберпреступники добрались до систем LG Energy Solution через общую IT-инфраструктуру",
-  "final": "",
-  "actor": "lg energy solution",
-  "main_title": "Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide",
-  "sources": [
-   "https://oilprice.com/Latest-Energy-News/World-News/Cyberattack-Forces-LG-Energy-Solution-to-Halt-Battery-Production-Worldwide.html",
-   "https://therecord.media/lg-energy-cyberattack-factories"
-  ],
-  "message_id": 367,
-  "slot": "2026-12-07 7 14 * * *"
- },
- {
   "time_iso": "2026-12-07T20:58:12.639287+03:00",
   "time": "07.12 20:58",
   "rubric": "position",
@@ -1694,5 +1670,31 @@
   ],
   "message_id": 438,
   "slot": "2026-12-14 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-14T19:58:23.257280+03:00",
+  "time": "14.12 19:58",
+  "rubric": "world",
+  "form": "вопрос",
+  "layout": "от цифры",
+  "optics": [
+   "предел физики",
+   "обменник"
+  ],
+  "topic_key": "iea-oil-surplus-2027-stocks",
+  "headline": "Почему избыток нефти не обрушит цены в 2027 году?",
+  "fly": "Запасной выход",
+  "subhead": "МЭА ожидает, что весь профицит уйдет на восстановление истощенных хранилищ",
+  "final": "",
+  "actor": "serica energy",
+  "main_title": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
+  "sources": [
+   "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
+   "https://oilprice.com/Energy/Crude-Oil/OECD-Oil-Stocks-Keep-Draining-as-US-Emergency-Reserve-Falls.html",
+   "https://gcaptain.com/bp-ends-six-decades-in-uk-north-sea-with-3-6-billion-sale/",
+   "https://www.kommersant.ru/doc/9183829"
+  ],
+  "message_id": 439,
+  "slot": "2026-12-14 37 16 * * *"
  }
 ]
