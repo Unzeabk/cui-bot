@@ -1,24 +1,5 @@
 [
  {
-  "time_iso": "2026-12-07T20:58:12.639287+03:00",
-  "time": "07.12 20:58",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "tech",
-  "headline": "Государство не должно забирать мощности дата-центров без оплаты",
-  "fly": "За чужой счет",
-  "final": "",
-  "main_title": "Путин разрешил вводить временное управление в дата-центрах, которые не отдадут 10% своих мощностей для ресурсов из «белых списков»",
-  "sources": [
-   "https://t.me/banksta/107074",
-   "https://ru.themoscowtimes.com/2026/12/07/vlasti-budut-nacionalizirovat-cody-za-otkaz-vypolnyat-prikazy-putina-a813798",
-   "https://meduza.io/news/2026/12/07/putin-razreshil-vvodit-vremennoe-upravlenie-v-data-tsentrah-kotorye-ne-otdadut-10-svoih-moschnostey-dlya-resursov-iz-belyh-spiskov"
-  ],
-  "message_id": 368,
-  "slot": "2026-12-07 52 17 * * *"
- },
- {
   "time_iso": "2026-12-07T22:10:22.636875+03:00",
   "time": "07.12 22:10",
   "rubric": "economy",
@@ -1713,5 +1694,30 @@
   ],
   "message_id": 440,
   "slot": "2026-12-14 52 17 * * *"
+ },
+ {
+  "time_iso": "2026-12-14T22:12:20.174276+03:00",
+  "time": "14.12 22:12",
+  "rubric": "settlements",
+  "form": "абсурд как явление",
+  "layout": "от предмета",
+  "optics": [
+   "обратный эффект",
+   "теневой двойник"
+  ],
+  "topic_key": "nds-na-usdt-nalogi-obmenniki",
+  "headline": "Мосбиржа встретила торги цифровым долларом налогом на добавленную стоимость",
+  "fly": "Двадцать два несчастья",
+  "subhead": "Минфин спешно обнуляет сбор, без которого биржевые расчеты не полетят. Но сборщиками налогов сделают уличные обменники.",
+  "final": "",
+  "actor": "minfin",
+  "main_title": "Минфин предложил освободить USDT от НДС и сделать криптообменники налоговыми агентами",
+  "sources": [
+   "https://frankmedia.ru/321447",
+   "https://t.me/markettwits/397174",
+   "https://www.interfax.ru/business/1135592"
+  ],
+  "message_id": 441,
+  "slot": "2026-12-14 7 19 * * *"
  }
 ]
