@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-07T10:39:41.823151+03:00",
-  "time": "07.12 10:39",
-  "rubric": "abroad",
-  "form": "абсурд как явление",
-  "layout": "от развязки",
-  "optics": [
-   "теневой двойник",
-   "лестница власти"
-  ],
-  "topic_key": "usdt-record-wallet-freezes-2026",
-  "headline": "Самый популярный цифровой доллар научился забирать деньги",
-  "fly": "Замок на кошельке",
-  "subhead": "Tether блокирует кошельки по запросам силовиков, а российские законы от этого не защищают",
-  "final": "",
-  "actor": "tether",
-  "main_title": "Объем замороженных активов в USDT достиг рекордных $2,36 млрд",
-  "sources": [
-   "https://frankmedia.ru/319837"
-  ],
-  "message_id": 364,
-  "slot": "2026-12-07 37 7 * * *"
- },
- {
   "time_iso": "2026-12-07T12:39:18.319216+03:00",
   "time": "07.12 12:39",
   "rubric": "property",
@@ -1692,5 +1669,30 @@
   ],
   "message_id": 435,
   "slot": "2026-12-14 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-14T10:54:04.864203+03:00",
+  "time": "14.12 10:54",
+  "rubric": "indicators",
+  "form": "показатели",
+  "optics": [],
+  "topic_key": "pokazateli-2026-50",
+  "headline": "Цифра недели — Доходы бюджета",
+  "fly": "",
+  "final": "",
+  "main_title": "",
+  "sources": [
+   "https://news.am/ru/news/1081140",
+   "https://www.cbr.ru/currency_base/daily/",
+   "https://www.cbr.ru/hd_base/KeyRate/",
+   "https://www.cbr.ru/hd_base/metall/metall_base_new/",
+   "https://www.finmarket.ru/main/article/6769477",
+   "https://www.kommersant.ru/doc/9183814",
+   "https://www.rbc.ru/rbcfreenews/6b0efca23266fe99d09fe061",
+   "https://www.vedomosti.ru/business/articles/2026/12/14/1420456-predelnii-razmer-poshlini-na-vivoz-masla",
+   "https://www.vedomosti.ru/economics/articles/2026/12/14/1420436-dohodi-byudzheta-virosli"
+  ],
+  "message_id": 436,
+  "slot": "2026-12-14 52 7 * * 1"
  }
 ]
