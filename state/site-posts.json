@@ -60,7 +60,68 @@
     "type": "topic"
    }
   ],
-  "visuals": {},
+  "visuals": {
+   "blocks": [
+    {
+     "title": "Хроника давления на цифровые платформы",
+     "items": [
+      {
+       "date": "2024 год",
+       "text": "начало перебоев в работе YouTube в России"
+      },
+      {
+       "date": "осень 2025 года",
+       "text": "ограничение функций Telegram регуляторами"
+      },
+      {
+       "date": "10 февраля 2026",
+       "text": "исключение youtube.com из системы DNS"
+      },
+      {
+       "date": "март 2026 года",
+       "text": "объявление о полной блокировке мессенджера"
+      },
+      {
+       "date": "25 марта 2026",
+       "text": "соглашение ФАС об отсрочке до конца года"
+      }
+     ],
+     "type": "timeline",
+     "para": 4,
+     "source": ""
+    },
+    {
+     "title": "Удар по посредникам рынка",
+     "wins": [
+      {
+       "name": "Неформальный серый сегмент",
+       "why": "перехватывает бюджетирование рекламных интеграций"
+      }
+     ],
+     "pays": [
+      {
+       "name": "Коммуникационные агентства",
+       "why": "теряют официальный оборот и клиентские бюджеты"
+      },
+      {
+       "name": "Белый корпоративный сектор",
+       "why": "рискует получить полумиллионные штрафы за посты"
+      }
+     ],
+     "type": "players",
+     "para": 9,
+     "source": ""
+    },
+    {
+     "quote": "Одобренные государством сервисы, включая «национальный мессенджер» Max, оказались полностью несопоставимы с Telegram и YouTube по всем показателям",
+     "type": "pull",
+     "para": 11,
+     "source": ""
+    }
+   ],
+   "v": 11,
+   "r": 6
+  },
   "en": {
    "title": "How the Federal Antimonopoly Service cuts Russian business off from YouTube and Telegram",
    "subtitle": "The transition period lasted nine months. No alternative platforms emerged during that time.",
@@ -84,7 +145,69 @@
     "This decision will finally fix the division of the domestic media market into a strictly regulated corporate contour and an informal grey segment. Private business and small entrepreneurs will continue to buy integrations from channel owners, factoring the maximum fine for individuals of 2,500 rubles or for managers of 20,000 rubles into the standard marketing risk estimate. The targeted audit of contract dates and publication moments promised by the antimonopoly service will create a significant burden on regulatory authorities, forcing customers to split transactions and route settlements through foreign agents.",
     "The two-year confrontation between regulators and digital services has gone full circle. Excluding the domain from the national domain name system, function throttling, and technical blocks did not make the audience leave familiar platforms. Failing to destroy network routes through technological bans, the authorities shifted pressure to the legal turnover of funds via Article 14.3 of the Administrative Code. When administrative sanctions become the main instrument for managing the advertising market, financial losses fall on Russian companies, bypassing foreign platform owners."
    ],
-   "model": "gemini-3.5-flash-lite"
+   "model": "gemini-3.5-flash-lite",
+   "visuals": {
+    "blocks": [
+     {
+      "title": "Chronicle of pressure on digital platforms",
+      "items": [
+       {
+        "date": "2024",
+        "text": "outages begin on YouTube in Russia"
+       },
+       {
+        "date": "autumn 2025",
+        "text": "Telegram features restricted by regulators"
+       },
+       {
+        "date": "February 10th 2026",
+        "text": "youtube.com removed from the DNS system"
+       },
+       {
+        "date": "March 2026",
+        "text": "announcement of a total ban on the messenger"
+       },
+       {
+        "date": "March 25th 2026",
+        "text": "FAS agreement on a delay until the end of the year"
+       }
+      ],
+      "type": "timeline",
+      "para": 4,
+      "source": ""
+     },
+     {
+      "title": "Blow to market intermediaries",
+      "wins": [
+       {
+        "name": "Informal grey market",
+        "why": "intercepts budgets for advertising integrations"
+       }
+      ],
+      "pays": [
+       {
+        "name": "Communications agencies",
+        "why": "lose official turnover and client budgets"
+       },
+       {
+        "name": "Legitimate corporate sector",
+        "why": "runs the risk of half-million-rouble fines for posts"
+       }
+      ],
+      "type": "players",
+      "para": 9,
+      "source": ""
+     },
+     {
+      "quote": "State-approved services, including the \"national messenger\" Max, proved entirely incomparable to Telegram and YouTube across all metrics",
+      "type": "pull",
+      "para": 11,
+      "source": ""
+     }
+    ],
+    "place": null
+   },
+   "vis_key": "[[{\"items\": [{\"date\": \"2024 год\", \"text\": \"начало перебоев в работе YouTube в России\"}, {\"date\": \"осень 2025 года\", \"text\": \"ограничение функций Telegram регуляторами\"}, {\"date\": \"10 февраля 2026\", \"text\": \"исключение youtube.com из системы DNS\"}, {\"date\": \"март 2026 года\", \"text\": \"объявление о полной блокировке мессенджера\"}, {\"date\": \"25 марта 2026\", \"text\": \"соглашение ФАС об отсрочке до конца года\"}], \"para\": 4, \"source\": \"\", \"title\": \"Хроника давления на цифровые платформы\", \"type\": \"timeline\"}, {\"para\": 9, \"pays\": [{\"name\": \"Коммуникационные агентства\", \"why\": \"теряют официальный оборот и клиентские бюджеты\"}, {\"name\": \"Белый корпоративный сектор\", \"why\": \"рискует получить полумиллионные штрафы за посты\"}], \"source\": \"\", \"title\": \"Удар по посредникам рынка\", \"type\": \"players\", \"wins\": [{\"name\": \"Неформальный серый сегмент\", \"why\": \"перехватывает бюджетирование рекламных интеграций\"}]}, {\"para\": 11, \"quote\": \"Одобренные государством сервисы, включая «национальный мессенджер» Max, оказались полностью несопоставимы с Telegram и YouTube по всем показателям\", \"source\": \"\", \"type\": \"pull\"}], null]"
   }
  },
  {
@@ -22347,9 +22470,9 @@
    "blocks": [],
    "places": [
     {
-     "name": "GEORGE TOWN",
-     "lat": 19.3,
-     "lon": -81.38,
+     "name": "НАССАУ",
+     "lat": 25.048,
+     "lon": -77.3554,
      "scale": "country"
     },
     {
