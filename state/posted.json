@@ -1694,5 +1694,26 @@
   ],
   "message_id": 436,
   "slot": "2026-12-14 52 7 * * 1"
+ },
+ {
+  "time_iso": "2026-12-14T11:37:57.074531+03:00",
+  "time": "14.12 11:37",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Обратный эффект",
+   "Теневой двойник"
+  ],
+  "topic_key": "regulation",
+  "headline": "ФАС отрезает российский бизнес от аудитории YouTube и Telegram",
+  "fly": "Рекламная пауза",
+  "final": "",
+  "main_title": "В России с нового года запретят любую рекламу в YouTube и Telegram",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/14/v-rossii-s-novogo-goda-zapretyat-lyubuyu-reklamu-v-youtube-i-telegram-a814228",
+   "https://t.me/banksta/107533"
+  ],
+  "message_id": 437,
+  "slot": "2026-12-14 22 8 * * *"
  }
 ]
