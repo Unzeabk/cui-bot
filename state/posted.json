@@ -1,53 +1,5 @@
 [
  {
-  "time_iso": "2026-12-07T02:40:40.439963+03:00",
-  "time": "07.12 02:40",
-  "rubric": "defense",
-  "form": "итог срока",
-  "layout": "от цифры",
-  "optics": [
-   "метрика-оборотень",
-   "предел физики"
-  ],
-  "topic_key": "rosteh-sipri-top-3-arms-producers",
-  "headline": "«Ростех» впервые вошел в тройку крупнейших оружейников мира",
-  "fly": "Счет на табло",
-  "subhead": "В экспертном институте SIPRI предупреждают: сохранять позиции госкорпорация сможет лишь до тех пор, пока казна покрывает растущие издержки.",
-  "final": "",
-  "actor": "rostec",
-  "main_title": "«Ростех» впервые вошел в тройку лидирующих военно-промышленных корпораций мира",
-  "sources": [
-   "https://www.vedomosti.ru/business/articles/2026/12/07/1418460-rosteh-voshel-v-troiku-korporatsii-mira",
-   "https://www.dw.com/ru/sipri-доходы-компаний-впк-по-всему-миру-бьют-рекорды-на-фоне-войн/a-80129211?maca=rus-rss-ru-all-1126-rdf"
-  ],
-  "message_id": 361,
-  "slot": "2026-12-07 37 23 * * *"
- },
- {
-  "time_iso": "2026-12-07T05:09:23.801795+03:00",
-  "time": "07.12 05:09",
-  "rubric": "labour",
-  "form": "конец явления",
-  "layout": "от развязки",
-  "optics": [
-   "обратный эффект",
-   "лестница власти"
-  ],
-  "topic_key": "spetsrezhim-platformennye-zanyatye",
-  "headline": "Для платформенных занятых готовят отдельный налоговый режим",
-  "fly": "Конец тихой гавани",
-  "subhead": "Минфин и Минэкономразвития обсуждают механизм пенсионных и страховых взносов для работающих через цифровые сервисы.",
-  "final": "",
-  "actor": "minfin",
-  "main_title": "Минфин и Минэкономразвития обсуждают спецрежим для платформенных занятых",
-  "sources": [
-   "https://www.kommersant.ru/doc/9164844",
-   "https://www.vedomosti.ru/economics/articles/2026/12/07/1418433-spetsialnii-nalogovii-rezhim-dlya-platformennih-zanyatih"
-  ],
-  "message_id": 362,
-  "slot": "2026-12-07 7 2 * * *"
- },
- {
   "time_iso": "2026-12-07T08:43:42.179483+03:00",
   "time": "07.12 08:43",
   "rubric": "china",
@@ -1715,5 +1667,30 @@
   ],
   "message_id": 433,
   "slot": "2026-12-14 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-14T08:41:29.293735+03:00",
+  "time": "14.12 08:41",
+  "rubric": "postsoviet",
+  "form": "вопрос",
+  "layout": "от развязки",
+  "optics": [
+   "спектакль",
+   "предел физики"
+  ],
+  "topic_key": "central-asia-s7-plus-corridor",
+  "headline": "Зачем среднеазиатские дипломаты поддержали невозможный американский маршрут?",
+  "fly": "Шёлковый тупик",
+  "subhead": "Проект обещает прямую дорогу к рынкам Запада. В реальности путь к морю лежит через линию фронта.",
+  "final": "",
+  "actor": "eurasianet",
+  "main_title": "Central Asian states express enthusiasm for connectivity initiative",
+  "sources": [
+   "https://eurasianet.org/central-asian-states-express-enthusiasm-for-connectivity-initiative",
+   "https://eurasianet.org/turkmenistans-expanding-freight-transport-towards-iran-and-opportunities-for-uzbekistan",
+   "https://eurasianet.org/nanjing-initiative-creates-framework-for-deeper-china-central-asia-cooperation"
+  ],
+  "message_id": 434,
+  "slot": "2026-12-14 37 5 * * *"
  }
 ]
