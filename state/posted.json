@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-07T08:43:42.179483+03:00",
-  "time": "07.12 08:43",
-  "rubric": "china",
-  "form": "сухой тренд",
-  "layout": "от предмета",
-  "optics": [
-   "обменник",
-   "предел физики"
-  ],
-  "topic_key": "russia-china-second-gas-route",
-  "headline": "Газпром готовится запустить второй газопровод в Китай",
-  "fly": "Восточный вектор",
-  "subhead": "Поставки вырастут до пятидесяти шести миллиардов кубометров",
-  "final": "",
-  "actor": "gazprom",
-  "main_title": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
-  "sources": [
-   "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html",
-   "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html"
-  ],
-  "message_id": 363,
-  "slot": "2026-12-07 37 5 * * *"
- },
- {
   "time_iso": "2026-12-07T10:39:41.823151+03:00",
   "time": "07.12 10:39",
   "rubric": "abroad",
@@ -1692,5 +1668,29 @@
   ],
   "message_id": 434,
   "slot": "2026-12-14 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-14T10:39:26.585535+03:00",
+  "time": "14.12 10:39",
+  "rubric": "europe",
+  "form": "конец явления",
+  "layout": "от предмета",
+  "optics": [
+   "предел физики",
+   "жертвенная бухгалтерия"
+  ],
+  "topic_key": "bp-exit-north-sea-serica",
+  "headline": "BP завершила шестидесятилетнюю эру добычи в Северном море",
+  "fly": "Сухими из воды",
+  "subhead": "Остаточную выработку забирает игрок второго эшелона, пока Лондон сворачивает новые лицензии.",
+  "final": "",
+  "actor": "bp",
+  "main_title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+  "sources": [
+   "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+   "https://www.ft.com/content/92d091a1-c303-4506-a122-774a6aeb3b4c?syn-25a6b1a6=1"
+  ],
+  "message_id": 435,
+  "slot": "2026-12-14 37 7 * * *"
  }
 ]
