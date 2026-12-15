@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-12-08T17:14:52.011464+03:00",
-  "time": "08.12 17:14",
-  "rubric": "defense",
-  "form": "сухой тренд",
-  "layout": "от предмета",
-  "optics": [
-   "обменник",
-   "предел физики"
-  ],
-  "topic_key": "gosduma-spisanie-dolgov-kontrakt",
-  "headline": "Новый закон позволяет контрактникам списывать миллионные долги",
-  "fly": "За свой счёт",
-  "subhead": "Банкротство физических лиц получает военный выход",
-  "final": "",
-  "actor": "gosduma",
-  "main_title": "Госдума разрешила списывать долги участникам спецоперации при банкротстве",
-  "sources": [
-   "https://www.rbc.ru/rbcfreenews/66a3812c9a7947659f85e953",
-   "https://meduza.io/news/2026/12/08/gosduma-razreshila-spisyvat-do-desyati-millionov-rubley-dolgov-rossiyanam-kotorye-zaklyuchili-kontrakt-s-minoborony",
-   "https://iz.ru/2215548/gosduma-osvobodila-uchastnikov-svo-ot-dolgov-do-10-mln-rublei-izi",
-   "https://theins.ru/news/300391"
-  ],
-  "message_id": 378,
-  "slot": "2026-12-08 7 14 * * *"
- },
- {
   "time_iso": "2026-12-08T19:51:05.121212+03:00",
   "time": "08.12 19:51",
   "rubric": "newmarkets",
@@ -1726,5 +1700,29 @@
   ],
   "message_id": 450,
   "slot": "2026-12-15 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-15T19:49:47.535067+03:00",
+  "time": "15.12 19:49",
+  "rubric": "defense",
+  "form": "вопрос",
+  "layout": "от цифры",
+  "optics": [
+   "спектакль",
+   "предел физики"
+  ],
+  "topic_key": "minpromtorg-keshbek-drony-konversiya",
+  "headline": "Для кого Минпромторг засекретил субсидии на гражданские дроны?",
+  "fly": "Тайна мирного неба",
+  "subhead": "На конверсию отрасли заложили 300 млн рублей. Списки получателей решили скрыть.",
+  "final": "",
+  "actor": "minpromtorg",
+  "main_title": "Минпромторг введет «кешбэк» за использование гражданских беспилотников.  Власти начинают готовить отрасль к окончанию войны — Илья Шуманов",
+  "sources": [
+   "https://theins.ru/news/300693",
+   "https://www.cnews.ru/news/line/2026-12-15_infosistemy_dzhet_vypustila"
+  ],
+  "message_id": 451,
+  "slot": "2026-12-15 37 16 * * *"
  }
 ]
