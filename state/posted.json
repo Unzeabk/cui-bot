@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-08T10:43:38.095259+03:00",
-  "time": "08.12 10:43",
-  "rubric": "postsoviet",
-  "form": "сухой тренд",
-  "layout": "от развязки",
-  "optics": [
-   "сдвиг горизонта",
-   "спектакль"
-  ],
-  "topic_key": "pinduoduo-kazakhstan-retail-upheaval",
-  "headline": "Бесплатная доставка из Китая меняет розничный рынок Казахстана",
-  "fly": "Товары почтой",
-  "subhead": "Покупатели переходят на новый сервис, а местные торговые сети предупреждают об угрозе банкротства",
-  "final": "",
-  "actor": "pinduoduo",
-  "main_title": "Predatory Chinese e-commerce practices causing upheaval in Kazakh retail sector",
-  "sources": [
-   "https://eurasianet.org/predatory-chinese-e-commerce-practices-causing-upheaval-in-kazakh-retail-sector-0"
-  ],
-  "message_id": 374,
-  "slot": "2026-12-08 37 7 * * *"
- },
- {
   "time_iso": "2026-12-08T12:46:11.313298+03:00",
   "time": "08.12 12:46",
   "rubric": "business",
@@ -1720,5 +1697,30 @@
   ],
   "message_id": 446,
   "slot": "2026-12-15 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-15T11:50:21.279742+03:00",
+  "time": "15.12 11:50",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Разумные по одному",
+   "Жертвенная бухгалтерия"
+  ],
+  "topic_key": "economy",
+  "headline": "Госкорпорации заработали на депозитах за счёт мелких поставщиков",
+  "fly": "В долгий ящик",
+  "final": "",
+  "main_title": "Власти решили переписать всех финансовых блогеров и ввести контроль за их контентом",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/15/vlasti-reshili-perepisat-vseh-finansovyh-blogerov-i-vvesti-kontrol-za-ih-a814317",
+   "https://frankmedia.ru/321489",
+   "https://frankmedia.ru/321486",
+   "https://www.kommersant.ru/doc/9184910",
+   "https://t.me/banksta/107637",
+   "https://meduza.io/news/2026/12/15/v-rossii-sobirayutsya-vzimat-platu-za-proezd-gruzovikov-po-regionalnym-trassam"
+  ],
+  "message_id": 447,
+  "slot": "2026-12-15 22 8 * * *"
  }
 ]
