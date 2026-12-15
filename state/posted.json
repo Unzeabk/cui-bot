@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-08T05:13:22.958420+03:00",
-  "time": "08.12 05:13",
-  "rubric": "regulation",
-  "form": "сухой тренд",
-  "layout": "от предмета",
-  "optics": [
-   "жертвенная бухгалтерия",
-   "лестница власти"
-  ],
-  "topic_key": "komissiya-etp-minfin-2027",
-  "headline": "Минфин забирает десятую часть доходов электронных торговых площадок",
-  "fly": "Плата за проход",
-  "subhead": "Чиновники считают, что коммерческие сервисы зарабатывают на государственном сервере.",
-  "final": "",
-  "actor": "fas",
-  "main_title": "Торгам добавят требований // ФАС и Минфин предлагают ужесточить правила работы федеральных торговых площадок",
-  "sources": [
-   "https://www.kommersant.ru/doc/9165592",
-   "https://www.kommersant.ru/doc/9164729"
-  ],
-  "message_id": 372,
-  "slot": "2026-12-08 7 2 * * *"
- },
- {
   "time_iso": "2026-12-08T08:43:16.595397+03:00",
   "time": "08.12 08:43",
   "rubric": "settlements",
@@ -1718,5 +1694,29 @@
   ],
   "message_id": 444,
   "slot": "2026-12-15 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-15T08:41:51.055126+03:00",
+  "time": "15.12 08:41",
+  "rubric": "postsoviet",
+  "form": "сухой тренд",
+  "layout": "от предмета",
+  "optics": [
+   "спектакль",
+   "лестница власти"
+  ],
+  "topic_key": "armenian-schools-russian-language-phase-out",
+  "headline": "Ереван выводит обучение на иностранных языках из государственных школ",
+  "fly": "Урок выбытия",
+  "subhead": "Москва выражает протест, пока министерство образования готовит переходный план для учеников",
+  "final": "",
+  "actor": "government armenia",
+  "main_title": "Moscow powerless to prevent Russian-language phase-out in Armenian schools",
+  "sources": [
+   "https://eurasianet.org/moscow-powerless-to-prevent-russian-language-phase-out-in-armenian-schools",
+   "https://civil.ge/archives/764076"
+  ],
+  "message_id": 445,
+  "slot": "2026-12-15 37 5 * * *"
  }
 ]
