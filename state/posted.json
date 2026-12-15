@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-08T19:51:05.121212+03:00",
-  "time": "08.12 19:51",
-  "rubric": "newmarkets",
-  "form": "неожиданная география",
-  "layout": "от развязки",
-  "optics": [
-   "метрика-оборотень",
-   "предел физики"
-  ],
-  "topic_key": "delhi-vehicle-scrapping-policy-2026",
-  "headline": "Правительство Дели выплатит миллиарды за утилизацию старых машин",
-  "fly": "Полный утиль",
-  "subhead": "Выплаты ограничены лимитами по категориям, а размер премии покрывает лишь малую часть стоимости нового транспорта.",
-  "final": "",
-  "actor": "delhi government",
-  "main_title": "Delhi to pay Rs 10,000 for old vehicles",
-  "sources": [
-   "https://economictimes.indiatimes.com/industry/transportation/roadways/delhi-earn-up-to-rs-10000-by-scrapping-your-old-car-bike-or-three-wheeler-check-how-the-new-vehicle-scrapping-policy-works/articleshow/136566716.cms",
-   "https://www.amic.ru/news/gosduma-prodlila-lineynuyu-amnistiyu-do-2031-goda-598412"
-  ],
-  "message_id": 379,
-  "slot": "2026-12-08 37 16 * * *"
- },
- {
   "time_iso": "2026-12-08T22:36:47.589952+03:00",
   "time": "08.12 22:36",
   "rubric": "china",
@@ -1724,5 +1700,28 @@
   ],
   "message_id": 451,
   "slot": "2026-12-15 37 16 * * *"
+ },
+ {
+  "time_iso": "2026-12-15T22:13:37.450472+03:00",
+  "time": "15.12 22:13",
+  "rubric": "postsoviet",
+  "form": "конец явления",
+  "layout": "от развязки",
+  "optics": [
+   "обратный эффект",
+   "разумные по одному"
+  ],
+  "topic_key": "tajikistan-russia-fuel-imports",
+  "headline": "Таджикистан резко урезал закупки российского топлива",
+  "fly": "Цистерны в разлуке",
+  "subhead": "Альтернативные маршруты упираются в сложный транзит и санкции, а расходы на поставки из России всё равно выросли.",
+  "final": "",
+  "actor": "rosneft",
+  "main_title": "Russia’s Fuel Dominance in Tajikistan Is Beginning to Crack",
+  "sources": [
+   "https://oilprice.com/Energy/Energy-General/Russias-Fuel-Dominance-in-Tajikistan-Is-Beginning-to-Crack.html"
+  ],
+  "message_id": 452,
+  "slot": "2026-12-15 7 19 * * *"
  }
 ]
