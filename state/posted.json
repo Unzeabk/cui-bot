@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-08T08:43:16.595397+03:00",
-  "time": "08.12 08:43",
-  "rubric": "settlements",
-  "form": "вопрос",
-  "layout": "от цифры",
-  "optics": [
-   "обменник",
-   "предел физики"
-  ],
-  "topic_key": "a7-ghana-gold-oil-deal",
-  "headline": "Российская платежная система предложила Гане обменять нефть на золото",
-  "fly": "Золотой запас",
-  "subhead": "Подсказка: сделка на пять миллиардов долларов уперлась в неопределенность и санкции",
-  "final": "",
-  "actor": "a7",
-  "main_title": "Payments Firm A7 Discussed Gold-for-Oil Deal With Ghanaian Officials – FT",
-  "sources": [
-   "https://www.themoscowtimes.com/2026/12/07/payments-firm-a7-discussed-gold-for-oil-deal-with-ghanaian-officials-ft-a812467",
-   "https://thebell.io/a7-pytalas-zayti-vganu-zazolotom-iraschetami"
-  ],
-  "message_id": 373,
-  "slot": "2026-12-08 37 5 * * *"
- },
- {
   "time_iso": "2026-12-08T10:43:38.095259+03:00",
   "time": "08.12 10:43",
   "rubric": "postsoviet",
@@ -1718,5 +1694,31 @@
   ],
   "message_id": 445,
   "slot": "2026-12-15 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-15T10:44:48.960188+03:00",
+  "time": "15.12 10:44",
+  "rubric": "usa",
+  "form": "вопрос",
+  "layout": "от развязки",
+  "optics": [
+   "предел физики",
+   "обменник"
+  ],
+  "topic_key": "uk-unemployment-boe-rate-decision",
+  "headline": "Как британский рынок труда обвалил фунт до двадцатимесячного минимума",
+  "fly": "Конец истории",
+  "subhead": "Зарплаты впервые за три года перестали опережать инфляцию перед решением Банка Англии",
+  "final": "",
+  "actor": "bank of england",
+  "main_title": "U.K. Unemployment Rises as BOE Mulls Rate Decision",
+  "sources": [
+   "https://www.wsj.com/economy/u-k-unemployment-rises-as-boe-mulls-rate-decision-ad49e1f0?mod=rss_worldnews",
+   "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main",
+   "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+   "https://www.bloomberg.com/news/articles/2026-12-15/uk-jobless-rate-rises-wages-slow-before-boe-rates-decision"
+  ],
+  "message_id": 446,
+  "slot": "2026-12-15 37 7 * * *"
  }
 ]
