@@ -1,5 +1,206 @@
 [
  {
+  "kind": "analysis",
+  "time_iso": "2026-12-15T11:50:19.316531+03:00",
+  "rubric": "",
+  "fly": "В долгий ящик",
+  "headline": "Госкорпорации заработали на депозитах за счёт мелких поставщиков",
+  "subhead": "Правительство отбирает десятую часть премии у закупщиков, но казначействам выгоднее держать миллиарды в банках.",
+  "paragraphs": [
+   "Рабочая группа при правительстве по повышению эффективности компаний с государственным участием утвердила обновлённые методические рекомендации по мониторингу ключевых показателей эффективности. Документ закладывает механизм персональной материальной ответственности для руководителей, допустивших срыв сроков расчетов с подрядчиками. За просрочку оплаты по договорам на закупку работ и услуг у малого и среднего предпринимательства норма позволяет урезать годовые бонусы менеджмента — [коэффициент депремирования равен 10%](https://www.kommersant.ru/doc/9184910).",
+   "Новая правительственная директива распространяется на все структуры с участием государства и доведена до их дочерних предприятий. Под потенциальные санкции попадают должностные лица, отвечающие за закупочную деятельность: в зависимости от внутренней структуры организации это могут быть заместители руководителей или директора профильных департаментов. Поскольку в государственном корпоративном секторе переменная часть вознаграждения составляет существенную сумму, удержание десятой части премии призвано стать действенным рычагом влияния.",
+   "Принятая мера разработана в едином пакете с другими решениями штаба по борьбе с неплатежами, который работает при Минэкономики. Регуляторный расчет строится на том, что угроза личной финансовой потери заставит топ-менеджеров строже следить за соблюдением платежного графика и пресекать задержки на стадии согласования документов. Власти рассчитывают, что прямое депремирование кураторов закупок перевесит административную инерцию внутри громоздких структур.",
+   "Официальная установка сводит проблему неплатежей к технологическим сбоям и недисциплинированности отдельных снабженцев. Однако такая трактовка оставляет за кадром устройство корпоративных финансов, где сроки выплат зависят не столько от исполнительности менеджеров, сколько от решений финансовых служб. Конфликт между личным бонусом отдельного директора и выгодой всей корпорации ставит под вопрос способность удержаний в 10% изменить поведение крупного бизнеса.",
+   "Официальная трактовка причин задержек расчетов ломается об арифметику банковских ставок. Как признали в Корпорации МСП и Минэкономики, крупнейшие государственные заказчики систематически задерживали оплату контрактов ради прямой финансовой выгоды. Вместо перевода средств поставщикам из малого и среднего предпринимательства менеджмент предпочитал держать предназначенные для расчетов деньги на банковских депозитах. В период высокой ключевой ставки Банка России этот процентный арбитраж превратился в системную практику, а [средний срок ожидания выплат малым подрядчикам достигали 70 дней](https://frankmedia.ru/321489).",
+   "Финансовый механизм такой бизнес-модели построен на искусственном затягивании документооборота. Заявки на оплату и акты выполненных работ зависают на длительных этапах внутреннего согласования, пока предназначенная для расчетов ликвидность остаётся на счетах компании. Для крупной структуры с многомиллиардными оборотами короткие деньги на вкладах генерируют существенный процентный доход, который полностью перекрывает издержки от неисполнения обязательств перед контрагентами. Заработанные проценты улучшают общий финансовый результат всей организации.",
+   "В этой системе возник явный дисбаланс между корпоративной выгодой и персональными рисками сотрудников. Точечное удержание 10% годовой премии грозит исключительно должностным лицам, отвечающим за закупочную деятельность, — заместителям руководителей и директорам профильных департаментов. Однако финансовое руководство госкомпании и её казначейство получают от размещения средств сумму, которая с избытком компенсирует возможные потери отдельных топ-менеджеров. Угроза лишиться [десятой части бонуса отдельным управленцем](https://www.kommersant.ru/doc/9184910) упирается в коллективный процентный доход всей структуры.",
+   "В результате правительственная мера бьёт по исполнителям, оставляя нетронутым главный экономический стимул задержек. Пока процентные доходы казначейства от банковских депозитов превышают сумму возможных удержаний у закупщиков, у госкорпораций сохраняется прямая мотивация удерживать средства до последнего. Депремирование снабженцев перекладывает ответственность на профильный департамент, но не меняет финансовую логику, в которой задержка оплаты малым предприятиям остаётся экономически целесообразной для крупного заказчика.",
+   "Представители предпринимательского сообщества рассчитывают, что уязвимость личного кошелька управленцев всё же скорректирует поведение госзаказчиков. Руководитель Центра экспертизы и аналитики проблем предпринимательства «Опоры России» Сергей Лаптев отмечал, что опыт работы с крупными структурами показывает однозначную закономерность: как только появляется персонально ответственное должностное лицо, платежная дисциплина сильно возрастает. В бизнес-среде рассчитывают, что когда часть годовой премии снабженца напрямую зависит от отсутствия просрочек, расчёт с контрагентами перестает быть вопросом его доброй воли.",
+   "В Корпорации МСП финансовое депремирование рассматривают как элемент более широкого пакета системных изменений, выходящий за рамки изолированного наказания. Наряду с личной ответственностью закупщиков правительство внедряет обязательное электронное актирование в государственных закупках и закрепляет принцип зеркальной ответственности для поставщиков и заказчиков. Замысел разработчиков заключается в том, чтобы перекрыть лазейки для умышленного затягивания приемки работ, заменив точечную работу с нарушениями понятными технологическими регламентами.",
+   "Параллельно с нормативными нововведениями исполнительная власть использует механизмы прямого администрирования. Специальный штаб по неплатежам при Минэкономики, действовавший с февраля 2026 года, взял на себя роль арбитра в спорах о задержках выплат. Через заседания штаба регулятор добился погашения 3,6 млрд рублей задолженности крупнейших заказчиков перед малым и средним бизнесом. Благодаря этому вмешательству средний срок ожидания положенных выплат удалось сократить с 70 до 28 дней.",
+   "Впрочем, даже сокращение сроков расчетов более чем в два раза оставляет госпредприятиям пространство для маневра. Четыре недели ожидания всё равно остаются комфортным окном для финансового казначейства, позволяющим удерживать оборотные средства на коротких депозитах. Успехи ручного управления Минэкономики доказывают эффективность точечных командных решений, но одновременно высвечивают главную проблему: без постоянного внешнего контроля стандартная корпоративная практика мгновенно возвращается к монетизации неплатежей.",
+   "Ограниченность ручного арбитража Минэкономики становится очевидной при сопоставлении масштабов корпоративных портфелей и возможностей административного контроля. Даже при сокращении среднего срока ожидания выплат до 28 дней финансовые службы госкомпаний сохраняют возможность легально прокручивать оборотные средства подрядчиков. В условиях высокой ключевой ставки Банка России четыре недели удержания ликвидности приносят казначейству гарантированный процентный доход, который с запасом перекрывает любые локальные издержки.",
+   "Именно поэтому в самом предпринимательском сообществе к эффекту от правительственных директив относятся с ощутимым скепсисом. Член генсовета «Деловой России» Алексей Кучмин называет лишение части премий [скорее необходимой, чем достаточной мерой](https://www.kommersant.ru/doc/9184910). По его оценке, персональные наказания закупщиков не дадут системного результата без введения публичного реестра заказчиков-нарушителей — аналога давно действующего перечня недобросовестных поставщиков.",
+   "Без подобного института публичной ответственности административное регулирование рискует превратиться в очередную формальность. Сокращение формального срока ожидания денег до 28 дней выглядит успехом на бумаге, но на деле лишь фиксирует процентный арбитраж в официальных регламентах. Казначейство госкорпорации продолжает извлекать маржу из коротких депозитов, малый бизнес вынужден закрывать кассовые разрывы дорогими кредитами, а снабженец воспринимает удержание десятой части бонуса как обычный корпоративный риск.",
+   "В результате возникает конструкция, где каждый игрок действует экономически рационально в рамках имеющихся стимулов. Крупный заказчик выполняет показатели по финансовым доходам, казначейство генерирует прибыль на депозитах, а сдерживать неплатежи приходится [вручную на заседаниях ведомственного штаба](https://frankmedia.ru/321489). Попытка дисциплинировать госпредприятия депремированием менеджеров оставляет в неприкосновенности главный механизм: государственные средства в условиях высоких ставок приносят управленцам больше выгоды в банке, чем на счетах подрядчиков.",
+   "Инициатива «Деловой России» о создании публичного реестра заказчиков-нарушителей высвечивает главный изъян текущей реформы. Пока сведения о систематических задержках расчетов остаются внутрикорпоративным секретом, лишение [десятой части годовой премии](https://www.kommersant.ru/doc/9184910) отдельных профильных руководителей не влечет репутационных потерь для самого государственного института. Для поставщиков из сектора малого и среднего предпринимательства отсутствие открытого списка недобросовестных контрагентов означает необходимость и дальше работать в условиях полной неопределенности. В результате риски неизбежного кассового разрыва и длительных судебных разбирательств подрядчики вынуждены заранее закладывать в стоимость поставляемых товаров и услуг.",
+   "Параллельное внедрение электронного актирования и принципа «зеркальной ответственности» также не устраняет базового экономического противоречия. Законодательные механизмы наказывают за просрочку отдельное должностное лицо, но оставляют в распоряжении коммерческого департамента весь процентный доход от размещения оборотных средств на банковских депозитах. В период высокой ключевой ставки Банка России доходность от коротких вкладов с запасом перекрывает не только возможные потери депремированного топ-менеджера, но и потенциальные штрафные санкции со стороны регуляторов.",
+   "В итоге административные меры превращают финансовый арбитраж на неплатежах в постоянную часть корпоративного планирования. Пока [ведомственный штаб Минэкономики гасит 3,6 млрд рублей задолженности](https://frankmedia.ru/321489) в режиме ручного реагирования, вся институциональная среда продолжает стимулировать удержание денег. Государственные средства поступают на счета малого бизнеса лишь тогда, когда выгода от депозитов уступает административным рискам. Наказание снабженцев оставляет нетронутым главный двигатель системы: в условиях дорогих денег государственным корпорациям выгоднее копить проценты в банках, чем вовремя платить собственным подрядчикам."
+  ],
+  "final": "",
+  "topic_key": "economy",
+  "message_id": 447,
+  "cover": "cover-analysis-20261215-1144.jpg",
+  "telegraph": "https://cuibono.press/p/2026-12-15-economy",
+  "place": {
+   "name": "Москва",
+   "lat": 55.75,
+   "lon": 37.61,
+   "scale": "country"
+  },
+  "seo_title": "Госкорпорации заработали на депозитах за счет МСП: депремирование закупщиков",
+  "seo_description": "Правительство вводит 10% депремирование закупщиков за задержки расчетов с МСП. Госкомпании держали деньги на депозитах при высокой ставке ЦБ.",
+  "entities": [
+   {
+    "name": "Правительство",
+    "type": "org"
+   },
+   {
+    "name": "Минэкономики",
+    "type": "org"
+   },
+   {
+    "name": "Корпорация МСП",
+    "type": "org"
+   },
+   {
+    "name": "Банк России",
+    "type": "org"
+   },
+   {
+    "name": "ключевая ставка",
+    "type": "instrument"
+   }
+  ],
+  "visuals": {
+   "blocks": [
+    {
+     "value": "10%",
+     "pct": 10.0,
+     "caption": "коэффициент депремирования за срыв сроков расчетов с подрядчиками",
+     "type": "share",
+     "para": 0,
+     "source": "Рабочая группа при правительстве"
+    },
+    {
+     "title": "Куда уходят деньги заказчиков",
+     "steps": [
+      {
+       "name": "Крупный государственный заказчик",
+       "amount": "",
+       "label": ""
+      },
+      {
+       "name": "Банковские депозиты",
+       "amount": "70 дней",
+       "label": "средний срок ожидания выплат"
+      },
+      {
+       "name": "Поставщики из МСП",
+       "amount": "",
+       "label": ""
+      }
+     ],
+     "type": "flow",
+     "para": 4,
+     "source": "Корпорация МСП и Минэкономики"
+    },
+    {
+     "title": "Дисбаланс рисков и выгоды",
+     "wins": [
+      {
+       "name": "Финансовое руководство и казначейство",
+       "why": "получают процентный доход от размещения средств"
+      }
+     ],
+     "pays": [
+      {
+       "name": "Заместители руководителей и директора департаменто",
+       "why": "рискуют личной премией из-за задержек закупок"
+      }
+     ],
+     "type": "players",
+     "para": 6,
+     "source": ""
+    }
+   ],
+   "v": 11,
+   "r": 6
+  },
+  "en": {
+   "title": "State corporations profit from deposits at the expense of small suppliers",
+   "subtitle": "The government cuts procurement officers' bonuses by a tenth, but corporate treasuries find it more lucrative to keep billions in the bank.",
+   "description": "Russian state firms delay payments to small businesses to park billions in high-yielding deposits, as 10% bonus cuts fail to offset corporate arbitrage.",
+   "paragraphs": [
+    "A government working group on improving the efficiency of state-owned companies has approved updated guidelines for monitoring key performance indicators. The document establishes personal financial liability for executives who miss payment deadlines to contractors. For delayed payments on contracts for goods and services with small and medium-sized enterprises (SMEs), the rules allow management’s annual bonuses to be docked—[the penalty coefficient is set at 10%](https://www.kommersant.ru/doc/9184910).",
+    "The new government directive applies to all state-linked entities and has been circulated to their subsidiaries. The potential penalties target officials responsible for procurement; depending on internal hierarchy, these may be deputy heads or departmental directors. Because variable compensation in the state corporate sector is substantial, withholding a tenth of the bonus is intended to serve as a meaningful deterrent.",
+    "The measure forms part of a broader package devised by an arrears task force operating under the Economy Ministry. Regulators calculate that the threat of personal financial loss will force executives to enforce payment schedules and eliminate bureaucratic bottlenecks during invoice approval. The authorities expect that docking the bonuses of procurement chiefs will overcome institutional inertia within cumbersome organisations.",
+    "Official messaging reduces the arrears problem to procedural hitches and indiscipline among individual procurement staff. Yet this interpretation ignores corporate financial reality, where payment schedules depend less on managerial diligence than on treasury decisions. The conflict between an individual executive's bonus and corporate-wide profit casts doubt on whether a 10% deduction can alter big business behaviour.",
+    "The official explanation collapses against the arithmetic of interest rates. As the SME Corporation and the Economy Ministry have admitted, major state buyers have systematically delayed payments for direct financial gain. Rather than paying small suppliers, management preferred parking designated funds in bank deposits. With the Bank of Russia’s policy rate high, this interest-rate arbitrage became systemic, and [the average waiting time for small contractors reached 70 days](https://frankmedia.ru/321489).",
+    "The financial mechanism behind this business model relies on deliberately dragging out paperwork. Invoices and completion certificates stall in prolonged internal approvals while liquidity remains on company accounts. For large corporations with multi-billion-rouble turnovers, short-term bank deposits generate substantial interest income that easily outweighs the costs of contract defaults. The interest earned flatters the bottom line of the entire firm.",
+    "This creates a clear imbalance between corporate gain and personal risk. The targeted 10% bonus cut threatens only procurement chiefs—deputy heads and relevant departmental directors. Yet the state firm's financial management and its treasury reap returns from deposits that far exceed any individual executive's losses. The threat of [a single manager losing a tenth of his bonus](https://www.kommersant.ru/doc/9184910) runs up against the firm’s aggregate interest income.",
+    "Consequently, the government’s measure penalises underlings while leaving the core economic incentive intact. As long as treasury interest income from bank deposits exceeds the potential bonus deductions of procurement staff, state corporations have every reason to delay payment until the last moment. Penalising procurement officers shifts blame onto a single department, but does not alter the financial logic that makes delaying SME payments economically rational for a large buyer.",
+    "Business representatives hope that targeting executives’ pockets will nevertheless curb late payments. Sergei Laptev, head of the Centre for Expertise and Analysis of Business Issues at Opora Russia, noted that working with large firms shows a clear pattern: payment discipline improves markedly as soon as an official is held personally accountable. The business community expects that when a procurement officer's annual bonus depends on punctuality, paying suppliers will cease to be a matter of managerial goodwill.",
+    "The SME Corporation views bonus deductions as part of a broader set of structural changes, rather than an isolated punishment. Alongside personal liability, the government is introducing mandatory digital acceptance certificates in public procurement and enshrining symmetrical liability for both suppliers and buyers. The architects’ aim is to close loopholes for deliberately delaying sign-offs, replacing ad hoc interventions with transparent digital procedures.",
+    "Alongside regulatory changes, the executive branch relies on direct administrative intervention. A special arrears task force at the Economy Ministry, operating since February 2026, has acted as an arbiter in payment disputes. Through its hearings, the regulator secured the settlement of 3.6bn roubles in arrears owed by major state buyers to SMEs. Thanks to this intervention, the average wait for due payments fell from 70 to 28 days.",
+    "Even halving the payment period leaves state firms room to manoeuvre. A four-week wait remains a comfortable window for corporate treasuries to park working capital in short-term deposits. The Economy Ministry’s success in manual management proves the efficacy of ad hoc orders, but exposes the core problem: without relentless outside oversight, corporate practice immediately reverts to monetising arrears.",
+    "The limits of the ministry’s manual arbitration become obvious when comparing the scale of corporate portfolios with the capacity for administrative control. Even with the average wait down to 28 days, state corporate finance departments retain the ability to invest contractors’ working capital legally. Under the Bank of Russia’s high policy rate, withholding liquidity for four weeks guarantees treasury interest income that more than offsets any local penalties.",
+    "This explains why business itself views the government’s directives with palpable scepticism. Alexei Kuchmin, a member of the general council of Delovaya Rossiya, calls the bonus cuts [necessary rather than sufficient](https://www.kommersant.ru/doc/9184910). In his view, personal penalties for procurement officers will not yield systemic results without a public register of defaulting buyers—analogous to the long-standing register of unscrupulous suppliers.",
+    "Without such public accountability, administrative regulation risks degenerating into another tick-box exercise. Reducing the formal waiting time to 28 days looks like success on paper, but in practice simply institutionalises interest-rate arbitrage. State company treasuries continue to extract margins from short-term deposits, small businesses are forced to cover cash gaps with expensive loans, and procurement managers treat the 10% bonus cut as a routine cost of doing business.",
+    "The result is a structure where every actor behaves rationally within existing incentives. The large buyer meets financial income targets, the treasury generates deposit profits, and arrears must be suppressed [manually at ministry task-force meetings](https://frankmedia.ru/321489). Attempting to discipline state firms by docking bonuses leaves the core mechanism untouched: when rates are high, state funds yield greater corporate benefit in a bank than in contractors’ accounts.",
+    "Delovaya Rossiya’s initiative to create a public register of defaulting buyers highlights the main flaw in the current reform. As long as systematic payment delays remain internal secrets, docking [a tenth of the annual bonus](https://www.kommersant.ru/doc/9184910) of individual department heads inflicts no reputational damage on the state institution itself. For SME suppliers, the absence of an open blacklist means operating in persistent uncertainty. Consequently, contractors are forced to price the risks of inevitable cash-flow gaps and prolonged litigation into their goods and services.",
+    "The parallel rollout of digital acceptance certificates and “mirror liability” likewise fails to resolve the basic economic contradiction. Regulatory mechanisms penalise an individual official for delays, but leave the commercial department with all the interest earned on bank deposits. Amid the Bank of Russia’s high policy rate, returns on short-term deposits easily surpass both the lost bonus of an executive and potential regulatory fines.",
+    "In the end, administrative measures turn arrears-based arbitrage into a permanent feature of corporate planning. While [the Economy Ministry’s task force clears 3.6bn roubles of debt](https://frankmedia.ru/321489) by hand, the institutional framework continues to encourage hoarding cash. State money reaches small businesses only when the yield from deposits is outweighed by administrative risk. Punishing procurement staff leaves the engine of the system intact: amid dear money, state corporations find it more lucrative to earn interest in banks than to pay their contractors on time."
+   ],
+   "model": "gemini-3.8-flash",
+   "visuals": {
+    "blocks": [
+     {
+      "value": "10%",
+      "pct": 10.0,
+      "caption": "bonus reduction rate for missed contractor payment deadlines",
+      "type": "share",
+      "para": 0,
+      "source": "Government working group"
+     },
+     {
+      "title": "Where clients' money goes",
+      "steps": [
+       {
+        "name": "Large state client",
+        "amount": "",
+        "label": ""
+       },
+       {
+        "name": "Bank deposits",
+        "amount": "70 days",
+        "label": "average payment waiting time"
+       },
+       {
+        "name": "SME suppliers",
+        "amount": "",
+        "label": ""
+       }
+      ],
+      "type": "flow",
+      "para": 4,
+      "source": "SME Corporation and Ministry of Economy"
+     },
+     {
+      "title": "Risk and reward imbalance",
+      "wins": [
+       {
+        "name": "Finance management and treasury",
+        "why": "earn interest income from funds placement"
+       }
+      ],
+      "pays": [
+       {
+        "name": "Deputy heads and department directors",
+        "why": "risk personal bonuses due to procurement delays"
+       }
+      ],
+      "type": "players",
+      "para": 6,
+      "source": ""
+     }
+    ],
+    "place": null
+   },
+   "vis_key": "[[{\"caption\": \"коэффициент депремирования за срыв сроков расчетов с подрядчиками\", \"para\": 0, \"pct\": 10.0, \"source\": \"Рабочая группа при правительстве\", \"type\": \"share\", \"value\": \"10%\"}, {\"para\": 4, \"source\": \"Корпорация МСП и Минэкономики\", \"steps\": [{\"amount\": \"\", \"label\": \"\", \"name\": \"Крупный государственный заказчик\"}, {\"amount\": \"70 дней\", \"label\": \"средний срок ожидания выплат\", \"name\": \"Банковские депозиты\"}, {\"amount\": \"\", \"label\": \"\", \"name\": \"Поставщики из МСП\"}], \"title\": \"Куда уходят деньги заказчиков\", \"type\": \"flow\"}, {\"para\": 6, \"pays\": [{\"name\": \"Заместители руководителей и директора департаменто\", \"why\": \"рискуют личной премией из-за задержек закупок\"}], \"source\": \"\", \"title\": \"Дисбаланс рисков и выгоды\", \"type\": \"players\", \"wins\": [{\"name\": \"Финансовое руководство и казначейство\", \"why\": \"получают процентный доход от размещения средств\"}]}], null]"
+  }
+ },
+ {
   "kind": "note",
   "time_iso": "2026-12-15T10:44:48.106446+03:00",
   "rubric": "usa",
@@ -23068,9 +23269,9 @@
    "blocks": [],
    "places": [
     {
-     "name": "ГОНКОНГ",
-     "lat": 22.3193,
-     "lon": 114.1694,
+     "name": "НАССАУ",
+     "lat": 25.048,
+     "lon": -77.3554,
      "scale": "country"
     },
     {
