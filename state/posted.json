@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-08T22:36:47.589952+03:00",
-  "time": "08.12 22:36",
-  "rubric": "china",
-  "form": "абсурд как явление",
-  "layout": "от цифры",
-  "optics": [
-   "разумные по одному",
-   "предел физики"
-  ],
-  "topic_key": "china-turkey-steel-export-2026",
-  "headline": "Китай занял ключевой экспортный рынок российских металлургов",
-  "fly": "На турецком берегу",
-  "subhead": "Дорогая логистика через Балтику съела всю выгоду от продаж.",
-  "final": "",
-  "actor": "chery",
-  "main_title": "Металл вымывается с экспорта // Китай опередил Россию по поставкам стальных заготовок в Турцию",
-  "sources": [
-   "https://www.kommersant.ru/doc/9166209"
-  ],
-  "message_id": 380,
-  "slot": "2026-12-08 7 19 * * *"
- },
- {
   "time_iso": "2026-12-09T00:42:10.825707+03:00",
   "time": "09.12 00:42",
   "rubric": "regions",
@@ -1723,5 +1700,29 @@
   ],
   "message_id": 452,
   "slot": "2026-12-15 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-12-16T00:42:23.913986+03:00",
+  "time": "16.12 00:42",
+  "rubric": "newmarkets",
+  "form": "странная мелочь",
+  "layout": "от цифры",
+  "optics": [
+   "метрика-оборотень",
+   "лестница власти"
+  ],
+  "topic_key": "baltic-exchange-mercuria-tanker-index",
+  "headline": "Балтийская биржа защитила в суде индекс без сделок",
+  "fly": "Бумага всё стерпит",
+  "subhead": "Отмена фиктивной котировки фрахта грозила дефолтами по срочным контрактам на сотни миллионов долларов.",
+  "final": "",
+  "actor": "baltic exchange",
+  "main_title": "Baltic Exchange defeats Mercuria in landmark tanker index battle",
+  "sources": [
+   "https://splash247.com/baltic-exchange-defeats-mercuria-in-landmark-tanker-index-battle/",
+   "https://gcaptain.com/judge-rejects-mercurias-tanker-rate-challenge-despite-flaws-in-baltic-benchmark/"
+  ],
+  "message_id": 453,
+  "slot": "2026-12-16 37 21 * * *"
  }
 ]
