@@ -1,45 +1,5 @@
 [
  {
-  "time_iso": "2026-12-08T13:57:47.553710+03:00",
-  "time": "08.12 13:57",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "regulation",
-  "headline": "Отказ от старого номера заблокирует доступ к счетам",
-  "fly": "За чей счёт банкет",
-  "final": "",
-  "main_title": "ЦБ предложил ограничивать банковские операции при смене номера телефона",
-  "sources": [
-   "https://meduza.io/news/2026/12/08/tsb-predlozhil-ogranichivat-bankovskie-operatsii-pri-smene-nomera-telefona"
-  ],
-  "message_id": 376,
-  "slot": "2026-12-08 52 10 * * *"
- },
- {
-  "time_iso": "2026-12-08T15:41:34.369380+03:00",
-  "time": "08.12 15:41",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Предел физики",
-   "Обменник"
-  ],
-  "topic_key": "defense",
-  "headline": "Казна потратила триллион рублей на падающий поток новобранцев",
-  "fly": "Долг платежом страшен",
-  "final": "",
-  "main_title": "Медведев признал снижение темпов набора новобранцев на войну в Украине",
-  "sources": [
-   "https://novayagazeta.eu/articles/2026/12/08/bankrotam-razreshat-spisat-dolgi-i-sokhranit-imushchestvo-za-kontrakt-na-voinu-news",
-   "https://ru.themoscowtimes.com/2026/12/08/duma-razreshila-spisyvat-dolgi-bankrotov-soglasivshihsya-voevat-protiv-ukrainy-a813859",
-   "https://www.vedomosti.ru/politics/news/2026/12/08/1418969-kontrakt-minoboroni",
-   "https://t.me/agentstvonews/18620"
-  ],
-  "message_id": 377,
-  "slot": "2026-12-08 22 12 * * *"
- },
- {
   "time_iso": "2026-12-08T17:14:52.011464+03:00",
   "time": "08.12 17:14",
   "rubric": "defense",
@@ -1743,5 +1703,28 @@
   ],
   "message_id": 449,
   "slot": "2026-12-15 52 10 * * *"
+ },
+ {
+  "time_iso": "2026-12-15T17:36:36.532538+03:00",
+  "time": "15.12 17:36",
+  "rubric": "property",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "лестница власти",
+   "обменник"
+  ],
+  "topic_key": "jti-promyshlennye-aktivy-gucaev",
+  "headline": "Табачные активы Japan Tobacco перешли к партнерам Кесаева",
+  "fly": "Тихий дым",
+  "subhead": "Компания «Промышленные активы» сменила руководителя вслед за передачей управления",
+  "final": "",
+  "actor": "jti",
+  "main_title": "Активы JTI оказались под контролем топ-менеджера миллиардеров Кесаева и Кациева",
+  "sources": [
+   "https://t.me/agentstvonews/18739"
+  ],
+  "message_id": 450,
+  "slot": "2026-12-15 7 14 * * *"
  }
 ]
