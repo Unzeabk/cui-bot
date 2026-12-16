@@ -1,52 +1,5 @@
 [
  {
-  "time_iso": "2026-12-09T05:24:02.787985+03:00",
-  "time": "09.12 05:24",
-  "rubric": "world",
-  "form": "сухой тренд",
-  "layout": "от цифры",
-  "optics": [
-   "пузырь веры",
-   "сдвиг горизонта"
-  ],
-  "topic_key": "global-debt-ai-boom-2026",
-  "headline": "Гонка искусственного интеллекта разогнала мировой долг до рекорда",
-  "fly": "Жизнь взаймы",
-  "subhead": "Бюджеты соревнуются за инвесторов с создателями нейросетей. Впереди рефинансирование старых займов по новым ставкам.",
-  "final": "",
-  "actor": "imf",
-  "main_title": "Мировой долг достиг рекордных $372 трлн на фоне гонки за искусственным интеллектом",
-  "sources": [
-   "https://kz.kursiv.media/2026-12-09/tsse-mirovoi-dolg-dostig-rekordnyh-372-trln-na-fone-gonki-za-iskusstvennym-intellektom/?utm_source=rss&utm_medium=rss&utm_campaign=tsse-mirovoi-dolg-dostig-rekordnyh-372-trln-na-fone-gonki-za-iskusstvennym-intellektom"
-  ],
-  "message_id": 383,
-  "slot": "2026-12-09 7 2 * * *"
- },
- {
-  "time_iso": "2026-12-09T08:43:59.375322+03:00",
-  "time": "09.12 08:43",
-  "rubric": "finance",
-  "form": "конец явления",
-  "layout": "от развязки",
-  "optics": [
-   "жертвенная бухгалтерия",
-   "лестница власти"
-  ],
-  "topic_key": "raiffeisen-leasing-portfolio-sale-2026",
-  "headline": "Австрийский банк распродаёт российский лизинговый портфель по частям",
-  "fly": "Выход без комиссии",
-  "subhead": "Реальная сумма сделки окажется ниже 2 млрд рублей из-за уже внесенных платежей.",
-  "final": "",
-  "actor": "raiffeisen",
-  "main_title": "«ПР-лизинг» выкупает часть лизингового портфеля «Райффайзен-лизинга»",
-  "sources": [
-   "https://frankmedia.ru/320390",
-   "https://www.kommersant.ru/doc/9166536"
-  ],
-  "message_id": 384,
-  "slot": "2026-12-09 37 5 * * *"
- },
- {
   "time_iso": "2026-12-09T10:44:10.311422+03:00",
   "time": "09.12 10:44",
   "rubric": "regulation",
@@ -1699,5 +1652,29 @@
   ],
   "message_id": 454,
   "slot": "2026-12-16 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-16T10:46:51.013088+03:00",
+  "time": "16.12 10:46",
+  "rubric": "regions",
+  "form": "вопрос",
+  "layout": "от предмета",
+  "optics": [
+   "лестница власти",
+   "предел физики"
+  ],
+  "topic_key": "mintsifry-it-ipoteka-regions",
+  "headline": "Минцифры переложило IT-ипотеку с федерального бюджета на регионы",
+  "fly": "Своя ноша тяженет",
+  "subhead": "Федеральная программа закрывается на три года раньше срока",
+  "final": "",
+  "actor": "mintsifry",
+  "main_title": "Минцифры предложило сохранить IT-ипотеку за счет регионов",
+  "sources": [
+   "https://frankmedia.ru/321690",
+   "https://www.cnews.ru/news/top/2026-12-16_federalnoj_lgotnoj_it-ipoteke"
+  ],
+  "message_id": 455,
+  "slot": "2026-12-16 37 7 * * *"
  }
 ]
