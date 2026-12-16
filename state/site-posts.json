@@ -1,5 +1,50 @@
 [
  {
+  "kind": "position",
+  "time_iso": "2026-12-16T13:58:17.986004+03:00",
+  "rubric": "",
+  "fly": "За двумя зайцами",
+  "headline": "Европейские банки переводят автономный ИИ в платежную практику",
+  "subhead": "Скандинавские страны ищут баланс между стратегической автономией и глобальной совместимостью.",
+  "paragraphs": [
+   "Европейские финансовые институты рассчитывают перевести [автономный ИИ](https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions?utm_medium=rssfinextra&utm_source=finextrafeed) из экспериментальной стадии в готовую бизнес-практику.",
+   "Внедрение автоматических транзакций опирается на [вопрос доверия](https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments?utm_medium=rssfinextra&utm_source=finextrafeed) к платежной инфраструктуре. Скандинавские страны пытаются совместить [глобальную совместимость](https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments?utm_medium=rssfinextra&utm_source=finextrafeed) и открытую конкуренцию со стратегической автономией.",
+   "Единые правила инициации платежей помогут развить технологию. Без общего стандарта агентская коммерция останется локальным экспериментом."
+  ],
+  "final": "",
+  "topic_key": "europe",
+  "message_id": 458,
+  "cover": "cover-position-20261216-1358.jpg",
+  "telegraph": "",
+  "place": {
+   "name": "Стокгольм",
+   "lat": 59.33,
+   "lon": 18.06,
+   "scale": "region"
+  },
+  "seo_title": "Европейские банки переводят автономный ИИ в платежную практику",
+  "seo_description": "Европейские финансовые институты внедряют автономный искусственный интеллект в платежную практику. Для развития технологии нужны единые стандарты.",
+  "entities": [
+   {
+    "name": "автономный ИИ",
+    "type": "topic"
+   },
+   {
+    "name": "Европа",
+    "type": "place"
+   },
+   {
+    "name": "платежная инфраструктура",
+    "type": "instrument"
+   }
+  ],
+  "visuals": {
+   "blocks": [],
+   "v": 11,
+   "r": 6
+  }
+ },
+ {
   "kind": "note",
   "time_iso": "2026-12-16T12:41:12.511730+03:00",
   "rubric": "sanctions",
@@ -23938,8 +23983,8 @@
     },
     {
      "name": "НИЖНИЙ НОВГОРОД",
-     "lat": 56.2965,
-     "lon": 43.9361,
+     "lat": 56.3269,
+     "lon": 44.0059,
      "scale": "country"
     },
     {
