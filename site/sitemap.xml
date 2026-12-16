@@ -5,7 +5,7 @@
 <url><loc>https://cuibono.press/r/position</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://cuibono.press/r/week</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://cuibono.press/r/russia</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://cuibono.press/r/regions</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://cuibono.press/r/regions</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://cuibono.press/r/budget</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://cuibono.press/r/property</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://cuibono.press/r/finance</loc><lastmod>2026-12-14</lastmod></url>
@@ -27,6 +27,8 @@
 <url><loc>https://cuibono.press/r/culture</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-12</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-11</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://cuibono.press/t/mintsifry</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://cuibono.press/t/minfin</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://cuibono.press/t/rossiya</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://cuibono.press/t/turkmenistan</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://cuibono.press/t/minpromtorg</loc><lastmod>2026-12-15</lastmod></url>
@@ -43,14 +45,12 @@
 <url><loc>https://cuibono.press/t/indiya</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://cuibono.press/t/donald-tramp</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://cuibono.press/t/moskovskaya-birzha</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://cuibono.press/t/minfin</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://cuibono.press/t/usdt</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://cuibono.press/t/nds</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://cuibono.press/t/mezhdunarodnoe-energeticheskoe-agentstvo</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://cuibono.press/t/neft</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://cuibono.press/t/fas</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://cuibono.press/t/inflyatsiya</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://cuibono.press/t/mintsifry</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://cuibono.press/t/tashkent</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://cuibono.press/t/benzin</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://cuibono.press/t/tether</loc><lastmod>2026-12-13</lastmod></url>
@@ -116,6 +116,7 @@
 <url><loc>https://cuibono.press/t/npz</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/ndfl</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/nizhegorodskaya-oblast</loc><lastmod>2026-11-02</lastmod></url>
+<url><loc>https://cuibono.press/p/2026-12-16-mintsifry-it-ipoteka-regions</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-12-16-rosfinmonitoring-pauza-operacij-besnakazannost-bankov</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-12-16-baltic-exchange-mercuria-tanker-index</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-12-15-tajikistan-russia-fuel-imports</loc><lastmod>2026-12-15</lastmod></url>
@@ -445,7 +446,7 @@
 <url><loc>https://cuibono.press/p/2026-11-01-nedelya-2026-44</loc><lastmod>2026-11-01</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-11-01-bankrotstvo-alta-banka-v-serbii</loc><lastmod>2026-11-01</lastmod></url>
 <url><loc>https://cuibono.press/about</loc></url>
-<url><loc>https://cuibono.press/data/klyuchevaya-stavka</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://cuibono.press/data/klyuchevaya-stavka</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://cuibono.press/data/kurs-dollara</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://cuibono.press/data/kurs-evro</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://cuibono.press/data/kurs-yuanya</loc><lastmod>2026-12-16</lastmod></url>
