@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-09T12:41:27.793730+03:00",
-  "time": "09.12 12:41",
-  "rubric": "labour",
-  "form": "невозможный факт",
-  "layout": "от предмета",
-  "optics": [
-   "лестница власти",
-   "метрика-оборотень"
-  ],
-  "topic_key": "patrioticheskoe-vospitanie-kompanii-2026",
-  "headline": "Директора российских компаний начнут отвечать за патриотизм сотрудников",
-  "fly": "Воспитание чувств",
-  "subhead": "Требование дополнит системные KPI для губернаторов и создаст для предприятий новые регуляторные риски.",
-  "final": "",
-  "actor": "vedomosti",
-  "main_title": "В России руководителей компаний обяжут отвечать за патриотическое воспитание сотрудников",
-  "sources": [
-   "https://meduza.io/news/2026/12/09/v-rossii-rukovoditeli-kompaniy-obyazhut-otvechat-za-patrioticheskoe-vospitanie-sotrudnikov",
-   "https://theins.ru/news/300424",
-   "https://t.me/agentstvonews/18637"
-  ],
-  "message_id": 387,
-  "slot": "2026-12-09 37 9 * * *"
- },
- {
   "time_iso": "2026-12-09T13:58:41.926465+03:00",
   "time": "09.12 13:58",
   "rubric": "position",
@@ -1675,5 +1650,24 @@
   ],
   "message_id": 457,
   "slot": "2026-12-16 37 9 * * *"
+ },
+ {
+  "time_iso": "2026-12-16T13:58:19.035050+03:00",
+  "time": "16.12 13:58",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "europe",
+  "headline": "Европейские банки переводят автономный ИИ в платежную практику",
+  "fly": "За двумя зайцами",
+  "final": "",
+  "main_title": "Who controls payment initiation? The battle for the future of payments",
+  "sources": [
+   "https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments?utm_medium=rssfinextra&utm_source=finextrafeed"
+  ],
+  "message_id": 458,
+  "slot": "2026-12-16 52 10 * * *"
  }
 ]
