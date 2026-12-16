@@ -1,25 +1,5 @@
 [
  {
-  "time_iso": "2026-12-09T20:55:53.681131+03:00",
-  "time": "09.12 20:55",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "budget",
-  "headline": "Минфин слишком рано рапортует о закрытии программы заимствований",
-  "fly": "План выполнен",
-  "final": "",
-  "main_title": "О непроведении 16 и 23 декабря 2026 года аукционов по размещению ОФЗ",
-  "sources": [
-   "https://www.vedomosti.ru/finance/news/2026/12/08/1418885-likvidnie-aktivi-fnb-sostavili",
-   "https://t.me/minfin/9641",
-   "https://t.me/minfin/9640",
-   "https://www.vedomosti.ru/economics/news/2026/12/09/1419416-inflyatsiya-uskorilas"
-  ],
-  "message_id": 391,
-  "slot": "2026-12-09 52 17 * * *"
- },
- {
   "time_iso": "2026-12-09T22:15:11.135860+03:00",
   "time": "09.12 22:15",
   "rubric": "settlements",
@@ -1667,5 +1647,29 @@
   ],
   "message_id": 461,
   "slot": "2026-12-16 52 17 * * *"
+ },
+ {
+  "time_iso": "2026-12-16T22:16:45.103897+03:00",
+  "time": "16.12 22:16",
+  "rubric": "labour",
+  "form": "невозможный факт",
+  "layout": "от развязки",
+  "optics": [
+   "метрика-оборотень",
+   "жертвенная бухгалтерия"
+  ],
+  "topic_key": "vuzi-trebuyut-max-pered-sessiey",
+  "headline": "Допуск к экзаменам привязали к установке национального мессенджера",
+  "fly": "Зачёт автоматом",
+  "subhead": "В профильном ведомстве установку называют добровольной, но ректораты торопятся закрыть спущенный норматив.",
+  "final": "",
+  "actor": "minprosveshcheniya",
+  "main_title": "Российские вузы угрожают не допустить к экзаменам студентов, не установивших мессенджер Max",
+  "sources": [
+   "https://novayagazeta.eu/articles/2026/12/16/rossiiskie-vuzy-ugrozhaiut-ne-dopustit-k-ekzamenam-studentov-ne-ustanovivshikh-messendzher-max-news",
+   "https://ru.themoscowtimes.com/2026/12/16/studentam-rossiyskih-vuzov-nachali-ugrozhat-nedopuskom-k-ekzamenam-za-otkaz-a814474"
+  ],
+  "message_id": 462,
+  "slot": "2026-12-16 7 19 * * *"
  }
 ]
