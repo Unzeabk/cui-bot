@@ -1,23 +1,5 @@
 [
  {
-  "time_iso": "2026-12-09T13:58:41.926465+03:00",
-  "time": "09.12 13:58",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "budget",
-  "headline": "Рост доходов казны не спасает региональные бюджеты",
-  "fly": "Две стороны баланса",
-  "final": "",
-  "main_title": "Почему Путин анонсировал превышение плана ненефтегазовых доходов",
-  "sources": [
-   "https://www.vedomosti.ru/economics/articles/2026/12/09/1419116-putin-anonsiroval-previshenie-plana",
-   "https://www.vedomosti.ru/finance/news/2026/12/07/1418755-dosudebnii-poryadok-uregulirovaniya"
-  ],
-  "message_id": 388,
-  "slot": "2026-12-09 52 10 * * *"
- },
- {
   "time_iso": "2026-12-09T17:11:45.839227+03:00",
   "time": "09.12 17:11",
   "rubric": "sanctions",
@@ -1669,5 +1651,29 @@
   ],
   "message_id": 458,
   "slot": "2026-12-16 52 10 * * *"
+ },
+ {
+  "time_iso": "2026-12-16T17:29:58.072529+03:00",
+  "time": "16.12 17:29",
+  "rubric": "culture",
+  "form": "неожиданная география",
+  "layout": "от развязки",
+  "optics": [
+   "спектакль",
+   "пузырь веры"
+  ],
+  "topic_key": "new-euro-banknotes-design",
+  "headline": "Студия из Регенсбурга разработала дизайн новых банкнот евро",
+  "fly": "Синица в руках",
+  "subhead": "Европейский центробанк выбрал серию «Реки и птицы» вместо концепции с портретами исторических деятелей.",
+  "final": "",
+  "actor": "ecb",
+  "main_title": "Новые евро: почему на банкнотах появятся птицы",
+  "sources": [
+   "https://www.dw.com/ru/новые-евро-почему-на-банкнотах-появятся-птицы/a-80234768?maca=rus-rss-ru-all-1126-rdf",
+   "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+  ],
+  "message_id": 459,
+  "slot": "2026-12-16 7 14 * * *"
  }
 ]
