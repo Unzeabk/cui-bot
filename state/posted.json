@@ -1,54 +1,5 @@
 [
  {
-  "time_iso": "2026-12-09T00:42:10.825707+03:00",
-  "time": "09.12 00:42",
-  "rubric": "regions",
-  "form": "неожиданная география",
-  "layout": "от развязки",
-  "optics": [
-   "лестница власти",
-   "предел физики"
-  ],
-  "topic_key": "primorye-coal-transshipment-ban-2026",
-  "headline": "Экспорт угля через Владивосток оказался важнее защиты от дронов",
-  "fly": "Опасный элемент",
-  "subhead": "Оперштаб края пытался застраховать прибрежные города от атак БПЛА",
-  "final": "",
-  "actor": "novak",
-  "main_title": "Запрет на перевалку опасных грузов в черте городов Приморья будет отменен",
-  "sources": [
-   "https://www.kommersant.ru/doc/9166509",
-   "https://www.vedomosti.ru/business/articles/2026/12/09/1419112-novak-poruchil-otmenit-zapret",
-   "https://www.kommersant.ru/doc/9166406"
-  ],
-  "message_id": 381,
-  "slot": "2026-12-09 37 21 * * *"
- },
- {
-  "time_iso": "2026-12-09T02:43:22.838990+03:00",
-  "time": "09.12 02:43",
-  "rubric": "europe",
-  "form": "странная мелочь",
-  "layout": "от предмета",
-  "optics": [
-   "разумные по одному",
-   "обратный эффект"
-  ],
-  "topic_key": "royal-russell-school-sanctions-fine-2026",
-  "headline": "Британская школа заплатит штраф за учебу детей чиновника",
-  "fly": "Плата за знания",
-  "subhead": "Самостоятельное признание уберегло от максимального штрафа, но не от ответственности за платежи родственников.",
-  "final": "",
-  "actor": "royal russell school",
-  "main_title": "London private school fined £140,000 for taking fees for children of jailed Putin ally",
-  "sources": [
-   "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally",
-   "https://novayagazeta.eu/articles/2026/12/08/britanskuiu-chastnuiu-shkolu-oshtrafovali-za-obuchenie-detei-osuzhdennogo-eks-gubernatora-sevastopolia-v-narushenie-sanktsii-news"
-  ],
-  "message_id": 382,
-  "slot": "2026-12-09 37 23 * * *"
- },
- {
   "time_iso": "2026-12-09T05:24:02.787985+03:00",
   "time": "09.12 05:24",
   "rubric": "world",
@@ -1724,5 +1675,29 @@
   ],
   "message_id": 453,
   "slot": "2026-12-16 37 21 * * *"
+ },
+ {
+  "time_iso": "2026-12-16T05:18:29.829627+03:00",
+  "time": "16.12 05:18",
+  "rubric": "regulation",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "слепое пятно",
+   "обратный эффект"
+  ],
+  "topic_key": "rosfinmonitoring-pauza-operacij-besnakazannost-bankov",
+  "headline": "Законопроект освободит банки от ответственности за ошибочную заморозку",
+  "fly": "Без вины виноватые",
+  "subhead": "Служба сможет задерживать операции до 30 суток при совпадениях со списками ООН, а сами критерии совпадения определят уже после принятия закона.",
+  "final": "",
+  "actor": "rosfinmonitoring",
+  "main_title": "Росфинмониторинг предложил блокировать счета россиян при частичном совпадении данных с фигурантами списка «террористов и экстремистов»",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/15/rosfinmonitoring-predlozhil-blokirovat-scheta-rossiyan-pri-chastichnom-a814374",
+   "https://www.vedomosti.ru/finance/articles/2026/12/15/1420745-rosfinmonitoring-dorabotal-zakonoproekt"
+  ],
+  "message_id": 454,
+  "slot": "2026-12-16 7 2 * * *"
  }
 ]
