@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-09T11:32:45.261998+03:00",
-  "time": "09.12 11:32",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Обратный эффект",
-   "Жертвенная бухгалтерия"
-  ],
-  "topic_key": "economy",
-  "headline": "Российские нефтяники оплатят превращение экспортных портов в импортные",
-  "fly": "Реверсивное движение",
-  "final": "",
-  "main_title": "Власти приготовились увеличить закупку бензина за рубежом после остановки почти 50% мощностей НПЗ из-за украинских ударов",
-  "sources": [
-   "https://thebell.io/import-benzina-perestaet-byt-vremennym-regiony-urezhut-zhkkh-i-dorogi-rossiya-pokupaet-u-kitaya-glubokovodnykh-robotov",
-   "https://ru.themoscowtimes.com/2026/12/09/vlasti-prigotovilis-uvelichit-zakupku-benzina-za-rubezhom-posle-ostanovki-pochti-a813922",
-   "https://www.kommersant.ru/doc/9166471",
-   "https://www.e1.ru/text/economics/2026/12/09/76820535/"
-  ],
-  "message_id": 386,
-  "slot": "2026-12-09 22 8 * * *"
- },
- {
   "time_iso": "2026-12-09T12:41:27.793730+03:00",
   "time": "09.12 12:41",
   "rubric": "labour",
@@ -1674,5 +1651,29 @@
   ],
   "message_id": 456,
   "slot": "2026-12-16 22 8 * * *"
+ },
+ {
+  "time_iso": "2026-12-16T12:41:13.256774+03:00",
+  "time": "16.12 12:41",
+  "rubric": "sanctions",
+  "form": "абсурд как явление",
+  "layout": "от цифры",
+  "optics": [
+   "теневой двойник",
+   "обратный эффект"
+  ],
+  "topic_key": "ukraine-wildberries-bank-war-finance-list",
+  "headline": "Украина внесла банк маркетплейса в список военного финансирования",
+  "fly": "Корзина двойного назначения",
+  "subhead": "Внутренние рублёвые переводы всё равно идут независимо от внешних реестров",
+  "final": "",
+  "actor": "wildberries bank",
+  "main_title": "Ukraine names Wildberries Bank on war-finance list, alleges drone purchases",
+  "sources": [
+   "https://www.intellinews.com/ukraine-names-wildberries-bank-on-war-finance-list-alleges-drone-purchases/",
+   "https://t.me/markettwits/397405"
+  ],
+  "message_id": 457,
+  "slot": "2026-12-16 37 9 * * *"
  }
 ]
