@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-09T10:44:10.311422+03:00",
-  "time": "09.12 10:44",
-  "rubric": "regulation",
-  "form": "абсурд как явление",
-  "layout": "от цифры",
-  "optics": [
-   "спектакль",
-   "обратный эффект"
-  ],
-  "topic_key": "rosprirodnadzor-marketpleysy-krasnoknizhnye-zveri",
-  "headline": "Маркетплейсы блокируют карточки с продажей диких животных",
-  "fly": "Редкий вид в корзине",
-  "subhead": "Сотня заблокированных объявлений не мешает выявлять новые случаи каждый месяц.",
-  "final": "",
-  "actor": "rosprirodnadzor",
-  "main_title": "Росприроднадзор призвал маркетплейсы блокировать продажу краснокнижных зверей",
-  "sources": [
-   "https://www.pnp.ru/social/rosprirodnadzor-prizval-marketpleysy-blokirovat-prodazhu-krasnoknizhnykh-zverey.html"
-  ],
-  "message_id": 385,
-  "slot": "2026-12-09 37 7 * * *"
- },
- {
   "time_iso": "2026-12-09T11:32:45.261998+03:00",
   "time": "09.12 11:32",
   "rubric": "analysis",
@@ -1676,5 +1653,26 @@
   ],
   "message_id": 455,
   "slot": "2026-12-16 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-16T11:44:09.869139+03:00",
+  "time": "16.12 11:44",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Обратный эффект",
+   "Лестница власти"
+  ],
+  "topic_key": "usa",
+  "headline": "Американские регуляторы снизили требования к капиталу крупнейших банков",
+  "fly": "Капитальный ремонт",
+  "final": "",
+  "main_title": "Divided Fed Finalizes Looser Capital Rules for Banks",
+  "sources": [
+   "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+   "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html"
+  ],
+  "message_id": 456,
+  "slot": "2026-12-16 22 8 * * *"
  }
 ]
