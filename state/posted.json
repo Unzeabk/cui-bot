@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-09T22:15:11.135860+03:00",
-  "time": "09.12 22:15",
-  "rubric": "settlements",
-  "form": "странная мелочь",
-  "layout": "от цифры",
-  "optics": [
-   "обратный эффект",
-   "теневой двойник"
-  ],
-  "topic_key": "rossiya-import-benzina-nayara-2026",
-  "headline": "Почему бензин для российских АЗС плывёт из Индии",
-  "fly": "Индийский крюк",
-  "subhead": "Морской маршрут в 26 тысяч километров покрывает лишь 1% внутреннего спроса",
-  "final": "",
-  "actor": "rosneft",
-  "main_title": "«Энергетический мост» длиной 26 000 км. Россия привлекла индийский НПЗ «Роснефти» для восполнения дефицита топлива",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/09/energeticheskiy-most-dlinoy-26-000-km-rossiya-privlekla-indiyskiy-npz-rosnefti-a813993",
-   "https://t.me/agentstvonews/18657",
-   "https://ru.themoscowtimes.com/2026/12/09/v-rossii-uskorilsya-rost-cen-na-benzin-posle-novoy-volny-udarov-po-npz-a813995"
-  ],
-  "message_id": 392,
-  "slot": "2026-12-09 7 19 * * *"
- },
- {
   "time_iso": "2026-12-10T00:40:51.777401+03:00",
   "time": "10.12 00:40",
   "rubric": "russia",
@@ -1671,5 +1646,29 @@
   ],
   "message_id": 462,
   "slot": "2026-12-16 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-12-17T00:43:40.644310+03:00",
+  "time": "17.12 00:43",
+  "rubric": "usa",
+  "form": "сухой тренд",
+  "layout": "от цифры",
+  "optics": [
+   "лестница власти",
+   "обменник"
+  ],
+  "topic_key": "fervo-us-loan-energy-secretary",
+  "headline": "Энергетика США поддержала кредитом фирму, связанную с министром",
+  "fly": "Свои люди",
+  "subhead": "Рынок встретил майское размещение компании падением, но государство нашло нужную сумму",
+  "final": "",
+  "actor": "fervo",
+  "main_title": "US extends $5bn loan to geothermal group with ties to energy secretary",
+  "sources": [
+   "https://www.ft.com/content/616c28ce-1be7-4025-b94b-0d6db58806f3?syn-25a6b1a6=1",
+   "https://news.am/ru/news/1081837"
+  ],
+  "message_id": 463,
+  "slot": "2026-12-17 37 21 * * *"
  }
 ]
