@@ -1,5 +1,158 @@
 [
  {
+  "kind": "analysis",
+  "time_iso": "2026-12-16T11:44:04.850328+03:00",
+  "rubric": "",
+  "fly": "Капитальный ремонт",
+  "headline": "Американские регуляторы снизили требования к капиталу крупнейших банков",
+  "subhead": "Базельская реформа задумывалась ради защиты от кризисов. В итоге Уолл-стрит получила право держать меньше резервов.",
+  "paragraphs": [
+   "Совместное заявление Федеральной резервной системы, Федеральной корпорации по страхованию вкладов (FDIC) и Управления контролера денежного обращения (OCC) от [10 декабря 2026 года](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm) подвело черту под многолетними спорами о нормах банковского капитала. Публикация финального регламента модернизации регулирования сопровождалась явным [расколом среди членов руководства ФРС](https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html). Принятие документа обнажило глубокие разногласия внутри самого регулятора относительно того, где именно пролегает грань между безопасностью системы и свободой банковского оперирования.",
+   "Финальные правила были призваны имплементировать завершающие элементы международной системы Базель III, разработка которой началась в ответ на последствия мирового финансового кризиса. Задуманная как инструмент жесткого связывания банковских рисков дополнительными резервами, реформа на выходе трансформировалась в документ, официально закрепляющий [более мягкие требования](https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html) к капиталу. Регулятивная инициатива, направленная на укрепление устойчивости, закончилась урезанием обязательных подушек безопасности.",
+   "Американские ведомства утверждают, что новая структура устраняет избыточную сложность и точнее привязывает нормативы к рискам, [сохраняя прочность](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm) всей банковской системы. В свою очередь, Уолл-стрит рассчитывает, что снизившиеся нормативные барьеры подстегнут выдачу новых займов. Критики же предупреждают о неизбежном [росте системных рисков](https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html) из-за сокращения запаса прочности крупнейших институтов.",
+   "{\n  \"text\": \"Утвержденный документ оставляет главный вопрос: каким образом международный стандарт антикризисной защиты превратился в механизм смягчения надзора. Пересмотр правил открывает этап, на котором риски потенциальных потрясений перекладываются с внутренних балансов банков на финансовую систему в целом.\"\n}",
+   "Между тем изначальная логика Базеля III строилась вокруг простого принципа: заставить кредитные организации аккумулировать собственные средства в тучные годы, чтобы государству не приходилось спасать их во время очередного кризиса. Больше пятнадцати лет международные регуляторы возводили защитный контур против чрезмерного финансового плеча. Однако финальный компромисс американских ведомств практически полностью воспроизвел мартовские предложения, которые изначально вызывали споры из-за явного курса на смягчение.",
+   "В тексте совместного релиза надзорные органы открыто признают неизбежный итог пересмотра правил: совокупные требования к капиталу пойдут на спад сразу на всех уровнях банковской пирамиды. Для крупнейших транснациональных банков, от устойчивости которых зависит мировой рынок, нормативы ожидает умеренное снижение. Регуляторы сопроводили это отдельным правилом об оценке системного риска для банковских холдингов, но вектор остался прежним: самые влиятельные игроки получили возможность освободить часть ресурсов.",
+   "Для менее крупных институтов масштаб нормативных уступок оказался еще щедрее. Федеральные агентства прямо прогнозируют ощутимое сокращение обязательного капитала для региональных и малых банков, связывая этот шаг с традиционным характером их кредитной деятельности. Регуляторы посчитали классическую выдачу займов менее рискованной практикой по сравнению с операциями гигантов Уолл-стрит, поэтому удержание повышенных резервов объявили избыточным бременем для местного рынка.",
+   "В результате многолетняя кампания по внедрению базельских стандартов завершилась официальным отступлением финансового надзора. Федеральные ведомства предпочли разменять запас системной прочности на сиюминутное стимулирование деловой активности и выдачи займов. Финальный документ оставил кредитные организации с урезанным защитным буфером, превратив международный инструмент защиты в удобное обоснование для снижения требований к собственным средствам банков.",
+   "Главный механизм смягчения надзорного давления заложен в перестройке самой методологии оценки банковских рисков. Для крупнейших транснациональных финансовых групп ФРС и сопутствующие агентства упразднили обязанность проводить расчеты капитала по [двум параллельным наборам](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm) моделей. Переход гигантов Уолл-стрит на единый калиброванный расчет существенно снижает нормативную сложность и пересматривает параметры учета кредитных, рыночных и операционных угроз. В итоге банки избавились от необходимости удерживать двойное резервирование под одни и те же активы, что открывает прямой путь к высвобождению ликвидности.",
+   "Второй рычаг нормативной разрядки регуляторы направили в сегмент первичного жилищного рынка. Финальные правила модифицируют требования к капиталу при выдаче и обслуживании ипотечных кредитов, чтобы ликвидировать [дестимулирующие факторы](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm) для банковского сектора. Регулятивные органы прямо рассчитывают, что снижение нагрузки на капитал подстегнет выдачу новых займов и расширит ипотечный портфель банков. Однако ослабление норм резервирования под залоговые бумаги означает, что институты будут встречать возможные колебания цен на жилье с меньшим запасом прочности.",
+   "Дополнительный компромисс надзорные органы предусмотрели для средних и крупных игроков с активами от [100 млрд долларов](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm). Новый регламент требует обязательного учета нереализованной переоценки ценных бумаг в структуре капитала, закрывая уязвимость, проявившуюся во время банковских банкротств 2023 года. На бумаге эта мера ужесточает контроль над скрытыми убытками по портфелям облигаций. Но регуляторы сразу же сгладили ее влияние, введя для вновь подпадающих под правило банков длинные переходные периоды.",
+   "В совокупности эти шаги оформляют перераспределение регуляторного давления внутри всей системы. Отмена двойных стандартов оценки рисков, ипотечные послабления и отсрочки по учету бумажных убытков позволили банкам существенно расширить поле для манёвра. Регуляторы предложили рынку понятный механизм снижения издержек, оставив за скобками вопрос о том, кто именно будет оплачивать последствия в случае резкого ухудшения макроэкономической конъюнктуры.",
+   "Главный аргумент регуляторов и Уолл-стрит в пользу текущего смягчения строится на объеме подушки безопасности, сформированной за полтора десятилетия после Великой рецессии. С момента финансового кризиса 2008 года крупнейшие американские банки более чем удвоили объем капитала, нарастив совокупные резервы свыше чем на 1 трлн долларов. В ФРС и корпоративных штаб-квартирах этот накопленный ресурс считают вполне достаточным для покрытия любых вероятных потрясений. Логика регуляторов проста: избыточный капитал, запертый в резервах ради соблюдения формальных метрик, перестает работать на экономику, тогда как его высвобождение способно напрямую подстегнуть корпоративное и потребительское кредитование.",
+   "{\n  \"text\": \"Критики реформы предлагают взглянуть на ту же цифру под противоположным углом. Оппоненты смягчения указывают, что триллионный прирост капитала стал прямой причиной, по которой банковский сектор выстоял во время пандемии и резкого взлета процентных ставок, и его нельзя считать случайным излишком. Истончение регуляторных буферов даже на несколько процентов существенно снижает способность крупнейших институтов поглощать неожиданные убытки по кредитным и торговым портфелям. Попытка подстегнуть кредитную активность за счет снижения требований к собственным средствам банков выглядит как осознанный обмен долгосрочной системной стабильности на краткосрочные показатели выдачи займов.\"\n}",
+   "Этот конфликт вскрывает традиционную асимметрию финансового надзора: акционеры и менеджмент банков получают немедленную выгоду от роста рентабельности капитала, а цена возможных ошибок перекладывается на государственную систему страхования. Сокращение обязательных резервов повышает системные риски для всего финансового сектора ради защиты маржи банковского бизнеса. Когда регулятор соглашается снизить планку прочности в угоду кредитной экспансии, он неизбежно превращает подушку безопасности из инструмента защиты от кризисов в ресурс для корпоративного роста.",
+   "Впрочем, немедленного потрясения финансовая система не почувствует: утвержденный регуляторами регламент вступит в силу только с 1 января 2028 года. Для целого ряда ключевых положений предусмотрены дополнительные переходные этапы, растягивающие адаптацию еще на несколько лет. Подобный временной лаг дает финансовым институтам возможность заблаговременно перестроить управление ликвидностью и оптимизировать структуры балансов. Однако отложенный запуск лишь переносит развязку: ослабленные нормативы начнут работать именно тогда, когда текущий цикл макроэкономической стабильности может смениться очередной фазой турбулентности.",
+   "При этом в новом документе есть оговорка, которая формально закрывает главную уязвимость предыдущих лет. Обязательный учет нереализованных убытков по ценным бумагам в регуляторном капитале ликвидирует дыру, потопившую в 2023 году несколько крупных американских банков. Требование отражать обесценение портфелей облигаций лишает менеджмент возможности прятать рыночные риски за бухгалтерскими уловками. Это повышает прозрачность отчетности и вынуждает банки точнее оценивать процентные угрозы.",
+   "Однако этот элемент жесткого надзора внедряется с существенными льготами для вновь подпадающих под него институтов с активами от 100 млрд долларов. Длинные переходные периоды размывают защитный эффект нормы, позволяя банкам растянуть признание бумажных потерь на годы. В результате самый строгий пункт новых правил адаптирован так, чтобы не создавать немедленной нагрузки на капитал и не ограничивать текущую операционную деятельность.",
+   "В конечном счете многолетняя трансформация стандартов Базель III завершилась компромиссом, где соображения кредитной экспансии перевесили жесткие антикризисные приоритеты. Американские надзорные органы согласились сместить баланс регуляторной политики от накопления подушек безопасности к стимулированию банковского бизнеса. Новые правила оставляют систему с меньшим запасом прочности, перекладывая главный риск с корпоративных балансов на общую устойчивость финансовой архитектоники."
+  ],
+  "final": "",
+  "topic_key": "usa",
+  "message_id": 456,
+  "cover": "cover-analysis-20261216-1139.jpg",
+  "telegraph": "https://cuibono.press/p/2026-12-16-usa",
+  "place": {
+   "name": "Вашингтон",
+   "lat": 38.9,
+   "lon": -77.04,
+   "scale": "city"
+  },
+  "seo_title": "Американские регуляторы снизили требования к капиталу банков 2026",
+  "seo_description": "ФРС США и другие ведомства снизили требования к капиталу крупнейших банков. Реформа Базель III смягчила нормативы резервов для Уолл-стрит.",
+  "entities": [
+   {
+    "name": "Федеральная резервная система",
+    "type": "org"
+   },
+   {
+    "name": "Уолл-стрит",
+    "type": "topic"
+   },
+   {
+    "name": "Базель III",
+    "type": "instrument"
+   }
+  ],
+  "visuals": {
+   "blocks": [
+    {
+     "quote": "Принятие документа обнажило глубокие разногласия внутри самого регулятора относительно того, где именно пролегает грань между безопасностью системы и свободой банковского оперирования.",
+     "who": "Совместное заявление ФРС, FDIC и OCC",
+     "type": "doc",
+     "para": 0,
+     "source": ""
+    },
+    {
+     "title": "Кто выиграет от смягчения норм",
+     "wins": [
+      {
+       "name": "Уолл-стрит",
+       "why": "рассчитывает на рост выдачи новых займов при снижении барьеров"
+      },
+      {
+       "name": "Банки",
+       "why": "получают право держать меньше резервов"
+      }
+     ],
+     "pays": [
+      {
+       "name": "Финансовая система",
+       "why": "принимает на себя рост системных рисков из-за запаса прочности"
+      }
+     ],
+     "type": "players",
+     "para": 2,
+     "source": ""
+    }
+   ],
+   "v": 11,
+   "r": 6
+  },
+  "en": {
+   "title": "American regulators lower capital requirements for the largest banks",
+   "subtitle": "The Basel reform was conceived to protect against crises. In the end, Wall Street won the right to hold smaller reserves.",
+   "description": "US financial regulators have finalised weaker capital rules under Basel III, easing reserve requirements for Wall Street and regional banks.",
+   "paragraphs": [
+    "A joint statement by the Federal Reserve, the Federal Deposit Insurance Corporation (FDIC) and the Office of the Comptroller of the Currency (OCC) on [10 December 2026](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm) drew a line under years of debate over bank capital rules. The publication of the final regulatory framework was accompanied by a clear [split among the Fed's governors](https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html). The adoption of the document exposed deep divisions within the regulator itself over where the line lies between systemic safety and banks' operational freedom.",
+    "The final rules were intended to implement the remaining elements of the international Basel III framework, drawn up in response to the global financial crisis. Conceived as a tool to tie bank risks tightly to additional reserves, the reform ultimately produced a document that officially codifies [weaker capital requirements](https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html). A regulatory initiative designed to strengthen resilience ended up cutting mandatory safety buffers.",
+    "American agencies argue that the new structure eliminates redundant complexity and aligns rules more closely with risk, [preserving the strength](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm) of the banking system as a whole. Wall Street expects lower regulatory hurdles to boost new lending. Critics warn of an inevitable [increase in systemic risk](https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html) as the safety margins of the largest institutions shrink.",
+    "The approved document leaves a central question unanswered: how an international standard of crisis protection turned into a mechanism for regulatory easing. The revision marks a shift in which the risk of potential shocks is transferred from banks' own balance-sheets to the wider financial system.",
+    "The original logic of Basel III rested on a simple principle: forcing lenders to build up capital during fat years so that governments would not have to bail them out in the next crisis. For more than 15 years international regulators constructed a buffer against excessive leverage. Yet the final compromise by American agencies largely mirrored proposals made in March, which had sparked controversy from the outset because of their clear lean towards deregulation.",
+    "In their joint statement, supervisors openly acknowledge the outcome: aggregate capital requirements will fall across all levels of the banking hierarchy. For the largest global banks, whose stability underpins world markets, rules will see a modest easing. Regulators accompanied this with a separate rule on assessing systemic risk for bank holding companies, but the direction remains unchanged: the most powerful institutions have been allowed to free up resources.",
+    "For smaller institutions, the regulatory concessions are even more generous. Federal agencies explicitly project a noticeable reduction in required capital for regional and smaller banks, attributing the move to the traditional nature of their lending. Regulators deemed classic loan origination less risky than the activities of Wall Street giants, declaring higher reserves an unnecessary burden on local markets.",
+    "A years-long campaign to implement Basel standards has ended in an official retreat by financial supervisors. Federal agencies chose to trade systemic resilience for a short-term boost to business activity and lending. The final document leaves lenders with trimmed buffers, turning an international crisis-prevention tool into a convenient pretext for lowering capital requirements.",
+    "The main mechanism easing supervisory pressure lies in the overhaul of risk-assessment methodologies. For the largest global financial groups, the Fed and fellow agencies have scrapped the requirement to calculate capital under [two parallel sets](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm) of models. Moving Wall Street giants to a single calibrated calculation significantly reduces regulatory complexity and revises how credit, market and operational risks are measured. Banks are no longer required to hold duplicate reserves against the same assets, opening a clear path to freeing up liquidity.",
+    "A second lever of relaxation targets the primary housing market. The final rules modify capital requirements for originating and servicing mortgages to eliminate [disincentives](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm) for banks. Regulators explicitly expect lower capital charges to encourage lending and expand mortgage portfolios. Yet weaker reserve requirements against collateralised assets mean institutions will face potential house-price fluctuations with smaller buffers.",
+    "Supervisors offered a further concession to medium-sized and large institutions with assets of at least [$100bn](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm). The new framework mandates the inclusion of unrealised gains and losses on securities in regulatory capital, closing a vulnerability exposed by bank failures in 2023. On paper, this tightens control over hidden losses in bond portfolios. But regulators promptly softened its impact by granting newly covered banks extended transition periods.",
+    "Taken together, these measures redistribute regulatory pressure across the system. Scrapping dual risk models, granting mortgage relief and delaying the recognition of paper losses give banks considerably more room for manoeuvre. Regulators have handed the market a clear cost-reduction mechanism, leaving unaddressed the question of who will pay if macroeconomic conditions deteriorate sharply.",
+    "The main argument made by regulators and Wall Street for the easing relies on the size of the buffer built up over the decade and a half since the Great Recession. Since the 2008 financial crisis, America's largest banks have more than doubled their capital, adding more than $1trn in total reserves. At the Fed and in corporate boardrooms, this accumulated capital is considered sufficient to absorb any likely shocks. The regulators' logic is straightforward: excess capital locked up to satisfy formal metrics stops working for the economy, whereas releasing it could directly boost corporate and consumer lending.",
+    "Critics of the reform view the same figure differently. Opponents of easing argue that the $1trn capital build-up was the precise reason the banking sector survived the pandemic and the sharp rise in interest rates, and should not be treated as a casual surplus. Thinning regulatory buffers by even a few percentage points significantly reduces the ability of the largest institutions to absorb unexpected credit and trading losses. Trying to spur lending by weakening capital rules looks like a deliberate swap of long-term systemic stability for short-term loan figures.",
+    "The dispute highlights a familiar asymmetry in financial supervision: bank shareholders and executives reap immediate benefits from higher returns on capital, while the cost of potential mistakes shifts to state insurance schemes. Lowering mandatory reserves increases systemic risk across the financial sector to protect bank margins. When a supervisor agrees to lower the bar for resilience in pursuit of credit expansion, it inevitably converts a crisis buffer into a resource for corporate growth.",
+    "The financial system will not feel an immediate shock: the rules approved by regulators will take effect only on 1 January 2028. Several key provisions include phased transition periods, stretching adaptation over several more years. This lag gives institutions time to restructure liquidity management and optimise balance-sheets. Yet delaying implementation merely postpones the reckoning: relaxed rules will take effect just as current macroeconomic stability could give way to renewed turbulence.",
+    "The new document does contain a clause that formally addresses a key vulnerability exposed in recent years. The mandatory inclusion of unrealised losses on securities in regulatory capital plugs the hole that sank several large American banks in 2023. Requiring lenders to reflect mark-to-market declines in bond portfolios prevents executives from hiding market risk behind accounting tricks. This improves reporting transparency and forces banks to measure interest-rate risk more accurately.",
+    "Yet this element of tougher supervision comes with significant concessions for newly covered institutions with assets of at least $100bn. Extended transition periods dilute the protective impact, allowing banks to stretch out the recognition of paper losses over years. As a result, the strictest provision of the new rules has been tailored to avoid immediate strain on capital or constraints on daily operations.",
+    "In the end, the long-running implementation of Basel III standards has concluded with a compromise in which credit expansion outweighed strict crisis-prevention priorities. American supervisors have agreed to shift regulatory policy away from building safety buffers towards stimulating banking activity. The new rules leave the system with smaller margins of safety, shifting primary risk from corporate balance-sheets to the broader stability of the financial architecture."
+   ],
+   "model": "gemini-3.6-flash",
+   "visuals": {
+    "blocks": [
+     {
+      "quote": "Adopting the document exposed deep divisions within the regulator itself over where the line is drawn between systemic safety and banking freedom.",
+      "who": "Joint statement by the Fed, FDIC and OCC",
+      "type": "doc",
+      "para": 0,
+      "source": ""
+     },
+     {
+      "title": "Who benefits from the easing of rules",
+      "wins": [
+       {
+        "name": "Wall Street",
+        "why": "expects lending to pick up as barriers fall"
+       },
+       {
+        "name": "Banks",
+        "why": "gain the right to hold fewer reserves"
+       }
+      ],
+      "pays": [
+       {
+        "name": "Financial system",
+        "why": "takes on higher systemic risk due to lower buffers"
+       }
+      ],
+      "type": "players",
+      "para": 2,
+      "source": ""
+     }
+    ],
+    "place": null
+   },
+   "vis_key": "[[{\"para\": 0, \"quote\": \"Принятие документа обнажило глубокие разногласия внутри самого регулятора относительно того, где именно пролегает грань между безопасностью системы и свободой банковского оперирования.\", \"source\": \"\", \"type\": \"doc\", \"who\": \"Совместное заявление ФРС, FDIC и OCC\"}, {\"para\": 2, \"pays\": [{\"name\": \"Финансовая система\", \"why\": \"принимает на себя рост системных рисков из-за запаса прочности\"}], \"source\": \"\", \"title\": \"Кто выиграет от смягчения норм\", \"type\": \"players\", \"wins\": [{\"name\": \"Уолл-стрит\", \"why\": \"рассчитывает на рост выдачи новых займов при снижении барьеров\"}, {\"name\": \"Банки\", \"why\": \"получают право держать меньше резервов\"}]}], null]"
+  }
+ },
+ {
   "kind": "note",
   "time_iso": "2026-12-16T10:46:49.388743+03:00",
   "rubric": "regions",
@@ -23726,37 +23879,37 @@
    "blocks": [],
    "places": [
     {
-     "name": "НАССАУ",
-     "lat": 25.048,
-     "lon": -77.3554,
+     "name": "GEORGE TOWN",
+     "lat": 19.3,
+     "lon": -81.38,
      "scale": "country"
     },
     {
-     "name": "БЕЛГРАД",
-     "lat": 44.7866,
-     "lon": 20.4489,
+     "name": "BELGRADE",
+     "lat": 44.8186,
+     "lon": 20.4581,
      "scale": "country"
     },
     {
-     "name": "НИЖНИЙ НОВГОРОД",
+     "name": "NIZHNY NOVGOROD",
      "lat": 56.3269,
      "lon": 44.0059,
      "scale": "country"
     },
     {
-     "name": "МОСКВА",
+     "name": "MOSCOW",
      "lat": 55.7558,
      "lon": 37.6173,
      "scale": "country"
     },
     {
-     "name": "ТАШКЕНТ",
+     "name": "TASHKENT",
      "lat": 41.2995,
      "lon": 69.2401,
      "scale": "country"
     },
     {
-     "name": "АНКАРА",
+     "name": "ANKARA",
      "lat": 39.9334,
      "lon": 32.8597,
      "scale": "country"
