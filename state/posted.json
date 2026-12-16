@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-09T17:11:45.839227+03:00",
-  "time": "09.12 17:11",
-  "rubric": "sanctions",
-  "form": "вопрос",
-  "layout": "от цифры",
-  "optics": [
-   "обратный эффект",
-   "лестница власти"
-  ],
-  "topic_key": "zapadnye-kompanii-nalogi-rossiya-2026",
-  "headline": "Западный бизнес заплатил в российский бюджет 80 миллиардов долларов",
-  "fly": "Плата за присутствие",
-  "subhead": "Шестнадцать из двадцати крупнейших иностранных налогоплательщиков базируются в странах «семёрки» и Евросоюза.",
-  "final": "",
-  "actor": "the times",
-  "main_title": "The Times: Оставшиеся в России западные компании заплатили $80 млрд налогов в бюджет Путина с начала войны",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/09/the-times-ostavshiesya-v-rossii-zapadnye-kompanii-zaplatili-80-mlrd-nalogov-v-a813967",
-   "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
-  ],
-  "message_id": 389,
-  "slot": "2026-12-09 7 14 * * *"
- },
- {
   "time_iso": "2026-12-09T19:43:07.885224+03:00",
   "time": "09.12 19:43",
   "rubric": "postsoviet",
@@ -1675,5 +1651,29 @@
   ],
   "message_id": 459,
   "slot": "2026-12-16 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-16T19:46:21.725776+03:00",
+  "time": "16.12 19:46",
+  "rubric": "property",
+  "form": "сухой тренд",
+  "layout": "от цифры",
+  "optics": [
+   "лестница власти",
+   "обменник"
+  ],
+  "topic_key": "leonardo-sirena-travel-prigovor-nacionalizaciya",
+  "headline": "Топ-менеджеры разработчика системы Leonardo получили реальные сроки",
+  "fly": "Код отпуска",
+  "subhead": "Суд отправил в колонию бывших вице-президентов компании, активы которой ранее перешли в доход государства",
+  "final": "",
+  "actor": "leonardo",
+  "main_title": "Бывших топ-менеджеров разработчика системы бронирования Leonardo приговорили к колонии",
+  "sources": [
+   "https://www.fontanka.ru/2026/12/16/76838366/",
+   "https://theins.ru/news/300734"
+  ],
+  "message_id": 460,
+  "slot": "2026-12-16 37 16 * * *"
  }
 ]
