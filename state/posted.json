@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-10T00:40:51.777401+03:00",
-  "time": "10.12 00:40",
-  "rubric": "russia",
-  "form": "сухой тренд",
-  "layout": "от предмета",
-  "optics": [
-   "лестница власти",
-   "сдвиг горизонта"
-  ],
-  "topic_key": "nabuillina-srok-popravki-2026",
-  "headline": "В России подготовили поправки для продления полномочий Набиуллиной",
-  "fly": "Несменяемый курс",
-  "subhead": "Вопрос о преемственности политики регулятора предложили решать на самом верху",
-  "final": "",
-  "actor": "minpromtorg",
-  "main_title": "Reuters: РФ подготовила поправки для продления полномочий Набиуллиной",
-  "sources": [
-   "https://www.vedomosti.ru/finance/news/2026/12/08/1418939-podgotovila-popravki"
-  ],
-  "message_id": 393,
-  "slot": "2026-12-10 37 21 * * *"
- },
- {
   "time_iso": "2026-12-10T02:41:17.681037+03:00",
   "time": "10.12 02:41",
   "rubric": "abroad",
@@ -1670,5 +1647,30 @@
   ],
   "message_id": 463,
   "slot": "2026-12-17 37 21 * * *"
+ },
+ {
+  "time_iso": "2026-12-17T02:49:00.659754+03:00",
+  "time": "17.12 02:49",
+  "rubric": "postsoviet",
+  "form": "вопрос",
+  "layout": "от развязки",
+  "optics": [
+   "спектакль",
+   "обменник"
+  ],
+  "topic_key": "baku-moscow-colonial-feud",
+  "headline": "Зачем Баку предъявил Москве счёт за имперское прошлое?",
+  "fly": "По бакинскому счёту",
+  "subhead": "МИД России ответил протестом на «призывы к сепаратизму». Но влиять на Баку Кремлю становится всё сложнее.",
+  "final": "",
+  "actor": "azerbaijan",
+  "main_title": "Azerbaijan sparks new feud with Russia",
+  "sources": [
+   "https://eurasianet.org/azerbaijan-sparks-new-feud-with-russia",
+   "https://eurasianet.org/beyond-south-caucasus-azerbaijans-expanding-eurasian-role",
+   "https://www.intellinews.com/chiles-revived-falklands-cargo-route-tests-reach-of-argentinas-malvinas-sanctions-bill/"
+  ],
+  "message_id": 464,
+  "slot": "2026-12-17 37 23 * * *"
  }
 ]
