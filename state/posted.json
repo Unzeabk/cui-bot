@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-10T17:14:58.962880+03:00",
-  "time": "10.12 17:14",
-  "rubric": "finance",
-  "form": "вопрос",
-  "layout": "от цифры",
-  "optics": [
-   "обменник",
-   "разумные по одному"
-  ],
-  "topic_key": "vklady-protiv-ipoteki-2026",
-  "headline": "Почему вклады под 14% побеждают дешевеющую ипотеку",
-  "fly": "Кому квадрат, кому процент",
-  "subhead": "Пока застройщики и банки спорят о ценах, сбережения скупают свободную ликвидность",
-  "final": "",
-  "actor": "minec",
-  "main_title": "Чиновники, ЦБ и банки признали снижение доступности жилья, но не нашли виноватых",
-  "sources": [
-   "https://frankmedia.ru/320712",
-   "https://www.finmarket.ru/main/article/6767082"
-  ],
-  "message_id": 399,
-  "slot": "2026-12-10 7 14 * * *"
- },
- {
   "time_iso": "2026-12-10T19:40:32.500855+03:00",
   "time": "10.12 19:40",
   "rubric": "business",
@@ -1695,5 +1671,30 @@
   ],
   "message_id": 470,
   "slot": "2026-12-17 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-17T19:43:34.100358+03:00",
+  "time": "17.12 19:43",
+  "rubric": "newmarkets",
+  "form": "вопрос",
+  "layout": "от предмета",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "rossiya-solnechnaya-energetika-kyrgyzstan",
+  "headline": "Как российские панели осветили киргизский курорт",
+  "fly": "Свет с востока",
+  "subhead": "В Иссык-Кульской области заработала крупнейшая в регионе солнечная станция.",
+  "final": "",
+  "actor": "rosatom",
+  "main_title": "Россия укрепилась на рынке возобновляемой энергетики Центральной Азии",
+  "sources": [
+   "https://www.vedomosti.ru/politics/articles/2026/12/17/1421476-rossiya-ukrepilas-na-rinke-energetiki",
+   "https://www.intellinews.com/angola-authorises-tender-for-400kv-power-line-linking-its-grid-with-namibia/",
+   "https://lenta.ru/news/2026/12/17/v-rossii-utverdili-sroki-provedeniya-oge-i-ege-v-2027-godu/"
+  ],
+  "message_id": 471,
+  "slot": "2026-12-17 37 16 * * *"
  }
 ]
