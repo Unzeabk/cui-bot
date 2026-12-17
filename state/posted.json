@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-10T19:40:32.500855+03:00",
-  "time": "10.12 19:40",
-  "rubric": "business",
-  "form": "сухой тренд",
-  "layout": "от предмета",
-  "optics": [
-   "предел физики",
-   "разумные по одному"
-  ],
-  "topic_key": "m-video-bankrotstvo-dolg-2026",
-  "headline": "Крупнейший продавец техники столкнулся с угрозой банкротства",
-  "fly": "Меньше света",
-  "subhead": "Задолженность перед поставщиками и банками достигла рекордных масштабов на фоне падения продаж",
-  "final": "",
-  "actor": "mvideo",
-  "main_title": "Крупнейшая в России сеть электроники оказалась на грани банкротства после убытков на 100 миллиардов рублей",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/10/krupneyshaya-v-rossii-set-elektroniki-okazalas-na-grani-bankrotstva-posle-a814082"
-  ],
-  "message_id": 400,
-  "slot": "2026-12-10 37 16 * * *"
- },
- {
   "time_iso": "2026-12-10T22:11:09.748264+03:00",
   "time": "10.12 22:11",
   "rubric": "regulation",
@@ -1696,5 +1673,25 @@
   ],
   "message_id": 471,
   "slot": "2026-12-17 37 16 * * *"
+ },
+ {
+  "time_iso": "2026-12-17T20:57:23.241163+03:00",
+  "time": "17.12 20:57",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "budget",
+  "headline": "Военные расходы съедают ресурсы дешёвой еды",
+  "fly": "Военный бюджет",
+  "final": "",
+  "main_title": "Военные расходы России в 2026 году выросли до 8% ВВП, хотя Белоусов обещал их не увеличивать",
+  "sources": [
+   "https://t.me/thebell_io/40287",
+   "https://ru.themoscowtimes.com/2026/12/17/v-rossii-vpervye-s-1990-h-nachalo-padat-proizvodstvo-myasa-dlya-bednyh-a814566",
+   "https://t.me/thebell_io/40290",
+   "https://www.themoscowtimes.com/2026/12/17/eu-eases-banking-restrictions-for-russians-lawfully-in-the-bloc-without-a812556"
+  ],
+  "message_id": 472,
+  "slot": "2026-12-17 52 17 * * *"
  }
 ]
