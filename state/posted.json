@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-10T11:32:34.552949+03:00",
-  "time": "10.12 11:32",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Теневой двойник",
-   "Спектакль"
-  ],
-  "topic_key": "tech",
-  "headline": "Глава Nvidia отказался от зарплаты ради сохранения поста",
-  "fly": "Широко закрытые глаза",
-  "final": "",
-  "main_title": "Nasdaq 100 Futures Fall as Nscale’s Cash Crunch Hits Sentiment",
-  "sources": [
-   "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment",
-   "https://thebell.io/yandeks-vernul-prognoz-operatsionnoy-pribyli-posle-atak-nadata-tsentry",
-   "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-   "https://en.mercopress.com/2026/12/10/nvidia-cuts-jensen-huang-s-salary-to-1-and-warns-of-possible-fines-over-taiwan-sales?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "https://t.me/thebell_io/40189",
-   "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1"
-  ],
-  "message_id": 397,
-  "slot": "2026-12-10 22 8 * * *"
- },
- {
   "time_iso": "2026-12-10T12:49:01.852237+03:00",
   "time": "10.12 12:49",
   "rubric": "economy",
@@ -1694,5 +1669,29 @@
   ],
   "message_id": 468,
   "slot": "2026-12-17 22 8 * * *"
+ },
+ {
+  "time_iso": "2026-12-17T12:45:13.523736+03:00",
+  "time": "17.12 12:45",
+  "rubric": "abroad",
+  "form": "абсурд как явление",
+  "layout": "от цифры",
+  "optics": [
+   "сдвиг горизонта",
+   "лестница власти"
+  ],
+  "topic_key": "aliexpress-nds-tamozhnya",
+  "headline": "Заказанный в декабре товар может подорожать на январской таможне",
+  "fly": "Таможня берёт добро",
+  "subhead": "Дата заказа больше ничего не значит. Всё решит скорость работы почты.",
+  "final": "",
+  "actor": "aliexpress",
+  "main_title": "AliExpress предупредил россиян о подорожании зарубежных товаров. С 1 января начнёт действовать налог в размере 22% на импортные…",
+  "sources": [
+   "https://t.me/banksta/107780",
+   "https://www.e1.ru/text/economics/2026/12/17/76839533/"
+  ],
+  "message_id": 469,
+  "slot": "2026-12-17 37 9 * * *"
  }
 ]
