@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-10T22:11:09.748264+03:00",
-  "time": "10.12 22:11",
-  "rubric": "regulation",
-  "form": "абсурд как явление",
-  "layout": "от цифры",
-  "optics": [
-   "козёл отпущения",
-   "обратный эффект"
-  ],
-  "topic_key": "birzhevaya-sessiya-toplivo-azs-2026",
-  "headline": "Выдавливание трейдеров не остановило подорожание бензина",
-  "fly": "Третий лишний",
-  "subhead": "Чиновники хотят пустить на биржу только заправки с зафиксированными ценами, но мелким АЗС не под силу покупать бензин цистернами.",
-  "final": "",
-  "actor": "spimtsb",
-  "main_title": "Бензин объезжает посредников // Для покупателей топлива готовят отдельную секцию на бирже",
-  "sources": [
-   "https://www.kommersant.ru/doc/9168432",
-   "https://t.me/russianmacro/23846"
-  ],
-  "message_id": 401,
-  "slot": "2026-12-10 7 19 * * *"
- },
- {
   "time_iso": "2026-12-11T00:40:06.037656+03:00",
   "time": "11.12 00:40",
   "rubric": "newmarkets",
@@ -1719,5 +1695,29 @@
   ],
   "message_id": 473,
   "slot": "2026-12-17 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-12-18T00:43:58.536955+03:00",
+  "time": "18.12 00:43",
+  "rubric": "regions",
+  "form": "неожиданная география",
+  "layout": "от цифры",
+  "optics": [
+   "предел физики",
+   "спектакль"
+  ],
+  "topic_key": "oteko-ammiak-krasnodar-spik",
+  "headline": "Краснодарский край строит аммиачный комплекс на 1,7 трлн рублей",
+  "fly": "Дорогое удовольствие",
+  "subhead": "Инвестор подписал специнвестконтракты, но энергоресурсы и рынки сбыта пока не найдены.",
+  "final": "",
+  "actor": "oeteko",
+  "main_title": "ОТЭКО вложит 1,7 трлн рублей в производство аммиака и карбамида",
+  "sources": [
+   "https://www.vedomosti.ru/business/articles/2026/12/18/1421825-oteko-vlozhit-v-proizvodstvo-ammiaka",
+   "https://www.vedomosti.ru/business/articles/2026/12/17/1421848-ideya-investsbora-dlya-rasshivki-uzkih-mest"
+  ],
+  "message_id": 474,
+  "slot": "2026-12-18 37 21 * * *"
  }
 ]
