@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-10T02:41:17.681037+03:00",
-  "time": "10.12 02:41",
-  "rubric": "abroad",
-  "form": "конец явления",
-  "layout": "от развязки",
-  "optics": [
-   "спектакль",
-   "жертвенная бухгалтерия"
-  ],
-  "topic_key": "estonia-real-estate-ban-russians-2026",
-  "headline": "Эстония закрыла покупку недвижимости россиянам без постоянного ВНЖ",
-  "fly": "Дверь на засов",
-  "subhead": "Запрет не затронет аренду и больше 70 тысяч граждан России с бессрочным правом на проживание.",
-  "final": "",
-  "actor": "riigikogu",
-  "main_title": "Россиянам и белорусам без долгосрочного ВНЖ Эстонии запретили приобретать недвижимость в стране",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/10/rossiyanam-i-belorusam-bez-dolgosrochnogo-vnzh-estonii-zapretili-priobretat-a813999",
-   "https://theins.ru/news/300469",
-   "https://meduza.io/news/2026/12/09/estoniya-zapretit-rossiyanam-bez-vida-na-zhitelstvo-pokupat-nedvizhimost-v-strane-takie-zhe-zaprety-deystvuyut-v-litve-i-latvii"
-  ],
-  "message_id": 394,
-  "slot": "2026-12-10 37 23 * * *"
- },
- {
   "time_iso": "2026-12-10T05:13:07.772838+03:00",
   "time": "10.12 05:13",
   "rubric": "usa",
@@ -1672,5 +1647,30 @@
   ],
   "message_id": 464,
   "slot": "2026-12-17 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-17T05:11:09.997212+03:00",
+  "time": "17.12 05:11",
+  "rubric": "property",
+  "form": "чему учит",
+  "layout": "от цифры",
+  "optics": [
+   "обратный эффект",
+   "слепое пятно"
+  ],
+  "topic_key": "genprokuratura-nalogi-byvshie-vladelcy-nacionalizaciya",
+  "headline": "Чему учат госказну изъятые активы на триллионы рублей",
+  "fly": "Посчитали — прослезились",
+  "subhead": "Генпрокуратура забрала около сотни компаний, но обнаружила, что вместе с ними приходят налоговые долги.",
+  "final": "",
+  "actor": "genprokuratura",
+  "main_title": "Генпрокуратура предложила заставить бывших владельцев национализированных компаний доплатить за них налоги",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/16/genprokuratura-predlozhila-zastavit-byvshih-vladelcev-nacionalizirovannyh-a814477",
+   "https://www.kommersant.ru/doc/9186835",
+   "https://thebell.io/putin-vyvel-aktivy-akzo-nobel-iz-pod-vremennogo-upravleniya"
+  ],
+  "message_id": 465,
+  "slot": "2026-12-17 7 2 * * *"
  }
 ]
