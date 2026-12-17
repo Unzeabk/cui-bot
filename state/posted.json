@@ -1671,5 +1671,30 @@
   ],
   "message_id": 466,
   "slot": "2026-12-17 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-17T10:43:39.964488+03:00",
+  "time": "17.12 10:43",
+  "rubric": "postsoviet",
+  "form": "вопрос",
+  "layout": "от развязки",
+  "optics": [
+   "спектакль",
+   "обменник"
+  ],
+  "topic_key": "vkusno-i-tochka-bishkek-first-abroad",
+  "headline": "Как в Бишкеке открылся первый ресторан Вкусно и точка",
+  "fly": "Кино и немцы",
+  "subhead": "Проект в здании бывшего кинотеатра ведет местный франчайзи.",
+  "final": "",
+  "actor": "vkusno i tochka",
+  "main_title": "«Вкусно — и точка» открыла первый ресторан за рубежом",
+  "sources": [
+   "https://www.rbc.ru/society/17/12/2026/6b2390922a9409bb904646b8",
+   "https://www.dw.com/ru/словакия-и-венгрия-разблокировали-переговоры-о-вступлении-украины-в-ес/a-80246526?maca=rus-rss-ru-all-1126-rdf",
+   "https://meduza.io/news/2026/12/17/vengriya-i-slovakiya-razblokirovali-peregovory-o-vstuplenii-ukrainy-v-evrosoyuz"
+  ],
+  "message_id": 467,
+  "slot": "2026-12-17 37 7 * * *"
  }
 ]
