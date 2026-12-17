@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-10T10:39:50.155029+03:00",
-  "time": "10.12 10:39",
-  "rubric": "business",
-  "form": "неожиданная география",
-  "layout": "от цифры",
-  "optics": [
-   "обменник",
-   "лестница власти"
-  ],
-  "topic_key": "otp-bank-vyvod-dividendov-2026",
-  "headline": "Будапешт пытается забрать у Москвы четверть банковской прибыли",
-  "fly": "Уйти нельзя остаться",
-  "subhead": "Европейский регулятор одновременно требует от группы за два года сократить российский кредитный портфель на 65%.",
-  "final": "",
-  "actor": "otp group",
-  "main_title": "OTP Group имеет виды на российскую прибыль // Венгерская финансовая группа рассчитывает на дивиденды от ОТП-банка",
-  "sources": [
-   "https://www.kommersant.ru/doc/9167483",
-   "https://thebell.io/otp-bank-obsuzhdal-s-tsb-vyvod-dividendov-iz-rossii-a-etsb-trebuet-ot-nego-sokratit-rossiyskiy-biznes"
-  ],
-  "message_id": 396,
-  "slot": "2026-12-10 37 7 * * *"
- },
- {
   "time_iso": "2026-12-10T11:32:34.552949+03:00",
   "time": "10.12 11:32",
   "rubric": "analysis",
@@ -1696,5 +1672,27 @@
   ],
   "message_id": 467,
   "slot": "2026-12-17 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-17T11:58:07.141364+03:00",
+  "time": "17.12 11:58",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Предел физики",
+   "Пузырь веры"
+  ],
+  "topic_key": "finance",
+  "headline": "Почему российским банкам больше нечем покупать госдолг",
+  "fly": "В долг бессрочно",
+  "final": "",
+  "main_title": "‘Arrested by Coincidence’: The Desperate Fight to Free a Belgian-Russian Citizen From Prison",
+  "sources": [
+   "https://www.theguardian.com/world/2026/dec/17/ukraine-war-briefing-us-envoys-witkoff-and-kushner-travel-to-belarus-to-witness-prisoner-exchange",
+   "https://t.me/agentstvonews/18768",
+   "https://www.themoscowtimes.com/2026/12/16/arrested-by-coincidence-the-desperate-fight-to-free-a-belgian-russian-citizen-a812541"
+  ],
+  "message_id": 468,
+  "slot": "2026-12-17 22 8 * * *"
  }
 ]
