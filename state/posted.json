@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-11T00:40:06.037656+03:00",
-  "time": "11.12 00:40",
-  "rubric": "newmarkets",
-  "form": "невозможный факт",
-  "layout": "от развязки",
-  "optics": [
-   "обратный эффект",
-   "слепое пятно"
-  ],
-  "topic_key": "neftegaz-dohody-zaliv-2026",
-  "headline": "Военный кризис в Заливе принёс нефтяникам триллион долларов",
-  "fly": "Пир во время блокады",
-  "subhead": "Рекордные доходы совпали с уязвимостью главных торговых путей.",
-  "final": "",
-  "actor": "opec",
-  "main_title": "Oil and Gas Reaps $1 Trillion Windfall as Gulf Disruption Forces Supply Route Rethink",
-  "sources": [
-   "https://gcaptain.com/oil-and-gas-reaps-1-trillion-windfall-as-gulf-disruption-forces-supply-route-rethink/",
-   "https://oilprice.com/Latest-Energy-News/World-News/US-Claims-Iran-Has-Lost-35-Billion-in-Oil-Revenue.html"
-  ],
-  "message_id": 402,
-  "slot": "2026-12-11 37 21 * * *"
- },
- {
   "time_iso": "2026-12-11T02:42:20.193331+03:00",
   "time": "11.12 02:42",
   "rubric": "economy",
@@ -1719,5 +1695,30 @@
   ],
   "message_id": 474,
   "slot": "2026-12-18 37 21 * * *"
+ },
+ {
+  "time_iso": "2026-12-18T02:42:32.490427+03:00",
+  "time": "18.12 02:42",
+  "rubric": "europe",
+  "form": "странная мелочь",
+  "layout": "от развязки",
+  "optics": [
+   "жертвенная бухгалтерия",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "tiktok-fine-eu-dsa",
+  "headline": "Бесконечная лента обойдётся создателям почти в два миллиарда евро",
+  "fly": "Крутите барабан",
+  "subhead": "Еврокомиссия потребовала пересмотреть алгоритмы привыкания. TikTok готовится к суду",
+  "final": "",
+  "actor": "tiktok",
+  "main_title": "Еврокомиссия оштрафовала TikTok на рекордные 1,9 млрд евро и обязала отказаться от функций приложения, «вызывающих зависимость»",
+  "sources": [
+   "https://www.bbc.com/russian/articles/cw8r77vg1ppko?at_medium=RSS&at_campaign=rss",
+   "https://24.kg/article/dizajn-vyzyvaet-zavisimost-evrosoyuz-oshtrafoval-tiktok-na-19-milliarda-evro",
+   "https://frankmedia.ru/322071"
+  ],
+  "message_id": 475,
+  "slot": "2026-12-18 37 23 * * *"
  }
 ]
