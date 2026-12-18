@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-11T19:42:13.122993+03:00",
-  "time": "11.12 19:42",
-  "rubric": "tech",
-  "form": "неожиданная география",
-  "layout": "от цифры",
-  "optics": [
-   "обратный эффект",
-   "спектакль"
-  ],
-  "topic_key": "openai-filial-v-kitae-postavki",
-  "headline": "OpenAI открыла филиал в закрытом для неё Китае",
-  "fly": "За Великой стеной",
-  "subhead": "В Вашингтоне компания требует санкций, а в Шанхае нанимает подрядчиков Apple.",
-  "final": "",
-  "actor": "openai",
-  "main_title": "OpenAI открыла первую «дочку» в материковом Китае",
-  "sources": [
-   "https://frankmedia.ru/321175"
-  ],
-  "message_id": 409,
-  "slot": "2026-12-11 37 16 * * *"
- },
- {
   "time_iso": "2026-12-11T20:58:24.119262+03:00",
   "time": "11.12 20:58",
   "rubric": "position",
@@ -1721,5 +1698,25 @@
   ],
   "message_id": 481,
   "slot": "2026-12-18 37 16 * * *"
+ },
+ {
+  "time_iso": "2026-12-18T20:58:22.037800+03:00",
+  "time": "18.12 20:58",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "finance",
+  "headline": "Попытка удержать инфляцию ключевой ставкой исчерпала свой эффект",
+  "fly": "Накопительный эффект",
+  "final": "",
+  "main_title": "ЦБ ужесточил сигнал о своих будущих действиях",
+  "sources": [
+   "https://www.rbc.ru/finances/18/12/2026/6b254b2df3e43ba3589fdd3d",
+   "https://www.kommersant.ru/doc/9202785",
+   "https://www.kommersant.ru/doc/9203070",
+   "https://www.vedomosti.ru/finance/articles/2026/12/18/1422092-nabiullina-obyasnila"
+  ],
+  "message_id": 482,
+  "slot": "2026-12-18 52 17 * * *"
  }
 ]
