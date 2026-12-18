@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-11T05:11:08.081719+03:00",
-  "time": "11.12 05:11",
-  "rubric": "labour",
-  "form": "странная мелочь",
-  "layout": "от развязки",
-  "optics": [
-   "обратный эффект",
-   "предел физики"
-  ],
-  "topic_key": "vypilaty-veteranam-trudoustroystvo-2026",
-  "headline": "Строка о контракте снижает шансы на собеседование",
-  "fly": "Рынок без запаса",
-  "subhead": "Бюджетные расходы на поддержку растут, но государственная помощь не гарантирует трудоустройство в частном секторе.",
-  "final": "",
-  "actor": "mintrud",
-  "main_title": "Bloomberg: К 2029 году выплаты ветеранам в РФ получат 5,5 млн человек",
-  "sources": [
-   "https://www.dw.com/ru/bloomberg-к-2029-году-выплаты-ветеранам-в-рф-получат-5-5-млн-человек/a-80195105?maca=rus-rss-ru-all-1126-rdf"
-  ],
-  "message_id": 404,
-  "slot": "2026-12-11 7 2 * * *"
- },
- {
   "time_iso": "2026-12-11T08:47:03.102488+03:00",
   "time": "11.12 08:47",
   "rubric": "regulation",
@@ -1720,5 +1697,30 @@
   ],
   "message_id": 476,
   "slot": "2026-12-18 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-18T08:39:18.833358+03:00",
+  "time": "18.12 08:39",
+  "rubric": "finance",
+  "form": "вопрос",
+  "layout": "от развязки",
+  "optics": [
+   "лестница власти",
+   "предел физики"
+  ],
+  "topic_key": "cb-klyuchevaya-stavka-december-2026",
+  "headline": "Ставка ЦБ останется на прежнем уровне после одобрения сверху",
+  "fly": "Тише едем",
+  "subhead": "Инфляция вышла из прогноза, но регулятор не спешит менять стоимость денег.",
+  "final": "",
+  "actor": "cbrf",
+  "main_title": "Russia Set to Hold Key Rate After Putin Backs Governor",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2026-12-18/russia-set-to-hold-key-rate-after-putin-backs-governor",
+   "https://www.pnp.ru/economics/cb-provedet-poslednee-v-2026-godu-zasedanie-po-klyuchevoy-stavke.html",
+   "https://www.kommersant.ru/doc/9187686"
+  ],
+  "message_id": 477,
+  "slot": "2026-12-18 37 5 * * *"
  }
 ]
