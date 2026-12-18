@@ -1,23 +1,5 @@
 [
  {
-  "time_iso": "2026-12-11T20:58:24.119262+03:00",
-  "time": "11.12 20:58",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "russia",
-  "headline": "Календарная пауза в боях не создаёт долгосрочного мира",
-  "fly": "Праздник по расписанию",
-  "final": "",
-  "main_title": "Трамп и Путин договорились о новогоднем и рождественском перемирии между Россией и Украиной",
-  "sources": [
-   "https://novayagazeta.eu/articles/2026/12/11/tramp-i-putin-dogovorilis-o-novogodnem-i-rozhdestvenskom-peremirii-mezhdu-rossiei-i-ukrainoi-news",
-   "https://www.rbc.ru/quote/11/12/2026/6b1c305daa1a7ee49d2f15fe"
-  ],
-  "message_id": 410,
-  "slot": "2026-12-11 52 17 * * *"
- },
- {
   "time_iso": "2026-12-11T22:10:20.362838+03:00",
   "time": "11.12 22:10",
   "rubric": "budget",
@@ -1718,5 +1700,30 @@
   ],
   "message_id": 482,
   "slot": "2026-12-18 52 17 * * *"
+ },
+ {
+  "time_iso": "2026-12-18T22:19:37.020352+03:00",
+  "time": "18.12 22:19",
+  "rubric": "abroad",
+  "form": "чему учит",
+  "layout": "от развязки",
+  "optics": [
+   "теневой двойник",
+   "предел физики"
+  ],
+  "topic_key": "shengen-visas-russia-declaration-social-fund",
+  "headline": "Еврокомиссия ужесточила правила проверки россиян при выдаче шенгенских виз",
+  "fly": "Бумага всё терпит",
+  "subhead": "Заявителей обязали подписывать декларацию о неучастии в боевых действиях и предоставлять расширенную трудовую историю.",
+  "final": "",
+  "actor": "evrokomissiya",
+  "main_title": "Еврокомиссия обязала россиян при подаче на шенгенскую визу сообщать о том, что они не участвовали в войне с Украиной",
+  "sources": [
+   "https://meduza.io/news/2026/12/18/evrokomissiya-obyazala-rossiyan-pri-podache-na-shengenskuyu-vizu-soobschat-o-tom-chto-oni-ne-uchastvovali-v-voyne-s-ukrainoy",
+   "https://t.me/thebell_io/40306",
+   "https://frankmedia.ru/322344"
+  ],
+  "message_id": 483,
+  "slot": "2026-12-18 7 19 * * *"
  }
 ]
