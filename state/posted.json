@@ -1,50 +1,5 @@
 [
  {
-  "time_iso": "2026-12-11T13:54:05.135931+03:00",
-  "time": "11.12 13:54",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "sanctions",
-  "headline": "Продажа зарубежных активов «Лукойла» не приносит живых денег",
-  "fly": "Замороженные активы",
-  "final": "",
-  "main_title": "Алекперов: деньги от продажи части зарубежных активов «Лукойла» заблокированы",
-  "sources": [
-   "https://www.vedomosti.ru/business/news/2026/12/11/1420072-prodazhi-aktivov",
-   "https://theins.ru/news/300524",
-   "https://www.rbc.ru/quote/11/12/2026/6b1bcb3facf87734375da24c"
-  ],
-  "message_id": 406,
-  "slot": "2026-12-11 52 10 * * *"
- },
- {
-  "time_iso": "2026-12-11T15:37:53.783538+03:00",
-  "time": "11.12 15:37",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Метрика-оборотень",
-   "Жертвенная бухгалтерия"
-  ],
-  "topic_key": "budget",
-  "headline": "Минфин сократил дефицит перед тратами декабря",
-  "fly": "Цыплят считают в декабре",
-  "final": "",
-  "main_title": "Предварительная оценка исполнения федерального бюджета за январь-ноябрь 2026 года",
-  "sources": [
-   "https://t.me/minfin/9648",
-   "https://t.me/minfin/9647",
-   "https://thebell.io/eksport-rossiyskikh-energonositeley-vnoyabre-okazalsya-minimalnym-zavsyu-voynu",
-   "https://thebell.io/dobycha-nefti-v-rossii-v-noyabre-upala-pochti-na-9-iz-za-ukrainskikh-udarov-po-npz",
-   "https://www.vedomosti.ru/economics/articles/2026/12/11/1419912-chto-govoril-putin-ob-ekonomike",
-   "https://www.bloomberg.com/news/articles/2026-12-11/russia-s-budget-gap-reaches-2-of-gdp-as-putin-plays-down-risks",
-   "https://ru.themoscowtimes.com/2026/12/11/minfin-soobshchil-o-sokrashchenii-dyry-v-byudzhete-do-4-7-trilliona-rubley-a814141"
-  ],
-  "message_id": 407,
-  "slot": "2026-12-11 22 12 * * *"
- },
- {
   "time_iso": "2026-12-11T17:15:04.004927+03:00",
   "time": "11.12 17:15",
   "rubric": "economy",
@@ -1741,5 +1696,30 @@
   ],
   "message_id": 479,
   "slot": "2026-12-18 52 10 * * *"
+ },
+ {
+  "time_iso": "2026-12-18T17:25:23.904411+03:00",
+  "time": "18.12 17:25",
+  "rubric": "labour",
+  "form": "невозможный факт",
+  "layout": "от развязки",
+  "optics": [
+   "разумные по одному",
+   "предел физики"
+  ],
+  "topic_key": "bezrabotica-tenevaya-zanyatost-stroitelstvo",
+  "headline": "В строительстве зафиксирован высокий уровень неконтролируемой занятости",
+  "fly": "Диплом на полку",
+  "subhead": "Президент отметил, что официальная статистика не учитывает половину работников отрасли.",
+  "final": "",
+  "actor": "kremlin",
+  "main_title": "Безработица в РФ находится на минимальном уровне в 2,2%, среди молодежи — около 5% — Путин",
+  "sources": [
+   "https://www.ng.ru/news/853275.html",
+   "https://www.rbc.ru/economics/18/12/2026/6b2538ce2998a93afe1662f2",
+   "https://www.pnp.ru/economics/putin-poruchil-sformirovat-sistemu-monitoringa-rynka-truda.html"
+  ],
+  "message_id": 480,
+  "slot": "2026-12-18 7 14 * * *"
  }
 ]
