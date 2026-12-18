@@ -1723,5 +1723,23 @@
   ],
   "message_id": 478,
   "slot": "2026-12-18 37 9 * * *"
+ },
+ {
+  "time_iso": "2026-12-18T13:57:59.642740+03:00",
+  "time": "18.12 13:57",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "property",
+  "headline": "Принудительный выкуп чужих акций требует реальных выплат",
+  "fly": "С вещами на выход",
+  "final": "",
+  "main_title": "Власти РФ разрешили принудительный выкуп акций у иностранных мионоритариев без спецодобрений",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/18/vlasti-rf-razreshili-prinuditelnyy-vykup-akciy-u-inostrannyh-mionoritariev-bez-a814618",
+   "https://www.vedomosti.ru/finance/news/2026/12/18/1422032-putin-otmenil"
+  ],
+  "message_id": 479,
+  "slot": "2026-12-18 52 10 * * *"
  }
 ]
