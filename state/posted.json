@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-11T17:15:04.004927+03:00",
-  "time": "11.12 17:15",
-  "rubric": "economy",
-  "form": "вопрос",
-  "layout": "от развязки",
-  "optics": [
-   "предел физики",
-   "обменник"
-  ],
-  "topic_key": "toplivny-dempfer-2026-balans",
-  "headline": "Как мировой рост цен разогнал выплаты по топливному демпферу",
-  "fly": "Топливо без сдачи",
-  "subhead": "Минфин переписывает формулу субсидий после скачка экспортного спреда",
-  "final": "",
-  "actor": "reuters",
-  "main_title": "Дорогие нефтепродукты на мировом рынке нарушили баланс российского топливного демпфера — расчёт Рейтер",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/11/dorogie-nefteprodukty-na-mirovom-rynke-narushili-balans-rossiyskogo-toplivnogo-a814159"
-  ],
-  "message_id": 408,
-  "slot": "2026-12-11 7 14 * * *"
- },
- {
   "time_iso": "2026-12-11T19:42:13.122993+03:00",
   "time": "11.12 19:42",
   "rubric": "tech",
@@ -1721,5 +1698,28 @@
   ],
   "message_id": 480,
   "slot": "2026-12-18 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-18T19:42:45.045012+03:00",
+  "time": "18.12 19:42",
+  "rubric": "business",
+  "form": "конец явления",
+  "layout": "от цифры",
+  "optics": [
+   "спектакль",
+   "жертвенная бухгалтерия"
+  ],
+  "topic_key": "akzo-nobel-prodazha-rossiyskih-aktivov",
+  "headline": "Нидерландская Akzo Nobel полностью продала свои российские заводы",
+  "fly": "Без лишнего шума",
+  "subhead": "Снятие временного управления по уставшему указу открыло дорогу нераскрытой частной сделке",
+  "final": "",
+  "actor": "akzo nobel",
+  "main_title": "Akzo Nobel ушла с российского рынка",
+  "sources": [
+   "https://www.interfax.ru/business/1137596"
+  ],
+  "message_id": 481,
+  "slot": "2026-12-18 37 16 * * *"
  }
 ]
