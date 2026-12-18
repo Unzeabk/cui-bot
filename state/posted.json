@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-12T00:41:24.440813+03:00",
-  "time": "12.12 00:41",
-  "rubric": "finance",
-  "form": "абсурд как явление",
-  "layout": "от цифры",
-  "optics": [
-   "обратный эффект",
-   "разумные по одному"
-  ],
-  "topic_key": "goldman-sachs-bitcoin-etf-neos",
-  "headline": "Скупка чужих криптофондов принесла банку проблемы вместо быстрого старта",
-  "fly": "С чужого плеча",
-  "subhead": "Купив второго управляющего за год, Goldman Sachs отозвал заявку на собственный биткоин-ETF.",
-  "final": "",
-  "actor": "goldman sachs",
-  "main_title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-  "sources": [
-   "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "https://t.me/markettwits/396969",
-   "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  ],
-  "message_id": 412,
-  "slot": "2026-12-12 37 21 * * *"
- },
- {
   "time_iso": "2026-12-12T02:42:55.411479+03:00",
   "time": "12.12 02:42",
   "rubric": "culture",
@@ -1724,5 +1699,29 @@
   ],
   "message_id": 484,
   "slot": "2026-12-19 37 21 * * *"
+ },
+ {
+  "time_iso": "2026-12-19T02:48:12.217466+03:00",
+  "time": "19.12 02:48",
+  "rubric": "newmarkets",
+  "form": "абсурд как явление",
+  "layout": "от развязки",
+  "optics": [
+   "сдвиг горизонта",
+   "обменник"
+  ],
+  "topic_key": "qatar-lng-force-majeure-2027",
+  "headline": "Катар отложил поставки газа до мая 2027 года",
+  "fly": "Закон сохранения энергии",
+  "subhead": "Форс-мажор на предприятии продлен почти на полгода",
+  "final": "",
+  "actor": "qatarenergy",
+  "main_title": "🚫🛢🇶🇦#спг #катар #форсмажор",
+  "sources": [
+   "https://t.me/markettwits/397807",
+   "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html"
+  ],
+  "message_id": 485,
+  "slot": "2026-12-19 37 23 * * *"
  }
 ]
