@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-12T11:34:42.413272+03:00",
-  "time": "12.12 11:34",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Предел физики",
-   "Разумные по одному"
-  ],
-  "topic_key": "europe",
-  "headline": "Завод сербской оборонки взорвался на самом безопасном участке",
-  "fly": "Из одной искры",
-  "final": "",
-  "main_title": "На оборонном заводе под Белградом произошли несколько взрывов. Пострадали более 600 человек",
-  "sources": [
-   "https://ngs.ru/text/incidents/2026/12/12/76828659/",
-   "https://www.dw.com/ru/взрывы-на-заводе-в-сербии-около-300-пострадавших-поступили-в-больницы/a-80207064?maca=rus-rss-ru-all-1126-rdf",
-   "https://www.bbc.com/russian/articles/cq1md1zr1v2no?at_medium=RSS&at_campaign=rss",
-   "https://ura.news/news/1053152342",
-   "https://meduza.io/news/2026/12/12/na-oboronnom-zavode-pod-belgradom-proizoshli-neskolko-vzryvov-est-postradavshie"
-  ],
-  "message_id": 417,
-  "slot": "2026-12-12 22 8 * * *"
- },
- {
   "time_iso": "2026-12-12T12:43:43.148524+03:00",
   "time": "12.12 12:43",
   "rubric": "defense",
@@ -1726,5 +1702,29 @@
   ],
   "message_id": 489,
   "slot": "2026-12-19 22 8 * * *"
+ },
+ {
+  "time_iso": "2026-12-19T12:44:41.488399+03:00",
+  "time": "19.12 12:44",
+  "rubric": "sanctions",
+  "form": "вопрос",
+  "layout": "от предмета",
+  "optics": [
+   "спектакль",
+   "предел физики"
+  ],
+  "topic_key": "euroclear-verhovnyy-sud-rf-200-mlrd",
+  "headline": "Зачем бельгийскому депозитарию решение Верховного суда России?",
+  "fly": "Закон есть закон",
+  "subhead": "Разбирательство по иску Банка России продолжается в закрытом режиме.",
+  "final": "",
+  "actor": "euroclear",
+  "main_title": "Euroclear попросил Верховный суд РФ пересмотреть взыскание 200 млрд евро",
+  "sources": [
+   "https://rg.ru/2026/12/19/euroclear-poprosil-verhovnyj-sud-rf-peresmotret-vzyskanie-200-mlrd-evro.html",
+   "https://www.kommersant.ru/doc/9203535"
+  ],
+  "message_id": 490,
+  "slot": "2026-12-19 37 9 * * *"
  }
 ]
