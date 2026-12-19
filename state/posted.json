@@ -1,24 +1,5 @@
 [
  {
-  "time_iso": "2026-12-12T13:55:05.654626+03:00",
-  "time": "12.12 13:55",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "regions",
-  "headline": "Красноярский край выбрал вербовку вместо медицины",
-  "fly": "Врачебная тайна",
-  "final": "",
-  "main_title": "Власти Красноярского края решили уволить почти 2 тысячи медиков и сотрудников госбольниц ради экономии средств",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/12/vsu-atakovali-krupnogo-proizvoditelya-mikroshem-dlya-raket-i-reb-i-porazili-a814186",
-   "https://theins.ru/news/300575",
-   "https://ru.themoscowtimes.com/2026/12/12/vlasti-krasnoyarskogo-kraya-reshili-uvolit-pochti-2-tysyachi-medikov-i-a814189"
-  ],
-  "message_id": 420,
-  "slot": "2026-12-12 52 10 * * *"
- },
- {
   "time_iso": "2026-12-12T17:11:02.712500+03:00",
   "time": "12.12 17:11",
   "rubric": "property",
@@ -1699,5 +1680,28 @@
   ],
   "message_id": 491,
   "slot": "2026-12-19 52 10 * * *"
+ },
+ {
+  "time_iso": "2026-12-19T17:14:07.230705+03:00",
+  "time": "19.12 17:14",
+  "rubric": "defense",
+  "form": "конец явления",
+  "layout": "от цифры",
+  "optics": [
+   "обратный эффект",
+   "слепое пятно"
+  ],
+  "topic_key": "otmena-vetkontrolya-armiya-merkuriy",
+  "headline": "Электронный контроль армейского пайка подошёл к концу",
+  "fly": "Тайны полевой кухни",
+  "subhead": "Минсельхоз переводит снабжение семи силовых ведомств на глухую бумагу.",
+  "final": "",
+  "actor": "minselhoz",
+  "main_title": "Минсельхоз хочет отменить электронный ветконтроль за поставками продуктов армии, чтобы скрыть информацию о получателях и маршрутах поставок",
+  "sources": [
+   "https://theins.ru/news/300858"
+  ],
+  "message_id": 492,
+  "slot": "2026-12-19 7 14 * * *"
  }
 ]
