@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-13T00:43:59.461295+03:00",
-  "time": "13.12 00:43",
-  "rubric": "postsoviet",
-  "form": "абсурд как явление",
-  "layout": "от предмета",
-  "optics": [
-   "спектакль",
-   "жертвенная бухгалтерия"
-  ],
-  "topic_key": "gruziya-waico-kitay-ai",
-  "headline": "Китайский альянс искусственного интеллекта оставил Тбилиси без вето",
-  "fly": "Восток — дело техническое",
-  "subhead": "Рамочную конвенцию Совета Европы об искусственном интеллекте Тбилиси подписал еще в 2024 году, но так и не ратифицировал.",
-  "final": "",
-  "actor": "parlament georgii",
-  "main_title": "Georgia Joins China-Initiated AI Organization Amid Concerns Over Safeguards",
-  "sources": [
-   "https://civil.ge/archives/763849"
-  ],
-  "message_id": 423,
-  "slot": "2026-12-13 37 21 * * *"
- },
- {
   "time_iso": "2026-12-13T02:40:33.149415+03:00",
   "time": "13.12 02:40",
   "rubric": "russia",
@@ -1745,5 +1722,29 @@
   ],
   "message_id": 496,
   "slot": "2026-12-20 37 21 * * *"
+ },
+ {
+  "time_iso": "2026-12-20T02:38:59.079728+03:00",
+  "time": "20.12 02:38",
+  "rubric": "finance",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "texas-power-grid-fees-bitcoin-ai-2026",
+  "headline": "Техас переписал правила сети для майнеров и дата-центров",
+  "fly": "Ток и счёт",
+  "subhead": "Новые тарифы бьют по тем, кто пытался экономить на отключениях",
+  "final": "",
+  "actor": "texas",
+  "main_title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+  "sources": [
+   "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "https://www.mining.com/magrathea-advances-us-magnesium-plant-toward-construction-in-utah/"
+  ],
+  "message_id": 497,
+  "slot": "2026-12-20 37 23 * * *"
  }
 ]
