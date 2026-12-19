@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-12T02:42:55.411479+03:00",
-  "time": "12.12 02:42",
-  "rubric": "culture",
-  "form": "вопрос",
-  "layout": "от предмета",
-  "optics": [
-   "лестница власти",
-   "спектакль"
-  ],
-  "topic_key": "mark-varshaver-lenkom-otstavka-2026",
-  "headline": "Почему отставка театрального директора совпала с арестом имущества",
-  "fly": "Своя сцена",
-  "subhead": "Медицинская формулировка писем вступает в спор с материальной базой",
-  "final": "",
-  "actor": "lenkom",
-  "main_title": "Президент «Ленкома» Марк Варшавер покинул свой пост. «Коммерсант» сообщал, что против него возбуждено дело о мошенничестве",
-  "sources": [
-   "https://meduza.io/news/2026/12/11/prezident-lenkoma-mark-varshaver-pokinul-svoy-post-kommersant-soobschal-chto-protiv-nego-vozbuzhdeno-delo-o-moshennichestve",
-   "https://novayagazeta.eu/articles/2026/12/11/prezident-lenkoma-mark-varshaver-pokinul-dolzhnost-po-sobstvennomu-zhelaniiu-news"
-  ],
-  "message_id": 413,
-  "slot": "2026-12-12 37 23 * * *"
- },
- {
   "time_iso": "2026-12-12T05:16:25.346668+03:00",
   "time": "12.12 05:16",
   "rubric": "world",
@@ -1723,5 +1699,30 @@
   ],
   "message_id": 485,
   "slot": "2026-12-19 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-19T05:12:53.063923+03:00",
+  "time": "19.12 05:12",
+  "rubric": "tech",
+  "form": "сухой тренд",
+  "layout": "от цифры",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "huawei-ai-patents-2026",
+  "headline": "Huawei пообещала быстрый рост числа ИИ-патентов",
+  "fly": "Бумажные тигры",
+  "subhead": "Рынок спорит об оценках инфраструктуры, а корпорации договариваются о стандартах",
+  "final": "",
+  "actor": "huawei",
+  "main_title": "Huawei IP chief expects rapid growth in its AI data center patents",
+  "sources": [
+   "https://asia.nikkei.com/editor-s-picks/interview/huawei-ip-chief-expects-rapid-growth-in-its-ai-data-center-patents",
+   "https://www.rbc.ru/rbcfreenews/6b1d55cb6c62b83f8280528f",
+   "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+  ],
+  "message_id": 486,
+  "slot": "2026-12-19 7 2 * * *"
  }
 ]
