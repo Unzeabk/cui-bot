@@ -1719,5 +1719,31 @@
   ],
   "message_id": 495,
   "slot": "2026-12-19 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-12-20T00:39:51.586032+03:00",
+  "time": "20.12 00:39",
+  "rubric": "sanctions",
+  "form": "вопрос",
+  "layout": "от цифры",
+  "optics": [
+   "лестница власти",
+   "предел физики"
+  ],
+  "topic_key": "serbia-factory-explosion-gru-nyt",
+  "headline": "Разведка США обвинила ГРУ во взрывах в Сербии",
+  "fly": "Граница на замке",
+  "subhead": "Взрыв на заводе Prva Iskra поставил под удар отношения Москвы с последним союзником в Европе",
+  "final": "",
+  "actor": "gru",
+  "main_title": "NYT: Разведка США считает РФ ответственной за взрывы в Сербии",
+  "sources": [
+   "https://www.dw.com/ru/nyt-разведка-сша-считает-рф-ответственной-за-взрывы-в-сербии/a-80267035?maca=rus-rss-ru-all-1126-rdf",
+   "https://t.me/agentstvonews/18824",
+   "https://thebell.io/razvedka-ssha-schitaet-chto-vzryvy-na-serbskom-zavode-prva-iskra-ustroilo-gru--nyt",
+   "https://novayagazeta.eu/articles/2026/12/19/rossiiskaia-razvedka-prichastna-k-vzryvam-na-zavode-v-serbii-schitaiut-vlasti-ssha-nyt-news"
+  ],
+  "message_id": 496,
+  "slot": "2026-12-20 37 21 * * *"
  }
 ]
