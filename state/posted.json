@@ -1,51 +1,5 @@
 [
  {
-  "time_iso": "2026-12-12T12:43:43.148524+03:00",
-  "time": "12.12 12:43",
-  "rubric": "defense",
-  "form": "сухой тренд",
-  "layout": "от предмета",
-  "optics": [
-   "лестница власти",
-   "предел физики"
-  ],
-  "topic_key": "transportno-stabilizatsionnye-formirovaniya",
-  "headline": "Минтранс сможет принудительно отправлять частные фуры в зоны КТО",
-  "fly": "Без права на разворот",
-  "subhead": "Кабмин рассчитывает привлекать коммерческий транспорт без введения военного положения.",
-  "final": "",
-  "actor": "pravitelstvo",
-  "main_title": "Российский бизнес обяжут по распоряжению чиновников доставлять грузы в зону военных действий и ремонтировать дороги",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/12/rossiyskiy-biznes-obyazhut-po-rasporyazheniyu-chinovnikov-dostavlyat-gruzy-v-a814188",
-   "https://rg.ru/2026/12/12/mintransu-hotiat-dat-pravo-otpravliat-perevozchikov-v-zony-specrezhima.html"
-  ],
-  "message_id": 418,
-  "slot": "2026-12-12 37 9 * * *"
- },
- {
-  "time_iso": "2026-12-12T12:59:28.388018+03:00",
-  "time": "12.12 12:59",
-  "rubric": "week",
-  "form": "неделя",
-  "optics": [],
-  "topic_key": "nedelya-2026-50",
-  "headline": "Неделя: Минфин, G20, Сербия, Чита, OpenAI, Конгресс США",
-  "fly": "",
-  "final": "",
-  "main_title": "Россия и Украина договорились о перемирии на Новый год и Рождество",
-  "sources": [
-   "https://www.rbc.ru/rbcfreenews/6b1d13a7cf25908bfa1cca99",
-   "https://www.bfm.ru/news/626717",
-   "https://www.vedomosti.ru/economics/articles/2026/12/11/1420110-o-gosdolge-defitsite-i-kontrole",
-   "https://www.bfm.ru/news/626720",
-   "https://www.chita.ru/text/auto/2026/12/12/76828654/",
-   "https://t.me/markettwits/396974"
-  ],
-  "message_id": 419,
-  "slot": "2026-12-12 52 9 * * 6"
- },
- {
   "time_iso": "2026-12-12T13:55:05.654626+03:00",
   "time": "12.12 13:55",
   "rubric": "position",
@@ -1726,5 +1680,24 @@
   ],
   "message_id": 490,
   "slot": "2026-12-19 37 9 * * *"
+ },
+ {
+  "time_iso": "2026-12-19T13:56:42.308375+03:00",
+  "time": "19.12 13:56",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "finance",
+  "headline": "Банк России напрасно пугает рынок новым повышением ставки",
+  "fly": "Слово не воробей",
+  "final": "",
+  "main_title": "Банк России принял решение сохранить ключевую ставку на уровне 14,00% годовых (18.12.2026)",
+  "sources": [
+   "https://t.me/AK47pfl/21981",
+   "https://t.me/centralbank_russia/4033",
+   "https://www.cbr.ru/press/PR/?file=18122026_133000key.htm"
+  ],
+  "message_id": 491,
+  "slot": "2026-12-19 52 10 * * *"
  }
 ]
