@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-12T17:11:02.712500+03:00",
-  "time": "12.12 17:11",
-  "rubric": "property",
-  "form": "странная мелочь",
-  "layout": "от цифры",
-  "optics": [
-   "теневой двойник",
-   "обменник"
-  ],
-  "topic_key": "ixcellerate-vremennoe-upravlenie-sber",
-  "headline": "Десять процентов мощностей могут стоить британскому холдингу бизнеса",
-  "fly": "Стойка на выбывание",
-  "subhead": "Оператор заявляет о соблюдении правил, но рискует передачей активов после отказа продать бизнес.",
-  "final": "",
-  "actor": "ixcellerate",
-  "main_title": "Оператора дата-центров IXcellerate могут передать во временное управление — «Интерфакс»",
-  "sources": [
-   "https://frankmedia.ru/321168",
-   "https://www.kommersant.ru/doc/9168434",
-   "https://www.finmarket.ru/main/article/6768924"
-  ],
-  "message_id": 421,
-  "slot": "2026-12-12 7 14 * * *"
- },
- {
   "time_iso": "2026-12-12T19:44:14.116875+03:00",
   "time": "12.12 19:44",
   "rubric": "newmarkets",
@@ -1703,5 +1678,29 @@
   ],
   "message_id": 492,
   "slot": "2026-12-19 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-19T19:43:11.268058+03:00",
+  "time": "19.12 19:43",
+  "rubric": "europe",
+  "form": "невозможный факт",
+  "layout": "от предмета",
+  "optics": [
+   "жертвенная бухгалтерия",
+   "слепое пятно"
+  ],
+  "topic_key": "vzlom-nalogovoy-hmrc-velikobritaniya",
+  "headline": "Британская налоговая скрыла взлом данных 8,5 млн граждан",
+  "fly": "Меньше знаешь, крепче платишь",
+  "subhead": "Регулятор признал нарушение закона, но разрешил ведомству не предупреждать пострадавших.",
+  "final": "",
+  "actor": "hmrc",
+  "main_title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+  "sources": [
+   "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "https://therecord.media/british-brands-report-wave-of-christmas-breaches"
+  ],
+  "message_id": 493,
+  "slot": "2026-12-19 37 16 * * *"
  }
 ]
