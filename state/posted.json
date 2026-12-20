@@ -1717,5 +1717,30 @@
   ],
   "message_id": 502,
   "slot": "2026-12-20 22 12 * * *"
+ },
+ {
+  "time_iso": "2026-12-20T17:11:10.950084+03:00",
+  "time": "20.12 17:11",
+  "rubric": "europe",
+  "form": "неожиданная география",
+  "layout": "от развязки",
+  "optics": [
+   "пузырь веры",
+   "предел физики"
+  ],
+  "topic_key": "france-budget-2027-leconu",
+  "headline": "Франция приняла бюджет две тысячи двадцать седьмого года досрочно",
+  "fly": "Бюджетный пасьянс",
+  "subhead": "Рынки выдохнули перед выборами, но дефицит в пять процентов остался",
+  "final": "",
+  "actor": "france",
+  "main_title": "France passes 2027 budget, but specter of financial crisis remains",
+  "sources": [
+   "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "https://www.bloomberg.com/news/articles/2026-12-20/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-mxvvvfeu",
+   "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+  ],
+  "message_id": 503,
+  "slot": "2026-12-20 7 14 * * *"
  }
 ]
