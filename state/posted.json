@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-14T00:42:44.473695+03:00",
-  "time": "14.12 00:42",
-  "rubric": "regulation",
-  "form": "странная мелочь",
-  "layout": "от цифры",
-  "optics": [
-   "предел физики",
-   "лестница власти"
-  ],
-  "topic_key": "limit-zarubezhnogo-trafika-50gb",
-  "headline": "Лимит в пятьдесят гигабайтов подчинит операторов министерству",
-  "fly": "Канал на замке",
-  "subhead": "В ведомстве обещают, что большинство пользователей не заметят изменений. Но связистам придется выполнять новые условия лицензирования и пропускать внешние данные через системы фильтрации.",
-  "final": "",
-  "actor": "mintsyfry",
-  "main_title": "Власти обсуждают введение лимита в 50 Гб зарубежного трафика на мобильных сетях",
-  "sources": [
-   "https://www.kommersant.ru/doc/9183875",
-   "https://www.kommersant.ru/doc/9183870"
-  ],
-  "message_id": 432,
-  "slot": "2026-12-14 37 21 * * *"
- },
- {
   "time_iso": "2026-12-14T02:40:12.307685+03:00",
   "time": "14.12 02:40",
   "rubric": "finance",
@@ -1784,5 +1760,30 @@
   ],
   "message_id": 507,
   "slot": "2026-12-21 37 21 * * *"
+ },
+ {
+  "time_iso": "2026-12-21T02:42:53.139268+03:00",
+  "time": "21.12 02:42",
+  "rubric": "usa",
+  "form": "портрет",
+  "layout": "от развязки",
+  "optics": [
+   "козёл отпущения",
+   "теневой двойник"
+  ],
+  "topic_key": "senate-chip-export-controls-nvidia",
+  "headline": "Глава Nvidia заставил американский Сенат голосовать ночью",
+  "fly": "Служебный роман",
+  "subhead": "Показательная порка бигтеха прикрыла провал оборонного бюджета на триллион долларов.",
+  "final": "",
+  "actor": "senate usa",
+  "main_title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+  "sources": [
+   "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "https://theins.ru/news/300888",
+   "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates"
+  ],
+  "message_id": 508,
+  "slot": "2026-12-21 37 23 * * *"
  }
 ]
