@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-13T12:44:58.186239+03:00",
-  "time": "13.12 12:44",
-  "rubric": "usa",
-  "form": "невозможный факт",
-  "layout": "от цифры",
-  "optics": [
-   "теневой двойник",
-   "сдвиг горизонта"
-  ],
-  "topic_key": "texas-taps-rainy-day-fund-gold",
-  "headline": "Техас начал копить собственное золото против доллара",
-  "fly": "Золотой стандарт на дому",
-  "subhead": "Слитки обеспечат независимую электронную систему расчетов.",
-  "final": "",
-  "actor": "texas comptroller",
-  "main_title": "Texas taps rainy-day fund for $500M gold buy",
-  "sources": [
-   "https://www.mining.com/texas-taps-rainy-day-fund-for-500m-gold-buy/"
-  ],
-  "message_id": 429,
-  "slot": "2026-12-13 37 9 * * *"
- },
- {
   "time_iso": "2026-12-13T19:42:39.118560+03:00",
   "time": "13.12 19:42",
   "rubric": "settlements",
@@ -1717,5 +1694,28 @@
   ],
   "message_id": 501,
   "slot": "2026-12-20 37 9 * * *"
+ },
+ {
+  "time_iso": "2026-12-20T16:01:16.785142+03:00",
+  "time": "20.12 16:01",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Лестница власти",
+   "Предел физики"
+  ],
+  "topic_key": "china",
+  "headline": "BYD уступил гонконгский контракт государственной корпорации CRRC",
+  "fly": "На запасных путях",
+  "final": "",
+  "main_title": "В Италии раскрыли, что отставка Залужного означает для Зеленского",
+  "sources": [
+   "https://ria.ru/20261220/otstavka-2139864129.html",
+   "https://asia.nikkei.com/business/transportation/byd-loses-out-on-hong-kong-next-gen-smart-mass-transit-project",
+   "https://www.rbc.ru/society/01/12/2026/6b0eae8f3644cd394710942e",
+   "https://eurasianet.org/central-asia-celebrates-uzbek-chess-champ"
+  ],
+  "message_id": 502,
+  "slot": "2026-12-20 22 12 * * *"
  }
 ]
