@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-12-13T02:40:33.149415+03:00",
-  "time": "13.12 02:40",
-  "rubric": "russia",
-  "form": "сухой тренд",
-  "layout": "от развязки",
-  "optics": [
-   "обменник",
-   "лестница власти"
-  ],
-  "topic_key": "putin-coca-cola-trump-zvonok",
-  "headline": "Российские активы Coca-Cola уцелели благодаря звонку Трампа",
-  "fly": "Праздник по спецсвязи",
-  "subhead": "Кремль согласился не трогать заводы напитков в обмен на неформальные обещания Белого дома.",
-  "final": "",
-  "actor": "vladimir putin",
-  "main_title": "Хроника «прямой линии» Владимира Путина. Президента спросили, когда закончится война, четкого ответа он не дал",
-  "sources": [
-   "https://www.bbc.co.uk/russian/live/cw4gnyzrdxr7t?at_medium=RSS&at_campaign=rss",
-   "https://www.theguardian.com/world/2026/dec/12/ukraine-war-briefing-putin-agrees-to-holiday-ceasefire-and-prisoner-swap-in-constructive-trump-call",
-   "https://en.mercopress.com/2026/12/12/russia-and-ukraine-agree-new-year-and-orthodox-christmas-truce-trump-says?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "https://www.themoscowtimes.com/2026/12/11/putin-agrees-to-holiday-ceasefire-in-ukraine-a812512"
-  ],
-  "message_id": 424,
-  "slot": "2026-12-13 37 23 * * *"
- },
- {
   "time_iso": "2026-12-13T05:13:04.280223+03:00",
   "time": "13.12 05:13",
   "rubric": "europe",
@@ -1746,5 +1720,30 @@
   ],
   "message_id": 497,
   "slot": "2026-12-20 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-20T05:14:01.911855+03:00",
+  "time": "20.12 05:14",
+  "rubric": "postsoviet",
+  "form": "вопрос",
+  "layout": "от цифры",
+  "optics": [
+   "лестница власти",
+   "жертвенная бухгалтерия"
+  ],
+  "topic_key": "zaluzhnyi-resignation-ambassador-uk",
+  "headline": "Сколько стоит отставка посла без согласия президента?",
+  "fly": "Королевская битва",
+  "subhead": "Офис Владимира Зеленского узнал об уходе Валерия Залужного из британских газет",
+  "final": "",
+  "actor": "zaluzhnyi",
+  "main_title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+  "sources": [
+   "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+   "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+   "https://meduza.io/feature/2026/12/19/zelenskiy-mozhet-ne-prinyat-otstavku-zaluzhnogo-s-posta-posla-v-velikobritanii-istochnik-meduzy-blizkiy-k-ego-ofisu"
+  ],
+  "message_id": 498,
+  "slot": "2026-12-20 7 2 * * *"
  }
 ]
