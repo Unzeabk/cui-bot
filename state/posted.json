@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-12-13T05:13:04.280223+03:00",
-  "time": "13.12 05:13",
-  "rubric": "europe",
-  "form": "чему учит",
-  "layout": "от предмета",
-  "optics": [
-   "разумные по одному",
-   "предел физики"
-  ],
-  "topic_key": "belgii-byudzhetny-krizis-de-vever",
-  "headline": "Чему бельгийский бюджетный тупик учит европейские коалиции",
-  "fly": "Невыполнимое расписание",
-  "subhead": "Пока партии защищали обещания избирателям, инфляция раздула бюджетную дыру ещё на 3 млрд евро",
-  "final": "",
-  "actor": "bart de wever",
-  "main_title": "Belgian government collapses over budget crisis",
-  "sources": [
-   "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1",
-   "https://kz.kursiv.media/2026-12-12/nvbr-korol-belgii-otpravil-v-otstavku-pravitelstvo-de-vevera-iz-za-byudzhetnogo-krizisa/?utm_source=rss&utm_medium=rss&utm_campaign=nvbr-korol-belgii-otpravil-v-otstavku-pravitelstvo-de-vevera-iz-za-byudzhetnogo-krizisa",
-   "https://meduza.io/news/2026/12/12/premier-ministr-belgii-ushel-v-otstavku-pravitelstvo-strany-uzhe-neskolko-mesyatsev-ne-mozhet-prinyat-byudzhet",
-   "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-  ],
-  "message_id": 425,
-  "slot": "2026-12-13 7 2 * * *"
- },
- {
   "time_iso": "2026-12-13T08:42:56.610335+03:00",
   "time": "13.12 08:42",
   "rubric": "world",
@@ -1745,5 +1719,28 @@
   ],
   "message_id": 498,
   "slot": "2026-12-20 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-20T08:47:21.456102+03:00",
+  "time": "20.12 08:47",
+  "rubric": "economy",
+  "form": "сухой тренд",
+  "layout": "от предмета",
+  "optics": [
+   "предел физики",
+   "обменник"
+  ],
+  "topic_key": "vilov-mintaya-2026",
+  "headline": "Минтай бьет рекорды перед сжатием квот",
+  "fly": "В сетях и на мели",
+  "subhead": "Рыбаки вылавливают больше рыбы на фоне пустых участков по другим биоресурсам",
+  "final": "",
+  "actor": "rosstat",
+  "main_title": "Вылов минтая по итогам 11 месяцев вырос на 5,3%",
+  "sources": [
+   "https://www.vedomosti.ru/business/news/2026/12/18/1421652-vilov-mintaya"
+  ],
+  "message_id": 499,
+  "slot": "2026-12-20 37 5 * * *"
  }
 ]
