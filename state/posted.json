@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-13T08:42:56.610335+03:00",
-  "time": "13.12 08:42",
-  "rubric": "world",
-  "form": "вопрос",
-  "layout": "от цифры",
-  "optics": [
-   "жертвенная бухгалтерия",
-   "лестница власти"
-  ],
-  "topic_key": "tankery-ormuz-ssha-iran",
-  "headline": "Зачем Вашингтон гонит под иранские ракеты больше танкеров?",
-  "fly": "Семь футов под огнём",
-  "subhead": "Минэнерго США рассчитывает сбить стоимость бензина за счет рисков частных судовладельцев.",
-  "final": "",
-  "actor": "bloomberg",
-  "main_title": "US Wants More Oil Tankers Through Strait Of Hormuz",
-  "sources": [
-   "https://gcaptain.com/us-wants-more-oil-tankers-through-strait-of-hormuz/",
-   "https://gcaptain.com/at-50-polar-star-heads-south-for-record-antarctic-mission-as-u-s-awaits-new-icebreakers/"
-  ],
-  "message_id": 426,
-  "slot": "2026-12-13 37 5 * * *"
- },
- {
   "time_iso": "2026-12-13T10:42:51.153032+03:00",
   "time": "13.12 10:42",
   "rubric": "regions",
@@ -1742,5 +1718,29 @@
   ],
   "message_id": 499,
   "slot": "2026-12-20 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-20T10:41:15.872444+03:00",
+  "time": "20.12 10:41",
+  "rubric": "china",
+  "form": "странная мелочь",
+  "layout": "от развязки",
+  "optics": [
+   "слепое пятно",
+   "обменник"
+  ],
+  "topic_key": "kitay-import-udobreniy-nefti-rossiya-2026",
+  "headline": "Китай нарастил закупки российской нефти и удобрений",
+  "fly": "Почва под ногами",
+  "subhead": "Пекин увеличивает импорт сырья из России, пока поставки нефти из других стран снижаются.",
+  "final": "",
+  "actor": "general administration of customs china",
+  "main_title": "Китай за январь - ноябрь нарастил импорт удобрений из России почти на 30%",
+  "sources": [
+   "https://tass.ru/ekonomika/28436301",
+   "https://rg.ru/2026/12/20/kitaj-narastil-import-rossijskoj-nefti.html"
+  ],
+  "message_id": 500,
+  "slot": "2026-12-20 37 7 * * *"
  }
 ]
