@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-13T22:11:31.750459+03:00",
-  "time": "13.12 22:11",
-  "rubric": "postsoviet",
-  "form": "конец явления",
-  "layout": "от предмета",
-  "optics": [
-   "жертвенная бухгалтерия",
-   "лестница власти"
-  ],
-  "topic_key": "uzbekistan-otmena-ekostandartov-benzin",
-  "headline": "Ташкент свернул экологическую реформу ради наполнения заправок",
-  "fly": "Дым отечества",
-  "subhead": "В страну вернётся топливо с пятидесятикратным содержанием серы.",
-  "final": "",
-  "actor": "pravitelstvo uzbekistana",
-  "main_title": "Узбекистан ограничивает экспорт бензина и упрощает импорт",
-  "sources": [
-   "https://kun.uz/ru/news/2026/12/13/uzbekistan-ogranichivaet-eksport-benzina-i-uproshchaet-import-64621",
-   "https://www.gazeta.uz/ru/2026/12/13/benzin-import/",
-   "https://www.gazeta.uz/ru/2026/12/13/petrol-uzbekistan-export/"
-  ],
-  "message_id": 431,
-  "slot": "2026-12-13 7 19 * * *"
- },
- {
   "time_iso": "2026-12-14T00:42:44.473695+03:00",
   "time": "14.12 00:42",
   "rubric": "regulation",
@@ -1785,5 +1760,29 @@
   ],
   "message_id": 506,
   "slot": "2026-12-20 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-12-21T00:41:40.480216+03:00",
+  "time": "21.12 00:41",
+  "rubric": "economy",
+  "form": "вопрос",
+  "layout": "от цифры",
+  "optics": [
+   "пузырь веры",
+   "предел физики"
+  ],
+  "topic_key": "rsbi-spad-noyabr-2026",
+  "headline": "Предновогодний сезон не удержал малый бизнес от спада",
+  "fly": "Сезон пустых надежд",
+  "subhead": "Разрыв между надеждами на праздничные продажи и реальной выручкой стал рекордным для ноября.",
+  "final": "",
+  "actor": "rsbi",
+  "main_title": "Индекс деловой активности RSBI опустился с 53,4 до 48,9 пункта",
+  "sources": [
+   "https://www.kommersant.ru/doc/9204107",
+   "https://www.kommersant.ru/doc/9203984"
+  ],
+  "message_id": 507,
+  "slot": "2026-12-21 37 21 * * *"
  }
 ]
