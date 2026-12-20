@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-13T19:42:39.118560+03:00",
-  "time": "13.12 19:42",
-  "rubric": "settlements",
-  "form": "вопрос",
-  "layout": "от развязки",
-  "optics": [
-   "обменник",
-   "предел физики"
-  ],
-  "topic_key": "set-a7-10-mlrd-usdt",
-  "headline": "Как компания Илана Шора обшла санкции на миллиарды",
-  "fly": "Чемоданный перевод",
-  "subhead": "Машины в Москва-Сити не успевали пересчитывать наличные для закупки токенов",
-  "final": "",
-  "actor": "a7",
-  "main_title": "FT: Связанная с Кремлем криптосеть провела $10 млрд в обход санкций",
-  "sources": [
-   "https://www.dw.com/ru/ft-связанная-с-кремлем-криптосеть-провела-10-млрд-в-обход-санкций/a-80212812?maca=rus-rss-ru-all-1126-rdf",
-   "https://ru.themoscowtimes.com/2026/12/13/tenevaya-kriptoset-kremlya-otmyla-10-mlrd-cherez-usdt-kriptu-pokupali-na-birzhe-a814200"
-  ],
-  "message_id": 430,
-  "slot": "2026-12-13 37 16 * * *"
- },
- {
   "time_iso": "2026-12-13T22:11:31.750459+03:00",
   "time": "13.12 22:11",
   "rubric": "postsoviet",
@@ -1742,5 +1718,30 @@
   ],
   "message_id": 503,
   "slot": "2026-12-20 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-20T19:50:19.026006+03:00",
+  "time": "20.12 19:50",
+  "rubric": "culture",
+  "form": "невозможный факт",
+  "layout": "от предмета",
+  "optics": [
+   "спектакль",
+   "обменник"
+  ],
+  "topic_key": "iran-ban-gta-6-2026",
+  "headline": "Иран запретил видеоигру с рекордной мировой выручкой",
+  "fly": "Запретный плод сладок",
+  "subhead": "Ограничения ввели спустя месяц после релиза, когда геймеры уже начали покупать копии на сером рынке",
+  "final": "",
+  "actor": "iran",
+  "main_title": "Иран запретил GTA VI из-за сцен насилия и сексуального контента",
+  "sources": [
+   "https://kz.kursiv.media/2026-12-20/tsse-iran-zapretil-gta-vi-iz-za-sczen-nasiliya-i-seksualnogo-kontenta/?utm_source=rss&utm_medium=rss&utm_campaign=tsse-iran-zapretil-gta-vi-iz-za-sczen-nasiliya-i-seksualnogo-kontenta",
+   "https://www.fontanka.ru/2026/12/20/76846309/",
+   "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+  ],
+  "message_id": 504,
+  "slot": "2026-12-20 37 16 * * *"
  }
 ]
