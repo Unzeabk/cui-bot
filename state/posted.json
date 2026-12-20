@@ -1,54 +1,5 @@
 [
  {
-  "time_iso": "2026-12-13T10:42:51.153032+03:00",
-  "time": "13.12 10:42",
-  "rubric": "regions",
-  "form": "неожиданная география",
-  "layout": "от предмета",
-  "optics": [
-   "предел физики",
-   "лестница власти"
-  ],
-  "topic_key": "udary-po-okb-planeta-novgorod",
-  "headline": "Выпуск российских ракет упёрся в новгородский завод",
-  "fly": "Тонкая пайка",
-  "subhead": "Украина бьёт по производителям компонентов, рассчитывая затормозить финальную сборку оружия.",
-  "final": "",
-  "actor": "vsu",
-  "main_title": "Война в Украине: 27 погибших в Запорожской области; ВСУ заявили об ударе по оборонному заводу в Великом Новгороде",
-  "sources": [
-   "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
-   "https://thebell.io/27-chelovek-pogibli-v-rezultate-rossiyskogo-udara-po-zaporozhyu",
-   "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
-  ],
-  "message_id": 427,
-  "slot": "2026-12-13 37 7 * * *"
- },
- {
-  "time_iso": "2026-12-13T11:34:15.644453+03:00",
-  "time": "13.12 11:34",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Лестница власти",
-   "Предел физики"
-  ],
-  "topic_key": "usa",
-  "headline": "Ставленник Трампа обрушил рынок акций собственного президента",
-  "fly": "Свой среди чужих",
-  "final": "",
-  "main_title": "«Они хотят, чтобы в нашей стране дела шли плохо?» // Дональд Трамп обвинил ФРС США в обрушении фондовых рынков — оценки СМИ",
-  "sources": [
-   "https://www.bloomberg.com/news/articles/2026-12-12/world-economy-latest-fed-raises-rates-signals-additional-tightening-in-2027",
-   "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-   "https://www.economist.com/united-states/2026/12/12/a-budget-brawl-exposed-deep-divides-among-republicans",
-   "https://novayagazeta.eu/articles/2026/12/13/kongress-i-tramp-soglasovali-vremennyi-biudzhet-ssha-i-predotvratili-shatdaun-news",
-   "https://www.kommersant.ru/doc/9168730"
-  ],
-  "message_id": 428,
-  "slot": "2026-12-13 22 8 * * *"
- },
- {
   "time_iso": "2026-12-13T12:44:58.186239+03:00",
   "time": "13.12 12:44",
   "rubric": "usa",
@@ -1742,5 +1693,29 @@
   ],
   "message_id": 500,
   "slot": "2026-12-20 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-20T12:55:18.073834+03:00",
+  "time": "20.12 12:55",
+  "rubric": "usa",
+  "form": "сухой тренд",
+  "layout": "от цифры",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "us-chip-tracking-rules-taiwan-suppliers-2026",
+  "headline": "Вашингтон планирует ввести правила проверки локации для передовых чипов",
+  "fly": "Координаты на чипе",
+  "subhead": "Министерство торговли США обещает представить новые требования в течение нескольких недель",
+  "final": "",
+  "actor": "taiwan semiconductor",
+  "main_title": "Taiwan chip suppliers hit by expanded US entity blacklist",
+  "sources": [
+   "https://www.intellinews.com/taiwan-chip-suppliers-hit-by-expanded-us-entity-blacklist/",
+   "https://asia.nikkei.com/business/tech/semiconductors/us-eyes-new-chip-tracking-rules-within-weeks-lutnick-says"
+  ],
+  "message_id": 501,
+  "slot": "2026-12-20 37 9 * * *"
  }
 ]
