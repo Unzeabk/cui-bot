@@ -1,98 +1,5 @@
 [
  {
-  "time_iso": "2026-12-14T17:16:29.276339+03:00",
-  "time": "14.12 17:16",
-  "rubric": "china",
-  "form": "сухой тренд",
-  "layout": "от развязки",
-  "optics": [
-   "лестница власти",
-   "предел физики"
-  ],
-  "topic_key": "japan-defense-budget-413bn",
-  "headline": "Япония планирует пятилетний оборонный бюджет в 66,3 триллиона иен",
-  "fly": "Восток дело тонкое",
-  "subhead": "Расходы на безопасность вырастут с 43 триллионов в текущем цикле",
-  "final": "",
-  "actor": "nikkei asia",
-  "main_title": "Japan ramps 5-year defense budget to $413bn under dual US, China pressure",
-  "sources": [
-   "https://asia.nikkei.com/politics/defense/japan-ramps-5-year-defense-budget-to-413bn-under-dual-us-china-pressure",
-   "https://en.mercopress.com/2026/12/14/trump-hosts-g20-at-his-doral-club-with-xi-meeting-in-focus?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "https://www.themoscowtimes.com/2026/12/14/fm-lavrov-arrives-in-miami-for-g20-summit-a812516"
-  ],
-  "message_id": 438,
-  "slot": "2026-12-14 7 14 * * *"
- },
- {
-  "time_iso": "2026-12-14T19:58:23.257280+03:00",
-  "time": "14.12 19:58",
-  "rubric": "world",
-  "form": "вопрос",
-  "layout": "от цифры",
-  "optics": [
-   "предел физики",
-   "обменник"
-  ],
-  "topic_key": "iea-oil-surplus-2027-stocks",
-  "headline": "Почему избыток нефти не обрушит цены в 2027 году?",
-  "fly": "Запасной выход",
-  "subhead": "МЭА ожидает, что весь профицит уйдет на восстановление истощенных хранилищ",
-  "final": "",
-  "actor": "serica energy",
-  "main_title": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
-  "sources": [
-   "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
-   "https://oilprice.com/Energy/Crude-Oil/OECD-Oil-Stocks-Keep-Draining-as-US-Emergency-Reserve-Falls.html",
-   "https://gcaptain.com/bp-ends-six-decades-in-uk-north-sea-with-3-6-billion-sale/",
-   "https://www.kommersant.ru/doc/9183829"
-  ],
-  "message_id": 439,
-  "slot": "2026-12-14 37 16 * * *"
- },
- {
-  "time_iso": "2026-12-14T20:54:46.185416+03:00",
-  "time": "14.12 20:54",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "settlements",
-  "headline": "Минфину не заманить держателей стейблкоинов на Мосбиржу",
-  "fly": "Налог на доверие",
-  "final": "",
-  "main_title": "Минфин внёс в Госдуму поправку, предусматривающую освобождение операций с USDT от уплаты НДС. В первый день торгов на Мосбирже не был…",
-  "sources": [
-   "https://t.me/banksta/107580"
-  ],
-  "message_id": 440,
-  "slot": "2026-12-14 52 17 * * *"
- },
- {
-  "time_iso": "2026-12-14T22:12:20.174276+03:00",
-  "time": "14.12 22:12",
-  "rubric": "settlements",
-  "form": "абсурд как явление",
-  "layout": "от предмета",
-  "optics": [
-   "обратный эффект",
-   "теневой двойник"
-  ],
-  "topic_key": "nds-na-usdt-nalogi-obmenniki",
-  "headline": "Мосбиржа встретила торги цифровым долларом налогом на добавленную стоимость",
-  "fly": "Двадцать два несчастья",
-  "subhead": "Минфин спешно обнуляет сбор, без которого биржевые расчеты не полетят. Но сборщиками налогов сделают уличные обменники.",
-  "final": "",
-  "actor": "minfin",
-  "main_title": "Минфин предложил освободить USDT от НДС и сделать криптообменники налоговыми агентами",
-  "sources": [
-   "https://frankmedia.ru/321447",
-   "https://t.me/markettwits/397174",
-   "https://www.interfax.ru/business/1135592"
-  ],
-  "message_id": 441,
-  "slot": "2026-12-14 7 19 * * *"
- },
- {
   "time_iso": "2026-12-15T00:41:43.603841+03:00",
   "time": "15.12 00:41",
   "rubric": "business",
@@ -1807,5 +1714,31 @@
   ],
   "message_id": 514,
   "slot": "2026-12-21 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-22T00:42:06.949603+03:00",
+  "time": "22.12 00:42",
+  "rubric": "economy",
+  "form": "конец явления",
+  "layout": "от предмета",
+  "optics": [
+   "предел физики",
+   "обменник"
+  ],
+  "topic_key": "russia-oil-output-low-2026",
+  "headline": "Россия добывает меньше всего нефти с 2003 года",
+  "fly": "Нефть на мелководье",
+  "subhead": "Переработка упала до минимума, а порты не справляются с излишками сырья.",
+  "final": "",
+  "actor": "bloomberg",
+  "main_title": "Россия добывает меньше всего нефти с 2003 года: из-за ударов по НПЗ ее негде перерабатывать и трудно продать — Bloomberg",
+  "sources": [
+   "https://t.me/thebell_io/40324",
+   "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
+   "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+   "https://www.themoscowtimes.com/2026/12/21/russia-to-ferry-passengers-to-crimea-by-boat-after-ukrainian-strikes-a812584"
+  ],
+  "message_id": 515,
+  "slot": "2026-12-22 37 21 * * *"
  }
 ]
