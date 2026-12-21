@@ -1,51 +1,5 @@
 [
  {
-  "time_iso": "2026-12-14T10:54:04.864203+03:00",
-  "time": "14.12 10:54",
-  "rubric": "indicators",
-  "form": "показатели",
-  "optics": [],
-  "topic_key": "pokazateli-2026-50",
-  "headline": "Цифра недели — Доходы бюджета",
-  "fly": "",
-  "final": "",
-  "main_title": "",
-  "sources": [
-   "https://news.am/ru/news/1081140",
-   "https://www.cbr.ru/currency_base/daily/",
-   "https://www.cbr.ru/hd_base/KeyRate/",
-   "https://www.cbr.ru/hd_base/metall/metall_base_new/",
-   "https://www.finmarket.ru/main/article/6769477",
-   "https://www.kommersant.ru/doc/9183814",
-   "https://www.rbc.ru/rbcfreenews/6b0efca23266fe99d09fe061",
-   "https://www.vedomosti.ru/business/articles/2026/12/14/1420456-predelnii-razmer-poshlini-na-vivoz-masla",
-   "https://www.vedomosti.ru/economics/articles/2026/12/14/1420436-dohodi-byudzheta-virosli"
-  ],
-  "message_id": 436,
-  "slot": "2026-12-14 52 7 * * 1"
- },
- {
-  "time_iso": "2026-12-14T11:37:57.074531+03:00",
-  "time": "14.12 11:37",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Обратный эффект",
-   "Теневой двойник"
-  ],
-  "topic_key": "regulation",
-  "headline": "ФАС отрезает российский бизнес от аудитории YouTube и Telegram",
-  "fly": "Рекламная пауза",
-  "final": "",
-  "main_title": "В России с нового года запретят любую рекламу в YouTube и Telegram",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/14/v-rossii-s-novogo-goda-zapretyat-lyubuyu-reklamu-v-youtube-i-telegram-a814228",
-   "https://t.me/banksta/107533"
-  ],
-  "message_id": 437,
-  "slot": "2026-12-14 22 8 * * *"
- },
- {
   "time_iso": "2026-12-14T17:16:29.276339+03:00",
   "time": "14.12 17:16",
   "rubric": "china",
@@ -1804,5 +1758,31 @@
   ],
   "message_id": 512,
   "slot": "2026-12-21 52 7 * * 1"
+ },
+ {
+  "time_iso": "2026-12-21T12:40:22.306229+03:00",
+  "time": "21.12 12:40",
+  "rubric": "sanctions",
+  "form": "портрет",
+  "layout": "от цифры",
+  "optics": [
+   "лестница власти",
+   "теневой двойник"
+  ],
+  "topic_key": "abramovich-a7-crypto-network",
+  "headline": "Как структуры Романа Абрамовича построили теневую платежную сеть Кремля",
+  "fly": "Все ходы записаны",
+  "subhead": "Миллиардер лично поручился за беглого банкира и обеспечил политическое прикрытие проектам обхода санкций",
+  "final": "",
+  "actor": "roman abramovich",
+  "main_title": "FT: Абрамович помог создать криптосеть Кремля для отмывания денег и обхода санкций",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/21/ft-abramovich-pomog-sozdat-kriptoset-kremlya-dlya-otmyvaniya-deneg-i-obhoda-a814720",
+   "https://novayagazeta.eu/articles/2026/12/21/abramovich-pokrovitelstvoval-platezhnoi-platforme-a7-dlia-obkhoda-sanktsii-i-dobilsia-ee-podderzhki-so-storony-putina-ft-news",
+   "https://t.me/thebell_io/40318",
+   "https://t.me/agentstvonews/18831"
+  ],
+  "message_id": 513,
+  "slot": "2026-12-21 37 9 * * *"
  }
 ]
