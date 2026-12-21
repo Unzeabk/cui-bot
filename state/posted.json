@@ -1782,5 +1782,28 @@
   ],
   "message_id": 509,
   "slot": "2026-12-21 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-21T08:43:31.395760+03:00",
+  "time": "21.12 08:43",
+  "rubric": "postsoviet",
+  "form": "конец явления",
+  "layout": "от цифры",
+  "optics": [
+   "лестница власти",
+   "обменник"
+  ],
+  "topic_key": "saneg-license-revoked-turon-energy",
+  "headline": "Крупнейшая частная нефтяная компания Узбекистана уступает место государству",
+  "fly": "Король умер, да здравствует фонд",
+  "subhead": "Сотрудников уволили до того, как лицензии перешли к структуре Фонда реконструкции и развития.",
+  "final": "",
+  "actor": "saneg",
+  "main_title": "Лицензия Saneg аннулирована, сообщается о передаче её активов государственной компании",
+  "sources": [
+   "https://kun.uz/ru/news/2026/12/19/litsenziya-saneg-annulirovana-soobshchaetsya-o-peredache-eyo-aktivov-gosudarstvennoy-kompanii-65610"
+  ],
+  "message_id": 510,
+  "slot": "2026-12-21 37 5 * * *"
  }
 ]
