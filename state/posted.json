@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-14T10:39:26.585535+03:00",
-  "time": "14.12 10:39",
-  "rubric": "europe",
-  "form": "конец явления",
-  "layout": "от предмета",
-  "optics": [
-   "предел физики",
-   "жертвенная бухгалтерия"
-  ],
-  "topic_key": "bp-exit-north-sea-serica",
-  "headline": "BP завершила шестидесятилетнюю эру добычи в Северном море",
-  "fly": "Сухими из воды",
-  "subhead": "Остаточную выработку забирает игрок второго эшелона, пока Лондон сворачивает новые лицензии.",
-  "final": "",
-  "actor": "bp",
-  "main_title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-  "sources": [
-   "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-   "https://www.ft.com/content/92d091a1-c303-4506-a122-774a6aeb3b4c?syn-25a6b1a6=1"
-  ],
-  "message_id": 435,
-  "slot": "2026-12-14 37 7 * * *"
- },
- {
   "time_iso": "2026-12-14T10:54:04.864203+03:00",
   "time": "14.12 10:54",
   "rubric": "indicators",
@@ -1806,5 +1782,27 @@
   ],
   "message_id": 511,
   "slot": "2026-12-21 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-21T10:56:18.265839+03:00",
+  "time": "21.12 10:56",
+  "rubric": "indicators",
+  "form": "показатели",
+  "optics": [],
+  "topic_key": "pokazateli-2026-51",
+  "headline": "Цифра недели — Золото, грамм",
+  "fly": "",
+  "final": "",
+  "main_title": "",
+  "sources": [
+   "https://frankmedia.ru/322489",
+   "https://rg.ru/2026/12/21/novak-zaiavil-ob-ozhidaemom-vvode-35-gvt-elektrogeneracii-v-2026-godu.html",
+   "https://t.me/markettwits/397896",
+   "https://www.cbr.ru/currency_base/daily/",
+   "https://www.cbr.ru/hd_base/KeyRate/",
+   "https://www.cbr.ru/hd_base/metall/metall_base_new/"
+  ],
+  "message_id": 512,
+  "slot": "2026-12-21 52 7 * * 1"
  }
 ]
