@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-14T08:41:29.293735+03:00",
-  "time": "14.12 08:41",
-  "rubric": "postsoviet",
-  "form": "вопрос",
-  "layout": "от развязки",
-  "optics": [
-   "спектакль",
-   "предел физики"
-  ],
-  "topic_key": "central-asia-s7-plus-corridor",
-  "headline": "Зачем среднеазиатские дипломаты поддержали невозможный американский маршрут?",
-  "fly": "Шёлковый тупик",
-  "subhead": "Проект обещает прямую дорогу к рынкам Запада. В реальности путь к морю лежит через линию фронта.",
-  "final": "",
-  "actor": "eurasianet",
-  "main_title": "Central Asian states express enthusiasm for connectivity initiative",
-  "sources": [
-   "https://eurasianet.org/central-asian-states-express-enthusiasm-for-connectivity-initiative",
-   "https://eurasianet.org/turkmenistans-expanding-freight-transport-towards-iran-and-opportunities-for-uzbekistan",
-   "https://eurasianet.org/nanjing-initiative-creates-framework-for-deeper-china-central-asia-cooperation"
-  ],
-  "message_id": 434,
-  "slot": "2026-12-14 37 5 * * *"
- },
- {
   "time_iso": "2026-12-14T10:39:26.585535+03:00",
   "time": "14.12 10:39",
   "rubric": "europe",
@@ -1805,5 +1780,31 @@
   ],
   "message_id": 510,
   "slot": "2026-12-21 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-21T10:43:19.582726+03:00",
+  "time": "21.12 10:43",
+  "rubric": "business",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "t-tehnologii-konsolidirovali-tochku",
+  "headline": "Как Т-Технологии собрали сто процентов Точки за чужие деньги",
+  "fly": "В одних руках",
+  "subhead": "Сделка на восемьдесят четыре миллиарда обошлась без живых денег группы",
+  "final": "Экосистема приросла клиентами без затрат для основного капитала.",
+  "actor": "t-tehnologii",
+  "main_title": "«Т-Технологии» консолидировали 100% «Точки»",
+  "sources": [
+   "https://www.kommersant.ru/doc/9204348",
+   "https://www.vedomosti.ru/finance/news/2026/12/21/1422480-konsolidatsiyu-tochki",
+   "https://ru.themoscowtimes.com/2026/12/21/gruppa-t-tehnologii-zavershila-konsolidaciyu-100-banka-tochka-a814709",
+   "https://www.interfax.ru/business/1137899"
+  ],
+  "message_id": 511,
+  "slot": "2026-12-21 37 7 * * *"
  }
 ]
