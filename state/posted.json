@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-12-14T02:40:12.307685+03:00",
-  "time": "14.12 02:40",
-  "rubric": "finance",
-  "form": "сухой тренд",
-  "layout": "от предмета",
-  "optics": [
-   "метрика-оборотень",
-   "сдвиг горизонта"
-  ],
-  "topic_key": "vlozheniya-v-bumagi-obognali-depozity",
-  "headline": "Вложения в ценные бумаги впервые обогнали прирост вкладов",
-  "fly": "Охота за купоном",
-  "subhead": "Четыре пятых биржевого притока составила покупка чужих долгов.",
-  "final": "",
-  "actor": "mosbirzha",
-  "main_title": "❗️🇷🇺#акции #облигации #депозиты #россия",
-  "sources": [
-   "https://t.me/markettwits/397021",
-   "https://www.interfax.ru/business/1135346",
-   "https://t.me/markettwits/397020",
-   "https://t.me/markettwits/397018"
-  ],
-  "message_id": 433,
-  "slot": "2026-12-14 37 23 * * *"
- },
- {
   "time_iso": "2026-12-14T08:41:29.293735+03:00",
   "time": "14.12 08:41",
   "rubric": "postsoviet",
@@ -1785,5 +1759,28 @@
   ],
   "message_id": 508,
   "slot": "2026-12-21 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-21T05:12:23.696863+03:00",
+  "time": "21.12 05:12",
+  "rubric": "china",
+  "form": "сухой тренд",
+  "layout": "от предмета",
+  "optics": [
+   "обратный эффект",
+   "метрика-оборотень"
+  ],
+  "topic_key": "tsenovoe-preimushchestvo-kitayskikh-tovarov-2026",
+  "headline": "Китайские товары стали дешевле российских на тридцать процентов",
+  "fly": "Чужая дефляция",
+  "subhead": "Совокупный товарооборот ЕАЭС с КНР на этом фоне готовится поставить рекорд в 350 миллиардов долларов.",
+  "final": "",
+  "actor": "vedomosti",
+  "main_title": "Ценовое преимущество китайских товаров на рынке России превысило 30% за два года",
+  "sources": [
+   "https://www.vedomosti.ru/economics/articles/2026/12/21/1422431-tsenovoe-preimuschestvo-kitaiskih-tovarov"
+  ],
+  "message_id": 509,
+  "slot": "2026-12-21 7 2 * * *"
  }
 ]
