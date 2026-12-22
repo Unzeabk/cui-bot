@@ -1,52 +1,5 @@
 [
  {
-  "time_iso": "2026-12-15T22:13:37.450472+03:00",
-  "time": "15.12 22:13",
-  "rubric": "postsoviet",
-  "form": "конец явления",
-  "layout": "от развязки",
-  "optics": [
-   "обратный эффект",
-   "разумные по одному"
-  ],
-  "topic_key": "tajikistan-russia-fuel-imports",
-  "headline": "Таджикистан резко урезал закупки российского топлива",
-  "fly": "Цистерны в разлуке",
-  "subhead": "Альтернативные маршруты упираются в сложный транзит и санкции, а расходы на поставки из России всё равно выросли.",
-  "final": "",
-  "actor": "rosneft",
-  "main_title": "Russia’s Fuel Dominance in Tajikistan Is Beginning to Crack",
-  "sources": [
-   "https://oilprice.com/Energy/Energy-General/Russias-Fuel-Dominance-in-Tajikistan-Is-Beginning-to-Crack.html"
-  ],
-  "message_id": 452,
-  "slot": "2026-12-15 7 19 * * *"
- },
- {
-  "time_iso": "2026-12-16T00:42:23.913986+03:00",
-  "time": "16.12 00:42",
-  "rubric": "newmarkets",
-  "form": "странная мелочь",
-  "layout": "от цифры",
-  "optics": [
-   "метрика-оборотень",
-   "лестница власти"
-  ],
-  "topic_key": "baltic-exchange-mercuria-tanker-index",
-  "headline": "Балтийская биржа защитила в суде индекс без сделок",
-  "fly": "Бумага всё стерпит",
-  "subhead": "Отмена фиктивной котировки фрахта грозила дефолтами по срочным контрактам на сотни миллионов долларов.",
-  "final": "",
-  "actor": "baltic exchange",
-  "main_title": "Baltic Exchange defeats Mercuria in landmark tanker index battle",
-  "sources": [
-   "https://splash247.com/baltic-exchange-defeats-mercuria-in-landmark-tanker-index-battle/",
-   "https://gcaptain.com/judge-rejects-mercurias-tanker-rate-challenge-despite-flaws-in-baltic-benchmark/"
-  ],
-  "message_id": 453,
-  "slot": "2026-12-16 37 21 * * *"
- },
- {
   "time_iso": "2026-12-16T05:18:29.829627+03:00",
   "time": "16.12 05:18",
   "rubric": "regulation",
@@ -1716,5 +1669,30 @@
   ],
   "message_id": 524,
   "slot": "2026-12-22 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-12-23T00:48:12.037435+03:00",
+  "time": "23.12 00:48",
+  "rubric": "budget",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "предел физики",
+   "жертвенная бухгалтерия"
+  ],
+  "topic_key": "rzhd-tarif-increase-2027",
+  "headline": "Бессрочная надбавка к тарифам РЖД соберёт девяносто миллиардов",
+  "fly": "Сбором по нитке",
+  "subhead": "Объём перевозок упал до минимума с 2009 года, а инвестпрограмму режут второй год подряд",
+  "final": "",
+  "actor": "rzd",
+  "main_title": "Бизнесу резко поднимут тарифы на железнодорожные перевозки, чтобы наполнить бюджет РЖД",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/22/biznesu-rezko-podnimut-tarify-na-zheleznodorozhnye-perevozki-chtoby-napolnit-a814842",
+   "https://www.fontanka.ru/2026/12/23/76851350/",
+   "https://www.kommersant.ru/doc/9205140"
+  ],
+  "message_id": 525,
+  "slot": "2026-12-23 37 21 * * *"
  }
 ]
