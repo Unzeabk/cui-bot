@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-15T19:49:47.535067+03:00",
-  "time": "15.12 19:49",
-  "rubric": "defense",
-  "form": "вопрос",
-  "layout": "от цифры",
-  "optics": [
-   "спектакль",
-   "предел физики"
-  ],
-  "topic_key": "minpromtorg-keshbek-drony-konversiya",
-  "headline": "Для кого Минпромторг засекретил субсидии на гражданские дроны?",
-  "fly": "Тайна мирного неба",
-  "subhead": "На конверсию отрасли заложили 300 млн рублей. Списки получателей решили скрыть.",
-  "final": "",
-  "actor": "minpromtorg",
-  "main_title": "Минпромторг введет «кешбэк» за использование гражданских беспилотников.  Власти начинают готовить отрасль к окончанию войны — Илья Шуманов",
-  "sources": [
-   "https://theins.ru/news/300693",
-   "https://www.cnews.ru/news/line/2026-12-15_infosistemy_dzhet_vypustila"
-  ],
-  "message_id": 451,
-  "slot": "2026-12-15 37 16 * * *"
- },
- {
   "time_iso": "2026-12-15T22:13:37.450472+03:00",
   "time": "15.12 22:13",
   "rubric": "postsoviet",
@@ -1696,5 +1672,24 @@
   ],
   "message_id": 522,
   "slot": "2026-12-22 37 16 * * *"
+ },
+ {
+  "time_iso": "2026-12-22T20:58:18.919284+03:00",
+  "time": "22.12 20:58",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "tech",
+  "headline": "Минпромторгу пора прекратить банкротить разработчиков микроэлектроники",
+  "fly": "Дело техники",
+  "final": "",
+  "main_title": "«Не знают, из чего платить зарплаты». Один из ведущих российских разработчиков микроэлектроники начал массовые сокращения из-за отсутствия денег",
+  "sources": [
+   "https://t.me/markettwits/398101",
+   "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+   "https://ru.themoscowtimes.com/2026/12/22/ne-znayut-iz-chego-platit-zarplaty-odin-iz-vedushchih-rossiyskih-razrabotchikov-a814840"
+  ],
+  "message_id": 523,
+  "slot": "2026-12-22 52 17 * * *"
  }
 ]
