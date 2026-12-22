@@ -1,49 +1,5 @@
 [
  {
-  "time_iso": "2026-12-15T12:43:21.258493+03:00",
-  "time": "15.12 12:43",
-  "rubric": "regulation",
-  "form": "абсурд как явление",
-  "layout": "от предмета",
-  "optics": [
-   "обратный эффект",
-   "разумные по одному"
-  ],
-  "topic_key": "platon-regional-roads-expansion",
-  "headline": "Регионы просят распространить платный «Платон» на свои дороги",
-  "fly": "Плата за колею",
-  "subhead": "Под контроль хотят взять 1,5 млн километров трасс, но перевозчики заложат новые сборы в розничные цены.",
-  "final": "",
-  "actor": "mintrans",
-  "main_title": "Власти решили распространить сбор с дальнобойщиков на региональные дороги. Перевозчики предупреждали, что это приведет к росту цен",
-  "sources": [
-   "https://t.me/agentstvonews/18736",
-   "https://www.fontanka.ru/2026/12/15/76833884/",
-   "https://ru.themoscowtimes.com/2026/12/15/chinovniki-reshili-sdelat-platnym-proezd-dlya-gruzovikov-po-vsem-dorogam-a814321",
-   "https://novayagazeta.eu/articles/2026/12/15/v-rossii-mogut-vvesti-platnyi-proezd-dlia-gruzovikov-po-regionalnym-i-mestnym-dorogam-news"
-  ],
-  "message_id": 448,
-  "slot": "2026-12-15 37 9 * * *"
- },
- {
-  "time_iso": "2026-12-15T13:58:17.649035+03:00",
-  "time": "15.12 13:58",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "property",
-  "headline": "Возврат кадастровых налогов за три года останется иллюзией",
-  "fly": "Мнение редакции",
-  "final": "",
-  "main_title": "Росреестр предложил увеличить срок оспаривания «архивной» кадастровой стоимости",
-  "sources": [
-   "https://frankmedia.ru/273374",
-   "https://www.vedomosti.ru/economics/articles/2026/12/15/1420767-rosreestr-predlozhil-uvelichit-srok"
-  ],
-  "message_id": 449,
-  "slot": "2026-12-15 52 10 * * *"
- },
- {
   "time_iso": "2026-12-15T17:36:36.532538+03:00",
   "time": "15.12 17:36",
   "rubric": "property",
@@ -1715,5 +1671,29 @@
   ],
   "message_id": 520,
   "slot": "2026-12-22 37 9 * * *"
+ },
+ {
+  "time_iso": "2026-12-22T17:14:03.335755+03:00",
+  "time": "22.12 17:14",
+  "rubric": "defense",
+  "form": "странная мелочь",
+  "layout": "от предмета",
+  "optics": [
+   "жертвенная бухгалтерия",
+   "метрика-оборотень"
+  ],
+  "topic_key": "grazhdanskie-bolnitsy-minoborony-zakonoproekt-2026",
+  "headline": "Госдума разрешила Минобороны использовать гражданские больницы для лечения раненых",
+  "fly": "На койко-месте",
+  "subhead": "Военные стандарты помощи станут приоритетными в гражданских медучреждениях при мобилизации и конфликтах.",
+  "final": "",
+  "actor": "gosduma",
+  "main_title": "Госдума разрешила массово передавать гражданские больницы под лечение раненых с фронта",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/22/gosduma-razreshila-massovo-peredavat-grazhdanskie-bolnicy-pod-lechenie-ranenyh-s-a814823",
+   "https://www.kommersant.ru/doc/9206054"
+  ],
+  "message_id": 521,
+  "slot": "2026-12-22 7 14 * * *"
  }
 ]
