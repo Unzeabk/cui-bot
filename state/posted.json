@@ -1,56 +1,5 @@
 [
  {
-  "time_iso": "2026-12-15T10:44:48.960188+03:00",
-  "time": "15.12 10:44",
-  "rubric": "usa",
-  "form": "вопрос",
-  "layout": "от развязки",
-  "optics": [
-   "предел физики",
-   "обменник"
-  ],
-  "topic_key": "uk-unemployment-boe-rate-decision",
-  "headline": "Как британский рынок труда обвалил фунт до двадцатимесячного минимума",
-  "fly": "Конец истории",
-  "subhead": "Зарплаты впервые за три года перестали опережать инфляцию перед решением Банка Англии",
-  "final": "",
-  "actor": "bank of england",
-  "main_title": "U.K. Unemployment Rises as BOE Mulls Rate Decision",
-  "sources": [
-   "https://www.wsj.com/economy/u-k-unemployment-rises-as-boe-mulls-rate-decision-ad49e1f0?mod=rss_worldnews",
-   "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main",
-   "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-   "https://www.bloomberg.com/news/articles/2026-12-15/uk-jobless-rate-rises-wages-slow-before-boe-rates-decision"
-  ],
-  "message_id": 446,
-  "slot": "2026-12-15 37 7 * * *"
- },
- {
-  "time_iso": "2026-12-15T11:50:21.279742+03:00",
-  "time": "15.12 11:50",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Разумные по одному",
-   "Жертвенная бухгалтерия"
-  ],
-  "topic_key": "economy",
-  "headline": "Госкорпорации заработали на депозитах за счёт мелких поставщиков",
-  "fly": "В долгий ящик",
-  "final": "",
-  "main_title": "Власти решили переписать всех финансовых блогеров и ввести контроль за их контентом",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/15/vlasti-reshili-perepisat-vseh-finansovyh-blogerov-i-vvesti-kontrol-za-ih-a814317",
-   "https://frankmedia.ru/321489",
-   "https://frankmedia.ru/321486",
-   "https://www.kommersant.ru/doc/9184910",
-   "https://t.me/banksta/107637",
-   "https://meduza.io/news/2026/12/15/v-rossii-sobirayutsya-vzimat-platu-za-proezd-gruzovikov-po-regionalnym-trassam"
-  ],
-  "message_id": 447,
-  "slot": "2026-12-15 22 8 * * *"
- },
- {
   "time_iso": "2026-12-15T12:43:21.258493+03:00",
   "time": "15.12 12:43",
   "rubric": "regulation",
@@ -1742,5 +1691,29 @@
   ],
   "message_id": 519,
   "slot": "2026-12-22 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-22T12:56:29.591768+03:00",
+  "time": "22.12 12:56",
+  "rubric": "regulation",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "лестница власти",
+   "предел физики"
+  ],
+  "topic_key": "fnss-nalogovye-proverki-nds-2026",
+  "headline": "Налоговая снизила порог выездных проверок до одного миллиона рублей",
+  "fly": "С миру по нитке",
+  "subhead": "В Москве отказались от негласного ориентира в пятнадцать миллионов рублей, и теперь под угрозой проверки оказываются компании, в цепочках которых есть сомнительные звенья.",
+  "final": "",
+  "actor": "fns",
+  "main_title": "Бизнес столкнулся с ужесточением подхода ФНС к схемам с «бумажным» НДС",
+  "sources": [
+   "https://frankmedia.ru/322924",
+   "https://www.kommersant.ru/doc/9205174"
+  ],
+  "message_id": 520,
+  "slot": "2026-12-22 37 9 * * *"
  }
 ]
