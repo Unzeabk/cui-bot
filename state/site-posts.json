@@ -1,6 +1,81 @@
 [
  {
   "kind": "note",
+  "time_iso": "2026-12-22T12:56:28.688409+03:00",
+  "rubric": "regulation",
+  "fly": "С миру по нитке",
+  "headline": "Налоговая снизила порог выездных проверок до одного миллиона рублей",
+  "subhead": "В Москве отказались от негласного ориентира в пятнадцать миллионов рублей, и теперь под угрозой проверки оказываются компании, в цепочках которых есть сомнительные звенья.",
+  "paragraphs": [
+   "Налоговые органы усилили давление на компании из-за схем с «бумажным» НДС, и в первую очередь это ощущается в Москве, пишет [«Коммерсантъ»](https://www.kommersant.ru/doc/9205174). Раньше в столице действовал негласный ориентир для назначения выездной проверки от 15 млн рублей потенциальных доначислений, но теперь инспекторы предупреждают о готовности нанести визит и при сумме в 1 млн рублей.",
+   "Смещение центра решений на уровень УФНС и центрального аппарата ФНС, а также принцип экстерриториальности позволили подключать регионы с более низким порогом проверок. Основатель адвокатской практики DA Tax Дмитрий Анищенко отмечает, что рынок склоняется к версии «пугалок», однако при выборе между добровольной доплатой и выездной проверкой за три года бизнес нередко предпочитает заплатить даже при спорных претензиях, как указывает партнер юркомпании АНП ЗЕНИТ Альфия Ярулина.",
+   "Параллельно участились краткие уведомления без детального разбора вины и осведомленности о проблемном звене. Управляющий партнер юркомпании «Архитектура права» Андрей Зуйков связывает это с логикой переговорного давления на налогоплательщиков.",
+   "В самой ФНС подчеркивают, что при отказе раскрыть реального исполнителя сделки в вычетах отказывают полностью, хотя для полностью добросовестного бизнеса рисков не видят. Руководитель практики Forward Legal Роман Гусак ожидает роста эффективности проверок, так как цена риска стала несоразмерной любой выгоде от схем."
+  ],
+  "final": "",
+  "topic_key": "fnss-nalogovye-proverki-nds-2026",
+  "message_id": 520,
+  "cover": "cover-20261222-1256.jpg",
+  "telegraph": "",
+  "place": {
+   "name": "Москва",
+   "lat": 55.75,
+   "lon": 37.62,
+   "scale": "country"
+  },
+  "seo_title": "ФНС снизила порог для выездных налоговых проверок до 1 млн рублей",
+  "seo_description": "Налоговые органы в Москве снизили негласный порог для выездных проверок с 15 млн до 1 млн рублей. Мера направлена на борьбу со схемами по уклонению от НДС.",
+  "entities": [
+   {
+    "name": "Федеральная налоговая служба",
+    "type": "org"
+   },
+   {
+    "name": "Москва",
+    "type": "place"
+   },
+   {
+    "name": "НДС",
+    "type": "instrument"
+   },
+   {
+    "name": "выездная налоговая проверка",
+    "type": "topic"
+   }
+  ],
+  "visuals": {
+   "blocks": [
+    {
+     "title": "Снижение порога выездных проверок",
+     "a": {
+      "label": "",
+      "value": "15 млн рублей",
+      "caption": "прежний негласный ориентир"
+     },
+     "b": {
+      "label": "",
+      "value": "1 млн рублей",
+      "caption": "новый порог для проверок"
+     },
+     "type": "vs",
+     "para": 0,
+     "source": "Коммерсантъ"
+    }
+   ],
+   "place": {
+    "name": "МОСКВА",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "scale": "city",
+    "region": "Москва, Россия",
+    "title": "Москва"
+   },
+   "v": 11,
+   "r": 6
+  }
+ },
+ {
+  "kind": "note",
   "time_iso": "2026-12-22T10:42:04.027025+03:00",
   "rubric": "postsoviet",
   "fly": "Общий знаменатель",
@@ -1866,7 +1941,115 @@
     "Yet the existence of this closed circle of beneficiaries highlights the distortion across the system of capital allocation. While commodity giants and steelmakers freeze dividend programmes, investment capital migrates towards risk-free deposits and floating-rate debt instruments. Credit institutions with vulnerable balance sheets and minimal capital cushions are curtailing lending and tightening underwriting standards. The economy is losing the incentive for productive risk: commissioning new production lines is senseless at current corporate debt-service costs.",
     "As traders tally the losses from the December slide, terminal screens show the year’s systemic outcome. Record export revenues and a geopolitical surge in crude prices supported nominal export figures, but proved useless against domestic technological bottlenecks. The engine of state spending burned hundreds of billions of roubles without traction, confirming an austere truth: expensive fuel in the tank cannot move a vehicle with a seized engine. The stock index's descent to a four-month low is capital's rational response to the exhaustion of physical growth limits."
    ],
-   "model": "gemini-3.8-flash"
+   "model": "gemini-3.8-flash",
+   "visuals": {
+    "blocks": [
+     {
+      "type": "chart",
+      "kind": "line",
+      "para": 1,
+      "title": "Central bank key rate over the year",
+      "unit": "% per annum, at month-end",
+      "points": [
+       [
+        "Jan",
+        16.0
+       ],
+       [
+        "Feb",
+        15.5
+       ],
+       [
+        "Mar",
+        15.0
+       ],
+       [
+        "Apr",
+        14.5
+       ],
+       [
+        "May",
+        14.5
+       ],
+       [
+        "Jun",
+        14.25
+       ],
+       [
+        "Jul",
+        14.0
+       ],
+       [
+        "Aug",
+        14.0
+       ],
+       [
+        "Sep",
+        14.0
+       ],
+       [
+        "Oct",
+        14.0
+       ],
+       [
+        "Nov",
+        14.0
+       ],
+       [
+        "Dec",
+        14.0
+       ]
+      ],
+      "highlight": 11,
+      "source": "Bank of Russia",
+      "context": true
+     },
+     {
+      "title": "Budget deficit exceeds target",
+      "a": {
+       "label": "",
+       "value": "1.6%",
+       "caption": "GDP deficit target"
+      },
+      "b": {
+       "label": "",
+       "value": "2.8%",
+       "caption": "full-year deficit"
+      },
+      "type": "vs",
+      "para": 4,
+      "source": "Rosstat, Finance Ministry"
+     },
+     {
+      "title": "A fractured corporate landscape",
+      "wins": [
+       {
+        "name": "Inter RAO",
+        "why": "money-market income amid 14% rates"
+       },
+       {
+        "name": "HeadHunter",
+        "why": "results protected by free liquidity"
+       }
+      ],
+      "pays": [
+       {
+        "name": "Borrowers",
+        "why": "burden of rising interest expenses"
+       },
+       {
+        "name": "Steelmakers",
+        "why": "dividend freezes and investment cuts"
+       }
+      ],
+      "type": "players",
+      "para": 12,
+      "source": ""
+     }
+    ],
+    "place": null
+   },
+   "vis_key": "[[{\"context\": true, \"highlight\": 11, \"kind\": \"line\", \"para\": 1, \"points\": [[\"янв\", 16.0], [\"фев\", 15.5], [\"мар\", 15.0], [\"апр\", 14.5], [\"май\", 14.5], [\"июн\", 14.25], [\"июл\", 14.0], [\"авг\", 14.0], [\"сен\", 14.0], [\"окт\", 14.0], [\"ноя\", 14.0], [\"дек\", 14.0]], \"source\": \"Банк России\", \"title\": \"Ключевая ставка ЦБ за год\", \"type\": \"chart\", \"unit\": \"% годовых, на конец месяца\"}, {\"a\": {\"caption\": \"план дефицита ВВП\", \"label\": \"\", \"value\": \"1,6%\"}, \"b\": {\"caption\": \"дефицит по итогам года\", \"label\": \"\", \"value\": \"2,8%\"}, \"para\": 4, \"source\": \"Росстат, Минфин\", \"title\": \"Бюджетный дефицит превысил план\", \"type\": \"vs\"}, {\"para\": 12, \"pays\": [{\"name\": \"Заемщики\", \"why\": \"бремя растущих процентных расходов\"}, {\"name\": \"Металлурги\", \"why\": \"заморозка дивидендов и сжатие инвестиций\"}], \"source\": \"\", \"title\": \"Раскол корпоративного ландшафта\", \"type\": \"players\", \"wins\": [{\"name\": \"Интер РАО\", \"why\": \"доходы от денежного рынка на фоне ставки 14%\"}, {\"name\": \"HeadHunter\", \"why\": \"защита результатов за счет свободной ликвидности\"}]}], null]"
   }
  },
  {
@@ -27728,37 +27911,37 @@
    "blocks": [],
    "places": [
     {
-     "name": "НАССАУ",
-     "lat": 25.048,
-     "lon": -77.3554,
+     "name": "GEORGE TOWN",
+     "lat": 5.4164,
+     "lon": 100.3327,
      "scale": "country"
     },
     {
-     "name": "БЕЛГРАД",
+     "name": "BELGRADE",
      "lat": 44.7866,
      "lon": 20.4489,
      "scale": "country"
     },
     {
-     "name": "НИЖНИЙ НОВГОРОД",
-     "lat": 56.2965,
-     "lon": 43.9361,
+     "name": "NIZHNY NOVGOROD",
+     "lat": 56.3269,
+     "lon": 44.0059,
      "scale": "country"
     },
     {
-     "name": "МОСКВА",
+     "name": "MOSCOW",
      "lat": 55.7558,
      "lon": 37.6173,
      "scale": "country"
     },
     {
-     "name": "ТАШКЕНТ",
+     "name": "TASHKENT",
      "lat": 41.2995,
      "lon": 69.2401,
      "scale": "country"
     },
     {
-     "name": "АНКАРА",
+     "name": "ANKARA",
      "lat": 39.9334,
      "lon": 32.8597,
      "scale": "country"
