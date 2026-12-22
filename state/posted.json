@@ -1691,5 +1691,30 @@
   ],
   "message_id": 523,
   "slot": "2026-12-22 52 17 * * *"
+ },
+ {
+  "time_iso": "2026-12-22T22:15:41.147656+03:00",
+  "time": "22.12 22:15",
+  "rubric": "usa",
+  "form": "конец явления",
+  "layout": "от предмета",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "us-congress-chip-export-controls-match-act",
+  "headline": "Конгресс США навязывает союзникам экспортные ограничения против Китая",
+  "fly": "Закон и порядок",
+  "subhead": "Вашингтон бьет по Пекину через голландские станки и японское оборудование",
+  "final": "",
+  "actor": "congress usa",
+  "main_title": "Конгресс США одобрил ужесточение экспорта чипов после скандала в Nvidia",
+  "sources": [
+   "https://t.me/thebell_io/40331",
+   "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+   "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main"
+  ],
+  "message_id": 524,
+  "slot": "2026-12-22 7 19 * * *"
  }
 ]
