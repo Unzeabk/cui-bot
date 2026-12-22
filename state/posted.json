@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-15T02:50:59.645321+03:00",
-  "time": "15.12 02:50",
-  "rubric": "newmarkets",
-  "form": "неожиданная география",
-  "layout": "от развязки",
-  "optics": [
-   "спектакль",
-   "обменник"
-  ],
-  "topic_key": "torgovaya-sdelka-usa-india",
-  "headline": "США и Индия заключили торговое соглашение на $500 млрд",
-  "fly": "Пассажиры из Дели",
-  "subhead": "Полные условия по тарифам и доступу на рынки стороны ещё только собираются объявить",
-  "final": "",
-  "actor": "india",
-  "main_title": "Трамп заявил о торговой сделке с Индией на сумму свыше $500 млрд",
-  "sources": [
-   "https://www.interfax.ru/world/1135607",
-   "https://news.am/ru/news/1081328"
-  ],
-  "message_id": 443,
-  "slot": "2026-12-15 37 23 * * *"
- },
- {
   "time_iso": "2026-12-15T05:10:21.867410+03:00",
   "time": "15.12 05:10",
   "rubric": "budget",
@@ -1739,5 +1715,30 @@
   ],
   "message_id": 516,
   "slot": "2026-12-22 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-22T05:13:00.149738+03:00",
+  "time": "22.12 05:13",
+  "rubric": "settlements",
+  "form": "абсурд как явление",
+  "layout": "от предмета",
+  "optics": [
+   "обменник",
+   "теневой двойник"
+  ],
+  "topic_key": "raiffeisen-strabag-rasperia-settlement",
+  "headline": "Судебные изъятия заменили Raiffeisen вывод капитала из России",
+  "fly": "Без права перевода",
+  "subhead": "Размен замороженными активами не закрыл конфликт: калининградский арбитраж требует с австрийцев ещё 339 млн евро.",
+  "final": "",
+  "actor": "raiffeisen",
+  "main_title": "Австрия разрешила Raiffeisen продать акции Rasperia в счет российских потерь",
+  "sources": [
+   "https://frankmedia.ru/322711",
+   "https://thebell.io/avstriya-razreshila-raiffeisen-prodat-zamorozhennye-aktsii-eks-kompanii-deripaski",
+   "https://t.me/thebell_io/40327"
+  ],
+  "message_id": 517,
+  "slot": "2026-12-22 7 2 * * *"
  }
 ]
