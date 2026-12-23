@@ -1743,5 +1743,30 @@
   ],
   "message_id": 528,
   "slot": "2026-12-23 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-23T10:40:45.948549+03:00",
+  "time": "23.12 10:40",
+  "rubric": "economy",
+  "form": "итог срока",
+  "layout": "от цифры",
+  "optics": [
+   "лестница власти",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "chistyukhin-uhod-tsb-mosbirzha",
+  "headline": "Шестой зампред Центробанка уходит перед новым сроком Набиуллиной",
+  "fly": "Выслуга лет",
+  "subhead": "Архитектор расчётов в обход санкций покидает регулятор на фоне обсуждения перехода на биржу.",
+  "final": "",
+  "actor": "cbr",
+  "main_title": "Владимир Чистюхин может перейти в руководство Мосбиржи",
+  "sources": [
+   "https://www.vedomosti.ru/finance/articles/2026/12/22/1423051-chistyuhin-mozhet-pereiti",
+   "https://www.themoscowtimes.com/2026/12/22/central-bank-deputy-to-exit-ahead-of-nabiullina-term-debate-a812597",
+   "https://thebell.io/pervyy-zamestitel-nabiullinoy-pokidaet-tsb"
+  ],
+  "message_id": 529,
+  "slot": "2026-12-23 37 7 * * *"
  }
 ]
