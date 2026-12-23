@@ -1,53 +1,5 @@
 [
  {
-  "time_iso": "2026-12-16T22:16:45.103897+03:00",
-  "time": "16.12 22:16",
-  "rubric": "labour",
-  "form": "невозможный факт",
-  "layout": "от развязки",
-  "optics": [
-   "метрика-оборотень",
-   "жертвенная бухгалтерия"
-  ],
-  "topic_key": "vuzi-trebuyut-max-pered-sessiey",
-  "headline": "Допуск к экзаменам привязали к установке национального мессенджера",
-  "fly": "Зачёт автоматом",
-  "subhead": "В профильном ведомстве установку называют добровольной, но ректораты торопятся закрыть спущенный норматив.",
-  "final": "",
-  "actor": "minprosveshcheniya",
-  "main_title": "Российские вузы угрожают не допустить к экзаменам студентов, не установивших мессенджер Max",
-  "sources": [
-   "https://novayagazeta.eu/articles/2026/12/16/rossiiskie-vuzy-ugrozhaiut-ne-dopustit-k-ekzamenam-studentov-ne-ustanovivshikh-messendzher-max-news",
-   "https://ru.themoscowtimes.com/2026/12/16/studentam-rossiyskih-vuzov-nachali-ugrozhat-nedopuskom-k-ekzamenam-za-otkaz-a814474"
-  ],
-  "message_id": 462,
-  "slot": "2026-12-16 7 19 * * *"
- },
- {
-  "time_iso": "2026-12-17T00:43:40.644310+03:00",
-  "time": "17.12 00:43",
-  "rubric": "usa",
-  "form": "сухой тренд",
-  "layout": "от цифры",
-  "optics": [
-   "лестница власти",
-   "обменник"
-  ],
-  "topic_key": "fervo-us-loan-energy-secretary",
-  "headline": "Энергетика США поддержала кредитом фирму, связанную с министром",
-  "fly": "Свои люди",
-  "subhead": "Рынок встретил майское размещение компании падением, но государство нашло нужную сумму",
-  "final": "",
-  "actor": "fervo",
-  "main_title": "US extends $5bn loan to geothermal group with ties to energy secretary",
-  "sources": [
-   "https://www.ft.com/content/616c28ce-1be7-4025-b94b-0d6db58806f3?syn-25a6b1a6=1",
-   "https://news.am/ru/news/1081837"
-  ],
-  "message_id": 463,
-  "slot": "2026-12-17 37 21 * * *"
- },
- {
   "time_iso": "2026-12-17T02:49:00.659754+03:00",
   "time": "17.12 02:49",
   "rubric": "postsoviet",
@@ -1754,5 +1706,29 @@
   ],
   "message_id": 535,
   "slot": "2026-12-23 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-12-24T02:41:34.925926+03:00",
+  "time": "24.12 02:41",
+  "rubric": "usa",
+  "form": "вопрос",
+  "layout": "от развязки",
+  "optics": [
+   "обратный эффект",
+   "слепое пятно"
+  ],
+  "topic_key": "openai-sam-altman-ai-regulation-agency-2026",
+  "headline": "Зачем OpenAI просит власти США ограничить развитие ИИ",
+  "fly": "Притормозить на повороте",
+  "subhead": "Компания приостановила разработку мощных моделей и требует единых правил для ключевых игроков",
+  "final": "",
+  "actor": "openai",
+  "main_title": "OpenAI призвала власти США создать федеральное агентство по контролю за ИИ",
+  "sources": [
+   "https://novayagazeta.eu/articles/2026/12/23/openai-prizvala-vlasti-ssha-sozdat-federalnoe-agentstvo-po-kontroliu-za-ii-news",
+   "https://www.bfm.ru/news/627907"
+  ],
+  "message_id": 536,
+  "slot": "2026-12-24 37 23 * * *"
  }
 ]
