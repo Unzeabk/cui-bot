@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-16T05:18:29.829627+03:00",
-  "time": "16.12 05:18",
-  "rubric": "regulation",
-  "form": "сухой тренд",
-  "layout": "от развязки",
-  "optics": [
-   "слепое пятно",
-   "обратный эффект"
-  ],
-  "topic_key": "rosfinmonitoring-pauza-operacij-besnakazannost-bankov",
-  "headline": "Законопроект освободит банки от ответственности за ошибочную заморозку",
-  "fly": "Без вины виноватые",
-  "subhead": "Служба сможет задерживать операции до 30 суток при совпадениях со списками ООН, а сами критерии совпадения определят уже после принятия закона.",
-  "final": "",
-  "actor": "rosfinmonitoring",
-  "main_title": "Росфинмониторинг предложил блокировать счета россиян при частичном совпадении данных с фигурантами списка «террористов и экстремистов»",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/15/rosfinmonitoring-predlozhil-blokirovat-scheta-rossiyan-pri-chastichnom-a814374",
-   "https://www.vedomosti.ru/finance/articles/2026/12/15/1420745-rosfinmonitoring-dorabotal-zakonoproekt"
-  ],
-  "message_id": 454,
-  "slot": "2026-12-16 7 2 * * *"
- },
- {
   "time_iso": "2026-12-16T10:46:51.013088+03:00",
   "time": "16.12 10:46",
   "rubric": "regions",
@@ -1742,5 +1718,30 @@
   ],
   "message_id": 527,
   "slot": "2026-12-23 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-23T08:41:37.911958+03:00",
+  "time": "23.12 08:41",
+  "rubric": "finance",
+  "form": "сухой тренд",
+  "layout": "от предмета",
+  "optics": [
+   "обменник",
+   "лестница власти"
+  ],
+  "topic_key": "rnpk-povysila-tarify-ubytochnym-klientam",
+  "headline": "Российская национальная перестраховочная компания повышает тарифы убыточным клиентам",
+  "fly": "Мягкая посадка",
+  "subhead": "Выплаты монополиста за девять месяцев выросли вдвое и превысили сборы",
+  "final": "",
+  "actor": "rnpk",
+  "main_title": "РНПК повысила тарифы для убыточных клиентов",
+  "sources": [
+   "https://frankmedia.ru/323152",
+   "https://www.kommersant.ru/doc/9206301",
+   "https://www.vedomosti.ru/finance/articles/2026/12/23/1423095-rnpk-planiruet-davat-skidki"
+  ],
+  "message_id": 528,
+  "slot": "2026-12-23 37 5 * * *"
  }
 ]
