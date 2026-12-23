@@ -1,5 +1,301 @@
 [
  {
+  "kind": "analysis",
+  "time_iso": "2026-12-23T18:56:59.933744+03:00",
+  "rubric": "",
+  "fly": "Круговорот топлива в природе",
+  "headline": "Россия покрывает дефицит топлива европейским бензином через Марокко",
+  "subhead": "Переработка нефти просела до уровня 1998 года, а бюджет платит рекордные триллионы за субсидии и недополучает доходы.",
+  "paragraphs": [
+   "Навигационные трекеры на Балтике фиксируют регулярный торговый маршрут, который ещё год назад выглядел бы абсолютным нонсенсом: танкер Tulu и ещё как минимум два крупнотоннажных судна непрерывно курсируют между марокканским портовым комплексом Танжер-Мед и Санкт-Петербургом. По данным специализирующейся на морской разведке компании Windward, с июля по ноябрь из Марокко в российские балтийские порты было отправлено не менее 12 партий бензина общим объёмом около [3,3 млн баррелей топлива](https://t.me/agentstvonews/18882).",
+   "На марокканский канал пришлись 44% всего российского импорта бензина морем за этот период, что неожиданно сделало Северную Африку крупнейшим внешним поставщиком топлива в РФ, обогнав традиционные хабы в Турции и Индии. Главный парадокс этой схемы заключается в том, что у самого Марокко нет ни одного работающего нефтеперерабатывающего завода. Страна полностью зависит от внешних поставок, а ключевыми продавцами бензина в Танжер во втором полугодии выступали НПЗ из Южной Европы — в частности, из Италии и Греции.",
+   "В марокканском портовом терминале европейское топливо смешивают с партиями из других регионов, переоформляют документы и выдают марокканский сертификат происхождения, практически недоступный для химического анализа. С точки зрения европейского регулятора эта торговля остаётся легальной: европейские трейдеры поставляют продукт в Северную Африку, а последующая отгрузка в Россию формально не нарушает прямого запрета ЕС на прямой экспорт нефтепродуктов.",
+   "В этом материале редакция разбирает устройство возникшей топливной аномалии и отвечает на ключевые вопросы: как устроен механизм «отмывания» происхождения бензина в Танжере, каким образом европейское топливо закрывает прорехи на российских АЗС и почему государственная казна платит за этот транзит дважды — одновременно выплачивая триллионные субсидии отечественным НПЗ и финансируя серый импорт.",
+   "Необходимость искать готовый бензин за рубежом стала прямым следствием глубокого проседания отечественной нефтеперерабатывающей отрасли. К началу декабря объём переработки сырья в стране снизился до 3,1 млн баррелей в сутки. По оценке эксперта по нефтяному рынку норвежской аналитической и консалтинговой компании Rystad Energy Виктора Курилова, это самый низкий показатель для российской промышленности со времён экономического кризиса 1998 года. Украинская кампания ударов по НПЗ и объектам энергетической инфраструктуры вывела из строя ключевые мощности вторичной переработки, разом разрушив устоявшуюся модель полной топливной автономии.",
+   "{\n  \"result\": \"Последствия этого спада мгновенно ударили по внутреннему рынку, который за прошедшие месяцы перенёс три последовательные волны топливного дефицита. Согласно проанализированным данным Росстата, розничные цены на бензин в России подскочили с начала года на 18%, существенно опережая средние темпы инфляции. Провалы в выработке горючего на отечественных заводах уже не удавалось перекрыть ни традиционными ограничениями на экспорт, ни локальным перераспределением потоков. Физический некомплект горючего на заправках начал создавать прямую угрозу для общей транспортной логистики регионов.\"\n}",
+   "Возникшую прореху в балансе спроса и предложения пришлось затыкать экстренным импортом, что окончательно сломало представление о полной энергетической самодостаточности. Наряду с морскими поставками из Индии и Турции, ключевым источником спасения стал марокканский перевалочный хаб Танжер. Переориентация на внешние закупки позволила временно сбить острый дефицит на АЗС, но поставила рынок в зависимость от сложных логистических схем. Главный же парадокс ситуации заключался в том, что за подобное решение кризиса государству пришлось заплатить из бюджета двойную цену.",
+   "Логистическая петля через Северную Африку сформировалась за считанные месяцы. В первом полугодии поставки бензина из Евросоюза и Великобритании в марокканский Танжер составляли скромные 266 тысяч баррелей. Во втором полугодии объём этого импорта подскочил до 1,7 млн баррелей, совпав по времени с началом закупок для РФ. Основную часть объёмов обеспечили нефтеперерабатывающие заводы Южной Европы: Греция, до июля вовсе не экспортировавшая горючее в Марокко, вывела поставки на уровень 40 млн литров в месяц, а Италия только за один июль отгрузила 89 млн литров — больше, чем за весь предыдущий полугодовой период.",
+   "В терминалах порта Танжер-Мед европейское горючее смешивают с топливом из других источников и переоформляют документы, присваивая марокканский сертификат происхождения. Установить реальный источник бензина с помощью химического анализа невозможно, в отличие от сырой нефти. Формально европейские трейдеры ничего не нарушают: поставки в Северную Африку не подпадают под прямой запрет ЕС. Оттуда же танкеры везут легализованный бензин напрямую в порты Балтики, закрывая физический дефицит на российских АЗС.",
+   "Однако главная аномалия схемы кроется в финансовом устройстве топливного рынка. Пока порты принимают дорогой заграничный бензин, Минфин продолжает выплачивать отечественным НПЗ миллиардные компенсации за сдерживание цен по топливному демпферу. Согласно расчётам Reuters, по итогам года выплаты нефтяникам вырастут более чем вдвое и достигнут рекордных [2,24 трлн рублей](https://t.me/agentstvonews/18883). Государство оказалось заложником собственной конструкции: бюджет компенсирует заводам разницу между внутренними и мировыми ценами, но одновременно вынужден оплачивать серый импорт, поскольку повреждённые НПЗ физически не справляются с наполнением рынка.",
+   "Сохранение гигантских демпферных выплат в сочетании с сокращением добычи нефти до 494 млн тонн пробило чувствительную брешь в доходной части казны. По расчётам Reuters, нефтегазовые доходы российского бюджета по итогам года сократятся на 6% и упадут до [7,94 трлн рублей](https://t.me/agentstvonews/18883) — минимального показателя за последние шесть лет. Казна недополучит 11% от первоначального бюджетного прогноза Минфина, закладывавшего поступления на уровне 8,92 трлн рублей. Государственная механика оказалась в тупиковой ситуации: масштабное сдерживание розничных цен на АЗС за счёт субсидирования переработчиков прямо лишает бюджет существенной доли сырьевой ренты.",
+   "Выпадающие нефтяные поступления власти компенсируют масштабным фискальным маневром в несырьевом секторе экономики. Согласно расчётам Минфина, изменения в налоговом законодательстве должны принести бюджету дополнительно [1,47 трлн рублей](https://t.me/agentstvonews/18883) в 2027 году. Основными источниками наполнения казны станут повышение налогов на пассивные доходы обеспеченных граждан, индексация акцизов темпами выше инфляции и введение 22%-ного НДС на зарубежные онлайн-покупки. Защищая бензоколонки от резкого прыжка цен, государство перекладывает финансовые издержки схемы на потребителей и неналоговые секторы.",
+   "Дополнительные фискальные изъятия разворачиваются в самый неблагоприятный момент для российского коммерческого сектора. Согласно декабрьскому мониторингу Банка России, охватившему 14 800 компаний, средний баланс оценок спроса в 2026 году просел до [-7,5 пункта](https://www.intellinews.com/russian-companies-report-their-weakest-demand-since-2020-as-costs-keep-climbing/) после -3,9 пункта годом ранее. Более глубокий спад покупательской активности фиксировался лишь в пандемийном 2020 году, когда показатель обвалился до -13,6 пункта. В условиях жесткой денежно-кредитной политики и ключевой ставки в 14% именно внутренний бизнес становится конечным источником покрытия топливных дисбалансов.",
+   "Устойчивость всей европейско-марокканской схемы пополнения топливного рынка остается под постоянной угрозой санкционного перекрытия со стороны Запада. В начале декабря глава МИД Франции Жан-Ноэль Барро [заявил о намерении](https://t.me/agentstvonews/18882) ввести прямое ограничение работы танкеров, поставляющих нефтепродукты в российские порты. Однако для марокканских трейдеров закупка бензина на НПЗ Южной Европы полностью законна, а регламент ЕС не запрещает экспорт в третьи страны. По оценке старшего аналитика Windward Мишель Бокманн, рассчитывать на добровольный отказ Марокко от реэкспортной маржи не приходится.",
+   "Внутри страны государственная механика точно так же оказалась зажата между бюджетным дефицитом и риском розничного взрыва. Минфин предлагал сократить выплаты по демпферу, чтобы урезать расходы на субсидирование переработчиков, но встретил жесткое сопротивление. Аналитик Freedom Global Владимир Чернов [предупреждал](https://t.me/agentstvonews/18883), что урезание демпфера мгновенно ускорит подорожание бензина и дизеля на АЗС и сорвет планы ЦБ по снижению инфляции. В итоге власти решили не трогать механизм выплаты субсидий минимум до 2027 года, согласившись и дальше жертвовать нефтегазовыми доходами казны.",
+   "В результате возникла конструкция, где решение одной проблемы прямо растит издержки в соседних отраслях. Государственный бюджет одновременно выплачивает отечественным НПЗ триллионные компенсации за сдерживание цен, покрывает премию внешних посредников за сложную марокканскую логистику и компенсирует выпадающие нефтяные доходы изъятиями у несырьевого бизнеса. Перекладывание топливных дисбалансов на экономику происходит в момент, когда внутренний спрос и без того опустился до самых низких значений со времен пандемии.",
+   "Пока в Брюсселе и Париже согласовывают юридические формулировки новых ограничений против танкерного флота, отлаженная логистическая цепочка работает без сбоев. Танкер Tulu и сопутствующие суда продолжают совершать регулярные рейсы из порта Танжер-Мед в Санкт-Петербург. Каждая новая партия европейского горючего, прибывающая на Балтику под марокканским сертификатом, оставляет за кадром громкие заявления о полной энергетической автономии и фиксирует реальную цену топливной стабильности."
+  ],
+  "final": "",
+  "topic_key": "settlements",
+  "message_id": 532,
+  "cover": "cover-analysis-20261223-1851.jpg",
+  "telegraph": "https://cuibono.press/p/2026-12-23-settlements",
+  "place": {
+   "name": "Танжер",
+   "lat": 35.78,
+   "lon": -5.81,
+   "scale": "region"
+  },
+  "seo_title": "Россия импортирует европейский бензин через Марокко на фоне дефицита 2024",
+  "seo_description": "Россия покрывает дефицит топлива за счет импорта бензина из Европы через Марокко на фоне падения нефтепереработки до уровня 1998 года и рекордных субсидий НПЗ.",
+  "entities": [
+   {
+    "name": "Россия",
+    "type": "place"
+   },
+   {
+    "name": "Марокко",
+    "type": "place"
+   },
+   {
+    "name": "Европейский союз",
+    "type": "org"
+   },
+   {
+    "name": "Минфин",
+    "type": "org"
+   },
+   {
+    "name": "нефтеперерабатывающий завод",
+    "type": "instrument"
+   }
+  ],
+  "visuals": {
+   "blocks": [
+    {
+     "value": "44%",
+     "pct": 44.0,
+     "caption": "всего российского импорта бензина морем пришлось на марокканский канал",
+     "type": "share",
+     "para": 1,
+     "source": "Windward"
+    },
+    {
+     "title": "Схема легализации европейского топлива",
+     "steps": [
+      {
+       "name": "НПЗ Южной Европы",
+       "amount": "",
+       "label": ""
+      },
+      {
+       "name": "Порт Танжер-Мед",
+       "amount": "",
+       "label": "смешивание и переоформление документов"
+      },
+      {
+       "name": "Порты Балтики",
+       "amount": "",
+       "label": ""
+      }
+     ],
+     "type": "flow",
+     "para": 8,
+     "source": "Windward"
+    },
+    {
+     "type": "chart",
+     "kind": "line",
+     "para": 12,
+     "title": "Ключевая ставка ЦБ за год",
+     "unit": "% годовых, на конец месяца",
+     "points": [
+      [
+       "янв",
+       16.0
+      ],
+      [
+       "фев",
+       15.5
+      ],
+      [
+       "мар",
+       15.0
+      ],
+      [
+       "апр",
+       14.5
+      ],
+      [
+       "май",
+       14.5
+      ],
+      [
+       "июн",
+       14.25
+      ],
+      [
+       "июл",
+       14.0
+      ],
+      [
+       "авг",
+       14.0
+      ],
+      [
+       "сен",
+       14.0
+      ],
+      [
+       "окт",
+       14.0
+      ],
+      [
+       "ноя",
+       14.0
+      ],
+      [
+       "дек",
+       14.0
+      ]
+     ],
+     "highlight": 11,
+     "source": "Банк России",
+     "context": true
+    }
+   ],
+   "place": {
+    "name": "ТАНЖЕР-МЕД",
+    "lat": 35.8897,
+    "lon": -5.5,
+    "scale": "country",
+    "region": "Марокко",
+    "title": "Танжер-Мед"
+   },
+   "v": 11,
+   "r": 6
+  },
+  "en": {
+   "title": "Russia covers fuel deficit with European petrol via Morocco",
+   "subtitle": "Oil refining has fallen to 1998 levels, while the budget pays record trillions in subsidies and loses revenue.",
+   "description": "Russia is importing European petrol via Morocco to cover domestic fuel shortages as oil refining drops to 1998 levels, hitting the state budget.",
+   "paragraphs": [
+    "Navigation trackers in the Baltic are recording a regular trade route that a year ago would have seemed absurd. The tanker Tulu and at least two other large-capacity vessels are shuttling continuously between the Moroccan port complex of Tanger-Med and Saint Petersburg. According to Windward, a maritime intelligence firm, at least 12 shipments of petrol totalling around [3.3m barrels of fuel](https://t.me/agentstvonews/18882) were dispatched from Morocco to Russian Baltic ports between July and November.",
+    "The Moroccan route accounted for 44% of all Russian seaborne petrol imports during this period, unexpectedly making North Africa the largest foreign supplier of fuel to Russia, ahead of traditional hubs in Turkey and India. The main paradox is that Morocco itself has no working oil refineries. The country relies entirely on external supplies, and its key sellers of petrol to Tangier in the second half of the year were refineries in Southern Europe—specifically Italy and Greece.",
+    "At the Moroccan port terminal, European fuel is blended with shipments from other regions, documentation is reissued, and a Moroccan certificate of origin is granted that is virtually impossible to challenge through chemical analysis. From a European regulatory standpoint, this trade remains legal. European traders deliver the product to North Africa, and subsequent shipment to Russia formally does not breach the EU's direct ban on exporting refined oil products.",
+    "In this article, the editors examine the mechanics of this fuel anomaly and answer key questions: how the mechanism for \"washing\" the origin of petrol in Tangier works, how European fuel plugs gaps at Russian filling stations, and why the state treasury is paying twice for this transit—both by paying trillions in subsidies to domestic refineries and by funding grey-market imports.",
+    "The need to seek ready-to-use petrol abroad is a direct consequence of a deep slump in the domestic oil refining industry. By early December, the volume of crude refined in the country fell to 3.1m barrels a day. According to Viktor Kurilov, an oil analyst at Rystad Energy, a Norwegian consultancy, this is the lowest level for Russian industry since the 1998 economic crisis. Ukrainian strikes on refineries and energy infrastructure have knocked out key secondary processing capacity, destroying the established model of complete fuel autonomy at a stroke.",
+    "The consequences of this decline immediately hit the domestic market, which has suffered three successive waves of fuel shortages in recent months. According to Rosstat data, retail petrol prices in Russia have jumped by 18% since the start of the year, outstripping average inflation rates. Deficits at domestic refineries could no longer be covered by traditional export restrictions or local rerouting. Physical shortages at petrol stations began to pose a direct threat to regional transport logistics.",
+    "The resulting gap between supply and demand had to be plugged with emergency imports, shattering the notion of complete energy self-sufficiency. Alongside seaborne supplies from India and Turkey, the Moroccan transshipment hub in Tangier became a key source of relief. Reorienting towards foreign purchases temporarily eased acute shortages at filling stations, but left the market dependent on complex logistical schemes. The main paradox was that the state paid a double price from its budget to resolve the crisis.",
+    "The logistical loop through North Africa took shape in mere months. In the first half of the year, petrol shipments from the EU and the UK to Tangier amounted to a modest 266,000 barrels. In the second half, this rose to 1.7m barrels, coinciding with the start of purchases for Russia. Refineries in Southern Europe provided most of the volume: Greece, which exported no fuel to Morocco until July, brought shipments up to 40m litres a month, while Italy shipped 89m litres in July alone—more than in the entire preceding six-month period.",
+    "At Tanger-Med terminals, European fuel is blended with fuel from other sources and re-documented with a Moroccan certificate of origin. Establishing the true source of petrol using chemical analysis is impossible, unlike with crude oil. Formally, European traders break no rules: shipments to North Africa fall outside direct EU bans. From there, tankers carry the laundered petrol directly to Baltic ports, closing physical shortages at Russian petrol stations.",
+    "Yet the main anomaly lies in the fuel market's financial structure. While ports receive expensive foreign petrol, the Finance Ministry continues to pay domestic refiners billions in compensation under the fuel damper mechanism to restrain prices. According to Reuters calculations, payments to oil firms will more than double by the end of the year to reach a record [2.24 trn roubles](https://t.me/agentstvonews/18883). The state is trapped by its own design: the budget compensates refineries for the gap between domestic and global prices, but is simultaneously forced to fund grey imports because damaged refineries physically cannot supply the market.",
+    "Maintaining giant damper payments alongside a drop in oil production to 494m tonnes has carved a deep hole in state revenues. According to Reuters, oil and gas revenues in the Russian budget will fall by 6% by the end of the year to [7.94 trn roubles](https://t.me/agentstvonews/18883)—the lowest level in six years. The treasury will fall 11% short of the Finance Ministry's original forecast of 8.92 trn roubles. State mechanics are stuck: large-scale suppression of retail petrol prices via refinery subsidies directly deprives the budget of a substantial share of resource rents.",
+    "The authorities are compensating for lost oil revenues through a fiscal manoeuvre in non-resource sectors. According to Finance Ministry calculations, tax law changes should bring the budget an extra [1.47 trn roubles](https://t.me/agentstvonews/18883) in 2027. Main revenue sources will include higher taxes on passive income of wealthy citizens, above-inflation excise indexation, and a 22% VAT on foreign online purchases. Protecting petrol pumps from sharp price spikes, the state shifts the financial costs of the scheme onto consumers and non-resource sectors.",
+    "Additional tax extractions are unfolding at the worst possible time for Russian business. According to a December survey by the Bank of Russia covering 14,800 companies, the average net balance of demand expectations in 2026 fell to [-7.5 points](https://www.intellinews.com/russian-companies-report-their-weakest-demand-since-2020-as-costs-keep-climbing/), down from -3.9 points a year earlier. A sharper fall in consumer activity was recorded only in pandemic-hit 2020, when the figure collapsed to -13.6 points. With tight monetary policy and a key rate of 14%, domestic business is becoming the ultimate source for covering fuel imbalances.",
+    "The sustainability of the entire European-Moroccan scheme remains under constant threat of Western sanctions. In early December, Jean-Noël Barrot, France's foreign minister, [announced plans](https://t.me/agentstvonews/18882) to introduce direct restrictions on tankers delivering oil products to Russian ports. However, for Moroccan traders, purchasing petrol from Southern European refineries is entirely legal, and EU rules do not ban exports to third countries. According to Michelle Wiese Bockmann, a senior analyst at Windward, Morocco cannot be expected to voluntarily forego its re-export margin.",
+    "Domestically, state mechanics are similarly trapped between a budget deficit and the risk of a retail price explosion. The Finance Ministry suggested cutting damper payments to reduce refinery subsidies, but met fierce resistance. Vladimir Chernov, an analyst at Freedom Global, [warned](https://t.me/agentstvonews/18883) that cutting the damper would immediately accelerate petrol and diesel price rises at filling stations, undermining the central bank's inflation targets. Consequently, authorities decided not to touch the subsidy mechanism until at least 2027, accepting further sacrifices in oil and gas revenue.",
+    "The result is a structure where solving one problem directly raises costs in neighbouring sectors. The state budget simultaneously pays domestic refineries trillions in price-suppression compensation, covers external intermediaries' premiums for complex Moroccan logistics, and offsets lost oil revenues by extracting funds from non-resource businesses. Shifting fuel imbalances onto the economy comes at a time when domestic demand has already fallen to its lowest since the pandemic.",
+    "While Brussels and Paris draft legal terms for new tanker restrictions, the established supply chain operates smoothly. The tanker Tulu and accompanying vessels continue regular voyages from Tanger-Med to Saint Petersburg. Every new cargo of European fuel arriving in the Baltic under a Moroccan certificate belies public declarations of energy autonomy and reveals the true cost of fuel stability."
+   ],
+   "model": "gemini-3.6-flash",
+   "visuals": {
+    "blocks": [
+     {
+      "value": "44%",
+      "pct": 44.0,
+      "caption": "of all Russian seaborne petrol imports went via the Moroccan route",
+      "type": "share",
+      "para": 1,
+      "source": "Windward"
+     },
+     {
+      "title": "European fuel laundering scheme",
+      "steps": [
+       {
+        "name": "Southern European refinery",
+        "amount": "",
+        "label": ""
+       },
+       {
+        "name": "Tangier Med port",
+        "amount": "",
+        "label": "blending and paperwork reissuance"
+       },
+       {
+        "name": "Baltic ports",
+        "amount": "",
+        "label": ""
+       }
+      ],
+      "type": "flow",
+      "para": 8,
+      "source": "Windward"
+     },
+     {
+      "type": "chart",
+      "kind": "line",
+      "para": 12,
+      "title": "Central bank key rate over the year",
+      "unit": "% per annum, end of month",
+      "points": [
+       [
+        "Jan",
+        16.0
+       ],
+       [
+        "Feb",
+        15.5
+       ],
+       [
+        "Mar",
+        15.0
+       ],
+       [
+        "Apr",
+        14.5
+       ],
+       [
+        "May",
+        14.5
+       ],
+       [
+        "Jun",
+        14.25
+       ],
+       [
+        "Jul",
+        14.0
+       ],
+       [
+        "Aug",
+        14.0
+       ],
+       [
+        "Sep",
+        14.0
+       ],
+       [
+        "Oct",
+        14.0
+       ],
+       [
+        "Nov",
+        14.0
+       ],
+       [
+        "Dec",
+        14.0
+       ]
+      ],
+      "highlight": 11,
+      "source": "Bank of Russia",
+      "context": true
+     }
+    ],
+    "place": {
+     "name": "ТАНЖЕР-МЕД",
+     "lat": 35.8897,
+     "lon": -5.5,
+     "scale": "country",
+     "region": "Morocco",
+     "title": "Tangier Med"
+    }
+   },
+   "vis_key": "[[{\"caption\": \"всего российского импорта бензина морем пришлось на марокканский канал\", \"para\": 1, \"pct\": 44.0, \"source\": \"Windward\", \"type\": \"share\", \"value\": \"44%\"}, {\"para\": 8, \"source\": \"Windward\", \"steps\": [{\"amount\": \"\", \"label\": \"\", \"name\": \"НПЗ Южной Европы\"}, {\"amount\": \"\", \"label\": \"смешивание и переоформление документов\", \"name\": \"Порт Танжер-Мед\"}, {\"amount\": \"\", \"label\": \"\", \"name\": \"Порты Балтики\"}], \"title\": \"Схема легализации европейского топлива\", \"type\": \"flow\"}, {\"context\": true, \"highlight\": 11, \"kind\": \"line\", \"para\": 12, \"points\": [[\"янв\", 16.0], [\"фев\", 15.5], [\"мар\", 15.0], [\"апр\", 14.5], [\"май\", 14.5], [\"июн\", 14.25], [\"июл\", 14.0], [\"авг\", 14.0], [\"сен\", 14.0], [\"окт\", 14.0], [\"ноя\", 14.0], [\"дек\", 14.0]], \"source\": \"Банк России\", \"title\": \"Ключевая ставка ЦБ за год\", \"type\": \"chart\", \"unit\": \"% годовых, на конец месяца\"}], {\"lat\": 35.8897, \"lon\": -5.5, \"name\": \"ТАНЖЕР-МЕД\", \"region\": \"Марокко\", \"scale\": \"country\", \"title\": \"Танжер-Мед\"}]"
+  }
+ },
+ {
   "kind": "note",
   "time_iso": "2026-12-23T17:10:29.117819+03:00",
   "rubric": "abroad",
@@ -28533,8 +28829,8 @@
    "places": [
     {
      "name": "НАССАУ",
-     "lat": 25.048,
-     "lon": -77.3554,
+     "lat": 25.0597,
+     "lon": -77.3328,
      "scale": "country"
     },
     {
