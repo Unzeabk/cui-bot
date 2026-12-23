@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://cuibono.press/</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://cuibono.press/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://cuibono.press/r/analysis</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/r/position</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/r/week</loc><lastmod>2026-12-12</lastmod></url>
@@ -17,7 +17,7 @@
 <url><loc>https://cuibono.press/r/china</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/r/newmarkets</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://cuibono.press/r/europe</loc><lastmod>2026-12-20</lastmod></url>
-<url><loc>https://cuibono.press/r/usa</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://cuibono.press/r/usa</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://cuibono.press/r/world</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/r/abroad</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/r/tech</loc><lastmod>2026-12-23</lastmod></url>
@@ -25,8 +25,11 @@
 <url><loc>https://cuibono.press/r/regulation</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://cuibono.press/r/defense</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://cuibono.press/r/culture</loc><lastmod>2026-12-20</lastmod></url>
-<url><loc>https://cuibono.press/a/2026-12</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://cuibono.press/a/2026-12</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-11</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://cuibono.press/t/openai</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://cuibono.press/t/ssha</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://cuibono.press/t/iskusstvennyy-intellekt</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://cuibono.press/t/uzbekistan</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/t/prirodnyy-gaz</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/t/fas</loc><lastmod>2026-12-23</lastmod></url>
@@ -42,7 +45,6 @@
 <url><loc>https://cuibono.press/t/elvira-nabiullina</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/t/moskovskaya-birzha</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/t/donald-tramp</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://cuibono.press/t/ssha</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/t/rzhd</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/t/kongress-ssha</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://cuibono.press/t/minpromtorg</loc><lastmod>2026-12-22</lastmod></url>
@@ -76,7 +78,6 @@
 <url><loc>https://cuibono.press/t/neft</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://cuibono.press/t/velikobritaniya</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://cuibono.press/t/tekhas</loc><lastmod>2026-12-20</lastmod></url>
-<url><loc>https://cuibono.press/t/iskusstvennyy-intellekt</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://cuibono.press/t/serbiya</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://cuibono.press/t/rynok-truda</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://cuibono.press/t/fsb</loc><lastmod>2026-12-19</lastmod></url>
@@ -113,7 +114,6 @@
 <url><loc>https://cuibono.press/t/turtsiya</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://cuibono.press/t/sberbank</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://cuibono.press/t/defitsit-byudzheta</loc><lastmod>2026-12-12</lastmod></url>
-<url><loc>https://cuibono.press/t/openai</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://cuibono.press/t/mintrans</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://cuibono.press/t/pravitelstvo-rossii</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://cuibono.press/t/brent</loc><lastmod>2026-12-12</lastmod></url>
@@ -144,6 +144,7 @@
 <url><loc>https://cuibono.press/t/npz</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/ndfl</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/nizhegorodskaya-oblast</loc><lastmod>2026-11-02</lastmod></url>
+<url><loc>https://cuibono.press/p/2026-12-24-openai-sam-altman-ai-regulation-agency-2026</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-12-23-otstavka-glavy-uzbekneftegaza-sanginova</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-12-23-regulation</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-12-23-yandex-maps-military-forests-2026</loc><lastmod>2026-12-23</lastmod></url>
@@ -557,7 +558,7 @@
 <url><loc>https://cuibono.press/data/kurs-evro</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://cuibono.press/data/kurs-yuanya</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://cuibono.press/data/indeks-mosbirzhi</loc></url>
-<url><loc>https://cuibono.press/data/zoloto</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://cuibono.press/data/zoloto</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://cuibono.press/data</loc></url>
 <url><loc>https://cuibono.press/en/2026-12-23-settlements</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/en/2026-12-19-economy</loc><lastmod>2026-12-19</lastmod></url>
@@ -591,10 +592,10 @@
 <url><loc>https://cuibono.press/en/2026-11-03-usa</loc><lastmod>2026-11-03</lastmod></url>
 <url><loc>https://cuibono.press/en/2026-11-02-tech</loc><lastmod>2026-11-02</lastmod></url>
 <url><loc>https://cuibono.press/en/</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://cuibono.press/data/igra</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://cuibono.press/data/igra</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://cuibono.press/perepechatka</loc></url>
 <url><loc>https://cuibono.press/data/zhestkost-cb</loc><lastmod>2026-12-21</lastmod></url>
-<url><loc>https://cuibono.press/data/dokumenty</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://cuibono.press/data/dokumenty</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://cuibono.press/region/moskva</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://cuibono.press/region/sankt-peterburg</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/region/moskovskaya-oblast</loc><lastmod>2026-12-23</lastmod></url>
@@ -608,5 +609,5 @@
 <url><loc>https://cuibono.press/region/krym</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://cuibono.press/region/</loc></url>
 <url><loc>https://cuibono.press/subscribe</loc></url>
-<url><loc>https://cuibono.press/calendar</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://cuibono.press/calendar</loc><lastmod>2026-12-24</lastmod></url>
 </urlset>
