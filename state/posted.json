@@ -1,48 +1,5 @@
 [
  {
-  "time_iso": "2026-12-16T12:41:13.256774+03:00",
-  "time": "16.12 12:41",
-  "rubric": "sanctions",
-  "form": "абсурд как явление",
-  "layout": "от цифры",
-  "optics": [
-   "теневой двойник",
-   "обратный эффект"
-  ],
-  "topic_key": "ukraine-wildberries-bank-war-finance-list",
-  "headline": "Украина внесла банк маркетплейса в список военного финансирования",
-  "fly": "Корзина двойного назначения",
-  "subhead": "Внутренние рублёвые переводы всё равно идут независимо от внешних реестров",
-  "final": "",
-  "actor": "wildberries bank",
-  "main_title": "Ukraine names Wildberries Bank on war-finance list, alleges drone purchases",
-  "sources": [
-   "https://www.intellinews.com/ukraine-names-wildberries-bank-on-war-finance-list-alleges-drone-purchases/",
-   "https://t.me/markettwits/397405"
-  ],
-  "message_id": 457,
-  "slot": "2026-12-16 37 9 * * *"
- },
- {
-  "time_iso": "2026-12-16T13:58:19.035050+03:00",
-  "time": "16.12 13:58",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "europe",
-  "headline": "Европейские банки переводят автономный ИИ в платежную практику",
-  "fly": "За двумя зайцами",
-  "final": "",
-  "main_title": "Who controls payment initiation? The battle for the future of payments",
-  "sources": [
-   "https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions?utm_medium=rssfinextra&utm_source=finextrafeed",
-   "https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-   "https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments?utm_medium=rssfinextra&utm_source=finextrafeed"
-  ],
-  "message_id": 458,
-  "slot": "2026-12-16 52 10 * * *"
- },
- {
   "time_iso": "2026-12-16T17:29:58.072529+03:00",
   "time": "16.12 17:29",
   "rubric": "culture",
@@ -1746,5 +1703,29 @@
   ],
   "message_id": 530,
   "slot": "2026-12-23 37 9 * * *"
+ },
+ {
+  "time_iso": "2026-12-23T17:10:36.783865+03:00",
+  "time": "23.12 17:10",
+  "rubric": "abroad",
+  "form": "чему учит",
+  "layout": "от цифры",
+  "optics": [
+   "лестница власти",
+   "метрика-оборотень"
+  ],
+  "topic_key": "ogranichenie-gosuslug-emigrantam-2026",
+  "headline": "Чему 22 эмигранта научили региональные службы ЗАГС",
+  "fly": "Без права на архив",
+  "subhead": "В списке Минюста числятся всего 22 человека, но регионы уже переписывают правила выдачи документов",
+  "final": "",
+  "actor": "mvd",
+  "main_title": "Российские регионы ограничивают доступ политэмигрантов к документам для легализации за рубежом",
+  "sources": [
+   "https://theins.ru/news/300992",
+   "https://theins.ru/news/300988"
+  ],
+  "message_id": 531,
+  "slot": "2026-12-23 7 14 * * *"
  }
 ]
