@@ -1,22 +1,5 @@
 [
  {
-  "time_iso": "2026-12-16T20:58:38.338054+03:00",
-  "time": "16.12 20:58",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "regulation",
-  "headline": "Минпромторг хочет заставить маркетплейсы отвечать за чужой импорт",
-  "fly": "По всей форме",
-  "final": "",
-  "main_title": "Минпромторг предложил обязать маркетплейсы маркировать товары из-за рубежа",
-  "sources": [
-   "https://www.vedomosti.ru/business/articles/2026/12/16/1421135-minpromtorg-predlozhil-markirovat"
-  ],
-  "message_id": 461,
-  "slot": "2026-12-16 52 17 * * *"
- },
- {
   "time_iso": "2026-12-16T22:16:45.103897+03:00",
   "time": "16.12 22:16",
   "rubric": "labour",
@@ -1745,5 +1728,31 @@
   ],
   "message_id": 534,
   "slot": "2026-12-23 52 17 * * *"
+ },
+ {
+  "time_iso": "2026-12-23T22:16:12.737986+03:00",
+  "time": "23.12 22:16",
+  "rubric": "postsoviet",
+  "form": "абсурд как явление",
+  "layout": "от цифры",
+  "optics": [
+   "козёл отпущения",
+   "предел физики"
+  ],
+  "topic_key": "otstavka-glavy-uzbekneftegaza-sanginova",
+  "headline": "Ташкент наказал главу «Узбекнефтегаза» за законы геологии",
+  "fly": "Утечка кадров",
+  "subhead": "Крупнейшие месторождения выработаны на четыре пятых. Спрос продолжают предъявлять чиновникам.",
+  "final": "",
+  "actor": "uzbekneftegaz",
+  "main_title": "Главу «Узбекнефтегаза» Абдугани Сангинова освободили от должности",
+  "sources": [
+   "https://kun.uz/ru/news/2026/12/23/glavu-uzbekneftegaza-abdugani-sanginova-osvobodili-ot-dolzhnosti-66184",
+   "https://www.gazeta.uz/ru/2026/12/23/nodir-agzamov/",
+   "https://www.gazeta.uz/ru/2026/12/23/abdugani-sanginov/",
+   "https://www.gazeta.uz/ru/2026/12/23/alisher-samadov/"
+  ],
+  "message_id": 535,
+  "slot": "2026-12-23 7 19 * * *"
  }
 ]
