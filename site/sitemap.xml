@@ -9,7 +9,7 @@
 <url><loc>https://cuibono.press/r/budget</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/r/property</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://cuibono.press/r/finance</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://cuibono.press/r/economy</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://cuibono.press/r/economy</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/r/business</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/r/sanctions</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://cuibono.press/r/labour</loc><lastmod>2026-12-18</lastmod></url>
@@ -27,6 +27,9 @@
 <url><loc>https://cuibono.press/r/culture</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-12</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-11</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://cuibono.press/t/tsentralnyy-bank</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://cuibono.press/t/elvira-nabiullina</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://cuibono.press/t/moskovskaya-birzha</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/t/minfin</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/t/donald-tramp</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/t/ssha</loc><lastmod>2026-12-23</lastmod></url>
@@ -42,7 +45,6 @@
 <url><loc>https://cuibono.press/t/nds</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://cuibono.press/t/kazakhstan</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://cuibono.press/t/kyrgyzstan</loc><lastmod>2026-12-22</lastmod></url>
-<url><loc>https://cuibono.press/t/tsentralnyy-bank</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://cuibono.press/t/samolet</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://cuibono.press/t/minenergo</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://cuibono.press/t/mikhail-mishustin</loc><lastmod>2026-12-22</lastmod></url>
@@ -77,7 +79,6 @@
 <url><loc>https://cuibono.press/t/bank-rossii</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://cuibono.press/t/klyuchevaya-stavka</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://cuibono.press/t/ofz</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://cuibono.press/t/moskovskaya-birzha</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://cuibono.press/t/urals</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://cuibono.press/t/data-tsentr</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://cuibono.press/t/evrokomissiya</loc><lastmod>2026-12-18</lastmod></url>
@@ -140,6 +141,7 @@
 <url><loc>https://cuibono.press/t/npz</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/ndfl</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/nizhegorodskaya-oblast</loc><lastmod>2026-11-02</lastmod></url>
+<url><loc>https://cuibono.press/p/2026-12-23-chistyukhin-uhod-tsb-mosbirzha</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-12-23-rnpk-povysila-tarify-ubytochnym-klientam</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-12-23-pmh-tmk-gospodderzhka-minfin</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-12-23-israel-eisenkot-trump-aid</loc><lastmod>2026-12-23</lastmod></url>
@@ -585,7 +587,7 @@
 <url><loc>https://cuibono.press/data/dokumenty</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/region/moskva</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://cuibono.press/region/sankt-peterburg</loc><lastmod>2026-11-30</lastmod></url>
-<url><loc>https://cuibono.press/region/moskovskaya-oblast</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://cuibono.press/region/moskovskaya-oblast</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://cuibono.press/region/tatarstan</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://cuibono.press/region/novosibirskaya-oblast</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://cuibono.press/region/krasnoyarskiy-kray</loc><lastmod>2026-12-12</lastmod></url>
