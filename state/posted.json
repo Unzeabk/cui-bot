@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-16T17:29:58.072529+03:00",
-  "time": "16.12 17:29",
-  "rubric": "culture",
-  "form": "неожиданная география",
-  "layout": "от развязки",
-  "optics": [
-   "спектакль",
-   "пузырь веры"
-  ],
-  "topic_key": "new-euro-banknotes-design",
-  "headline": "Студия из Регенсбурга разработала дизайн новых банкнот евро",
-  "fly": "Синица в руках",
-  "subhead": "Европейский центробанк выбрал серию «Реки и птицы» вместо концепции с портретами исторических деятелей.",
-  "final": "",
-  "actor": "ecb",
-  "main_title": "Новые евро: почему на банкнотах появятся птицы",
-  "sources": [
-   "https://www.dw.com/ru/новые-евро-почему-на-банкнотах-появятся-птицы/a-80234768?maca=rus-rss-ru-all-1126-rdf",
-   "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
-  ],
-  "message_id": 459,
-  "slot": "2026-12-16 7 14 * * *"
- },
- {
   "time_iso": "2026-12-16T19:46:21.725776+03:00",
   "time": "16.12 19:46",
   "rubric": "property",
@@ -1727,5 +1703,28 @@
   ],
   "message_id": 531,
   "slot": "2026-12-23 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-23T18:57:00.828122+03:00",
+  "time": "23.12 18:57",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Теневой двойник",
+   "Жертвенная бухгалтерия"
+  ],
+  "topic_key": "settlements",
+  "headline": "Россия покрывает дефицит топлива европейским бензином через Марокко",
+  "fly": "Круговорот топлива в природе",
+  "final": "",
+  "main_title": "Нефтегазовые доходы российского бюджета упадут до минимума за шесть лет",
+  "sources": [
+   "https://t.me/agentstvonews/18882",
+   "https://t.me/agentstvonews/18883",
+   "https://www.vedomosti.ru/business/news/2026/12/22/1422795-izvestiya-biznes",
+   "https://www.intellinews.com/russian-companies-report-their-weakest-demand-since-2020-as-costs-keep-climbing/"
+  ],
+  "message_id": 532,
+  "slot": "2026-12-23 22 15 * * *"
  }
 ]
