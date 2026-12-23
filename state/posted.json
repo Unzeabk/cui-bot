@@ -1,50 +1,5 @@
 [
  {
-  "time_iso": "2026-12-16T10:46:51.013088+03:00",
-  "time": "16.12 10:46",
-  "rubric": "regions",
-  "form": "вопрос",
-  "layout": "от предмета",
-  "optics": [
-   "лестница власти",
-   "предел физики"
-  ],
-  "topic_key": "mintsifry-it-ipoteka-regions",
-  "headline": "Минцифры переложило IT-ипотеку с федерального бюджета на регионы",
-  "fly": "Своя ноша тяженет",
-  "subhead": "Федеральная программа закрывается на три года раньше срока",
-  "final": "",
-  "actor": "mintsifry",
-  "main_title": "Минцифры предложило сохранить IT-ипотеку за счет регионов",
-  "sources": [
-   "https://frankmedia.ru/321690",
-   "https://www.cnews.ru/news/top/2026-12-16_federalnoj_lgotnoj_it-ipoteke"
-  ],
-  "message_id": 455,
-  "slot": "2026-12-16 37 7 * * *"
- },
- {
-  "time_iso": "2026-12-16T11:44:09.869139+03:00",
-  "time": "16.12 11:44",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Обратный эффект",
-   "Лестница власти"
-  ],
-  "topic_key": "usa",
-  "headline": "Американские регуляторы снизили требования к капиталу крупнейших банков",
-  "fly": "Капитальный ремонт",
-  "final": "",
-  "main_title": "Divided Fed Finalizes Looser Capital Rules for Banks",
-  "sources": [
-   "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-   "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html"
-  ],
-  "message_id": 456,
-  "slot": "2026-12-16 22 8 * * *"
- },
- {
   "time_iso": "2026-12-16T12:41:13.256774+03:00",
   "time": "16.12 12:41",
   "rubric": "sanctions",
@@ -1768,5 +1723,28 @@
   ],
   "message_id": 529,
   "slot": "2026-12-23 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-23T12:39:10.541904+03:00",
+  "time": "23.12 12:39",
+  "rubric": "china",
+  "form": "сухой тренд",
+  "layout": "от предмета",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "vladivostok-china-video-shtraf",
+  "headline": "Суд во Владивостоке оценил китайские споры в десять тысяч",
+  "fly": "Историческая справка",
+  "subhead": "Пекин инвестирует миллиарды, но местную идеологию защищают старыми протоколами",
+  "final": "",
+  "actor": "leninsky court",
+  "main_title": "Суд в России оштрафовал гражданина Китая, назвавшего Дальний Восток «исконно китайской территорией», а его жителей — захватчиками",
+  "sources": [
+   "https://novayagazeta.eu/articles/2026/12/23/sud-v-rossii-oshtrafoval-grazhdanina-kitaia-nazvavshego-dalnii-vostok-iskonno-kitaiskoi-territoriei-a-ego-zhitelei-zakhvatchikami-news"
+  ],
+  "message_id": 530,
+  "slot": "2026-12-23 37 9 * * *"
  }
 ]
