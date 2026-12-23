@@ -1718,5 +1718,29 @@
   ],
   "message_id": 526,
   "slot": "2026-12-23 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-23T05:12:26.589030+03:00",
+  "time": "23.12 05:12",
+  "rubric": "business",
+  "form": "вопрос",
+  "layout": "от цифры",
+  "optics": [
+   "предел физики",
+   "лестница власти"
+  ],
+  "topic_key": "pmh-tmk-gospodderzhka-minfin",
+  "headline": "Металлурги меняют коммерческие банки на Минфин",
+  "fly": "Помощь зала",
+  "subhead": "ПМХ и ТМК подали заявки на господдержку в подкомиссию министерства",
+  "final": "",
+  "actor": "tmk",
+  "main_title": "ПМХ и ТМК обратились за помощью в Минфин",
+  "sources": [
+   "https://www.vedomosti.ru/business/articles/2026/12/23/1423098-pmh-tmk-obratilis-za-pomoschyu",
+   "https://t.me/markettwits/398113"
+  ],
+  "message_id": 527,
+  "slot": "2026-12-23 7 2 * * *"
  }
 ]
