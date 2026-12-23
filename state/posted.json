@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-16T19:46:21.725776+03:00",
-  "time": "16.12 19:46",
-  "rubric": "property",
-  "form": "сухой тренд",
-  "layout": "от цифры",
-  "optics": [
-   "лестница власти",
-   "обменник"
-  ],
-  "topic_key": "leonardo-sirena-travel-prigovor-nacionalizaciya",
-  "headline": "Топ-менеджеры разработчика системы Leonardo получили реальные сроки",
-  "fly": "Код отпуска",
-  "subhead": "Суд отправил в колонию бывших вице-президентов компании, активы которой ранее перешли в доход государства",
-  "final": "",
-  "actor": "leonardo",
-  "main_title": "Бывших топ-менеджеров разработчика системы бронирования Leonardo приговорили к колонии",
-  "sources": [
-   "https://www.fontanka.ru/2026/12/16/76838366/",
-   "https://theins.ru/news/300734"
-  ],
-  "message_id": 460,
-  "slot": "2026-12-16 37 16 * * *"
- },
- {
   "time_iso": "2026-12-16T20:58:38.338054+03:00",
   "time": "16.12 20:58",
   "rubric": "position",
@@ -1750,5 +1726,24 @@
   ],
   "message_id": 533,
   "slot": "2026-12-23 37 16 * * *"
+ },
+ {
+  "time_iso": "2026-12-23T20:59:14.152207+03:00",
+  "time": "23.12 20:59",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "regulation",
+  "headline": "Потребители все равно заплатят за защиту энергосетей",
+  "fly": "Спасение в коммунальном тарифе",
+  "final": "",
+  "main_title": "Годовая инфляция в России ускорилась до 7,82%",
+  "sources": [
+   "https://ngs.ru/text/economics/2026/12/24/76854222/",
+   "https://novayagazeta.eu/articles/2026/12/23/vlasti-rf-razreshili-vkliuchat-raskhody-na-zashchitu-ot-dronov-i-diversii-v-kommunalnye-tarify-news",
+   "https://frankmedia.ru/323359"
+  ],
+  "message_id": 534,
+  "slot": "2026-12-23 52 17 * * *"
  }
 ]
