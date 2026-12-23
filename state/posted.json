@@ -1726,5 +1726,29 @@
   ],
   "message_id": 532,
   "slot": "2026-12-23 22 15 * * *"
+ },
+ {
+  "time_iso": "2026-12-23T19:42:35.992361+03:00",
+  "time": "23.12 19:42",
+  "rubric": "tech",
+  "form": "невозможный факт",
+  "layout": "от развязки",
+  "optics": [
+   "обратный эффект",
+   "слепое пятно"
+  ],
+  "topic_key": "yandex-maps-military-forests-2026",
+  "headline": "Фальшивые леса «Яндекса» рассекретили десятки военных объектов",
+  "fly": "За деревьями не видно",
+  "subhead": "Картографический сервис сменил размытие на фрагменты деревьев из других мест и сделал видимыми неизвестные позиции",
+  "final": "",
+  "actor": "yandex",
+  "main_title": "На «Яндекс.Картах» над сотнями военных баз России дорисовали леса. В итоге это позволило обнаружить объекты, о которых раньше никто не знал",
+  "sources": [
+   "https://meduza.io/news/2026/12/23/na-yandeks-kartah-nad-sotnyami-voennyh-baz-dorisovali-lesa-eto-pozvolilo-obnaruzhit-ob-ekty-o-kotoryh-ranee-ne-bylo-izvestno",
+   "https://t.me/agentstvonews/18884"
+  ],
+  "message_id": 533,
+  "slot": "2026-12-23 37 16 * * *"
  }
 ]
