@@ -1,25 +1,5 @@
 [
  {
-  "time_iso": "2026-12-17T20:57:23.241163+03:00",
-  "time": "17.12 20:57",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "budget",
-  "headline": "Военные расходы съедают ресурсы дешёвой еды",
-  "fly": "Военный бюджет",
-  "final": "",
-  "main_title": "Военные расходы России в 2026 году выросли до 8% ВВП, хотя Белоусов обещал их не увеличивать",
-  "sources": [
-   "https://t.me/thebell_io/40287",
-   "https://ru.themoscowtimes.com/2026/12/17/v-rossii-vpervye-s-1990-h-nachalo-padat-proizvodstvo-myasa-dlya-bednyh-a814566",
-   "https://t.me/thebell_io/40290",
-   "https://www.themoscowtimes.com/2026/12/17/eu-eases-banking-restrictions-for-russians-lawfully-in-the-bloc-without-a812556"
-  ],
-  "message_id": 472,
-  "slot": "2026-12-17 52 17 * * *"
- },
- {
   "time_iso": "2026-12-17T22:13:30.575751+03:00",
   "time": "17.12 22:13",
   "rubric": "china",
@@ -1718,5 +1698,30 @@
   ],
   "message_id": 544,
   "slot": "2026-12-24 52 17 * * *"
+ },
+ {
+  "time_iso": "2026-12-24T22:17:23.778312+03:00",
+  "time": "24.12 22:17",
+  "rubric": "world",
+  "form": "абсурд как явление",
+  "layout": "от цифры",
+  "optics": [
+   "предел физики",
+   "обменник"
+  ],
+  "topic_key": "oil-prices-fall-after-trump-iran-statements",
+  "headline": "Нефть дешевеет на словах о паузе в ударах",
+  "fly": "Тихая гавань",
+  "subhead": "Трейдеры ждут обвала цен до 75 долларов к концу следующего года",
+  "final": "",
+  "actor": "brent",
+  "main_title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+  "sources": [
+   "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+   "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+   "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1"
+  ],
+  "message_id": 545,
+  "slot": "2026-12-24 7 19 * * *"
  }
 ]
