@@ -1,5 +1,93 @@
 [
  {
+  "kind": "analysis",
+  "time_iso": "2026-12-24T15:34:07.951468+03:00",
+  "rubric": "",
+  "fly": "Худой мир",
+  "headline": "США и Китай отложили пошлины ради удара по чипам",
+  "subhead": "Минфин Бессента обещает рынкам передышку до июля. Но Конгресс уже запустил технологическую блокаду.",
+  "paragraphs": [
+   "Министр финансов США Скотт Бессент объявил в социальной сети X, что Вашингтон и Пекин договорились продлить действие Пусанского соглашения еще на [шесть месяцев](https://thebell.io/ssha-ikitay-prodlili-torgovoe-peremirie-napolgoda). Торговое перемирие, срок которого истекал в январе, теперь официально действует до 10 июля 2027 года. По словам главы казначейства, полугодовая пауза позволит двум крупнейшим экономикам мира избежать ненужных потрясений, пока американская администрация форсирует восстановление базовых отраслей промышленности. На бумаге стороны вновь зафиксировали статус-кво: Белый дом воздерживается от введения запретительных пошлин на китайский импорт, а китайские власти откладывают ответные ограничения на поставку критического сырья.",
+   "Финансовые рынки по обе стороны Тихого океана поспешили поверить в дипломатическую сдержанность финансовых властей. Однако за публичной демонстрацией компромисса разворачивается совершенно другой процесс. Пока чиновники Минфина согласовывали формулировки отсрочки, американский Конгресс без колебаний дал старт новому этапу технологической изоляции КНР. Рассчитанный на инвесторов дипломатический жест лишь маскирует радикальный передел правил игры в полупроводниковом секторе, где стороны переходят от таможенных тарифов к прямому запрету на экспорт критических технологий.",
+   "Этот разбор отвечает на три вопроса о реальной цене объявленной паузы. Во-первых, как именно Вашингтон намерен отрезать Китай от передовых вычислений, сохраняя видимость мира в торговле обычными товарами. Во-вторых, почему Белый дом и Капитолийский холм разошлись в оценке рисков для собственного экспорта и полупроводниковых гигантов. Наконец, какую цену заплатит мировая промышленность за встречный маневр Пекина, способный превратить блокаду микросхем в сырьевой голод для американских производств.",
+   "Праздничный оптимизм финансовых площадок длился недолго. Публикация Скотта Бессента подтолкнула биткоин вверх [на 0,9% до $47 595](https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce), а южнокорейский индекс Kospi прибавил [0,4%](https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce) на надеждах на спокойное начало года. Однако предновогодний отскок мгновенно разбился о решения законодателей в Вашингтоне. Законопроект Export Controls Modernization Act 2026 года преодолел Капитолийский холм с редким единодушием: Палата представителей утвердила жесткие нормы [331 голосом](https://www.intellinews.com/trump-warns-china-chip-curbs-bill-risks-trade-war/) без единого голоса против, а Сенат в ранние часы 20 декабря проголосовал за него полностью единогласно.",
+   "Инвесторы в полупроводниковом секторе мгновенно оценили прямые риски технологической эскалации. На азиатских торгах тайваньский индекс Taiex за две сессии рухнул [почти на 6%](https://www.intellinews.com/trump-warns-china-chip-curbs-bill-risks-trade-war/), просев на 2,16% 22 декабря и потеряв еще 3,61% на следующий день. Ценные бумаги контрактного гиганта Taiwan Semiconductor Manufacturing Co, забирающего более 40% капитализации национального рынка, упали сначала на 2,28%, а затем на 3,73%. Потери азиатских платформ поддержали рейтинговые агентства: S&P Global Ratings понизило долгосрочный кредит Nvidia [с AA до AA-](https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce) с негативным прогнозом из-за угрозы экспортных нарушений.",
+   "Реакция бирж наглядно показала, что договоренности о пошлинах больше не определяют самочувствие рынка технологий. Покуда Минфин пытается зафиксировать правила для традиционных товаров, Конгресс выводит критическую инфраструктуру вычислений в зону прямого экспортного контроля. Рост котировок на новостях о тарифах оказался краткосрочной иллюзией, ведь реальная эскалация сместилась из сферы таможенных ставок в область жестких административных барьеров для чипов и ИИ.",
+   "Механизм технологической блокады строится на четком двухуровневом разделении чипов по их вычислительной мощности. Американский законопроект полностью запрещает Министерству торговли выдавать лицензии на поставки в Китай топовых процессоров категории restricted, включая новейшую архитектуру Blackwell, а для менее мощных чипов вроде [H200](https://www.intellinews.com/trump-warns-china-chip-curbs-bill-risks-trade-war/) вводит обязательное 15-дневное уведомление Конгресса. Одновременно Вашингтон перекрывает каналы удаленного доступа к вычислительным мощностям: документ обязывает Минторг ввести лицензирование для использования [ИИ-чипов через облачные сервисы](https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce) клиентами из стран зоны риска. Чтобы лишить Пекин альтернативных источников импорта, встроенная поправка [MATCH Act](https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill) под угрозой санкций заставляет Японию и союзников США гармонизировать собственные правила контроля над оборудованием с требованиями Капитолия.",
+   "Параллельно американские регуляторы перекрывают неформальные логистические каналы в Третьем мире, выявленные после громких расследований реэкспорта. Внесение сингапурской компании Megaspeed в черный список Минторга США из-за подозрений в реэкспорте передовых решений Nvidia в Китай вызвало цепную реакцию по всему региону. Американский чипмейкер уже заморозил поставки серверов в четыре страны Юго-Восточной Азии, а правительство Малайзии было вынуждено начать масштабную инвентаризацию всех импортеров микросхем. Регуляторы переносят центр тяжести с проверки конечных получателей на тотальный аудит цепочек поставок через азиатских посредников.",
+   "В ответ на законодательное наступление Вашингтона китайское руководство готовит жесткий сырьевой рычаг давления. Представители Министерства коммерции КНР заявили о немедленной подготовке контрмер против американских ограничений. Китайские власти взвешивают возможность введения полного запрета на экспорт редкоземельных металлов, критически необходимых американским концернам для выпуска собственной электроники. В случае введения сырьевого эмбарго объявленная Бессентом пауза в тарифной войне потеряет смысл: отказ от поставок редкоземельных элементов остановит американские заводы быстрее любых таможенных пошлин.",
+   "Дональд Трамп публично выступил против принятого Конгрессом законопроекта, предупредив, что жесткие ограничения на поставки чипов приведут к полномасштабной торговой войне. Главное опасение Белого дома связано с риском срыва договоренностей, достигнутых с Си Цзиньпином на встрече в Майами 15 декабря. В Вашингтоне опасаются, что в ответ Пекин заблокирует обещанные закупки американской сельхозпродукции, переложив издержки технологического конфликта на аграрный сектор США. Президент рассчитывал ограничить запреты лишь новейшей архитектурой Blackwell, сохранив лицензирование для процессоров вроде H200, чтобы не провоцировать ответные санкции против американского экспорта.",
+   "Различие в позиции Белого дома и Капитолия отражается на азиатских союзниках США, вынужденных адаптироваться к новым барьерам с разной степенью потерь. Пока тайваньский рынок переживает обвальное падение из-за прямого давления на контрактных производителей, площадки в Сеуле показывают относительную устойчивость. Южнокорейский индекс Kospi поднялся на 0,97% после предыдущей просадки, пока покупатели возвращались в акции Samsung Electronics, прибавившие 1,06%. Сеул и Токио пытаются защитить своих экспортеров через дипломатические маневры, в то время как Тайбэй берет на себя основной удар американской регуляторной политики.",
+   "В этой системе координат полугодовая пауза в тарифном противостоянии оказывается наглядным примером жертвенной бухгалтерии. Белый дом сохраняет беспошлинный импорт традиционных товаров и защищает интересы своих фермеров, откупаясь от законодателей полной технологической изоляцией Пекина. Сохранение торговли базовой продукцией превращается в удобную ширму: Вашингтон меняет стабильность аграрного экспорта на жесткий контроль над микросхемами, перекладывая сопутствующие убытки на азиатских производителей и мировую полупроводниковую отрасль.",
+   "У Дональда Трампа остается возможность наложить вето на законопроект [до 2 января](https://www.intellinews.com/trump-warns-china-chip-curbs-bill-risks-trade-war/), но этот процедурный шаг лишь отсрочит вступление правил в силу. Уже 3 января к работе приступает новый состав Конгресса, в котором демократы берут большинство в обеих палатах. Вступающий в должность председателя комитета по иностранным делам Палаты представителей Грегори Микс заявляет о намерении оперативно принять закон заново и сделать его защищенным от президентского вето. При единогласном прохождении через Сенат и поддержке [331 законодателя](https://www.intellinews.com/trump-warns-china-chip-curbs-bill-risks-trade-war/) в нижней палате у администрации не остается реальных рычагов для блокировки реформы.",
+   "Процедурный тупик в Вашингтоне демонстрирует, что тарифная дипломатия Белого дома окончательно отделилась от стратегических решений Капитолийского холма. Президентская команда пыталась сохранить закупки американского зерна и удержать доступ к китайским рынкам для старых платформ, но парламентское большинство перечеркнуло эти расчеты. Единогласный жест законодателей показывает, что технологическая блокада КНР стала надпартийным консенсусом, который не зависит от личных договоренностей лидеров. Любые попытки сгладить углы в торговле микросхемами наталкиваются на жесткое сопротивление американских институтов.",
+   "В этой реальности заверения Скотта Бессента о продлении Пусанского соглашения [до 10 июля 2027 года](https://thebell.io/ssha-ikitay-prodlili-torgovoe-peremirie-napolgoda) ради «избежания потрясений» окончательно превращаются в дипломатический ритуал. Финансовые ведомства двух стран официально зафиксировали тарифную паузу ровно в тот момент, когда правила игры на главном экономическом фронте были фундаментально изменены. Таможенные пошлины утратили роль главного оружия, уступив место тотальному экспортному контролю над вычислительными мощностями. Инвесторы получили шесть месяцев иллюзорного мира по обычным товарам, пока фундамент высокотехнологичной торговли рушится под новыми запретами."
+  ],
+  "final": "",
+  "topic_key": "china",
+  "message_id": 541,
+  "cover": "cover-analysis-20261224-1531.jpg",
+  "telegraph": "https://cuibono.press/p/2026-12-24-china",
+  "place": {
+   "name": "Вашингтон",
+   "lat": 38.9,
+   "lon": -77.03,
+   "scale": "country"
+  },
+  "seo_title": "США и Китай продлили Пусанское соглашение до июля 2027 года",
+  "seo_description": "США и Китай продлили торговое перемирие до июля 2027 года, но Конгресс одобрил закон об экспортном контроле чипов, обвалив акции полупроводниковых гигантов.",
+  "entities": [
+   {
+    "name": "США",
+    "type": "place"
+   },
+   {
+    "name": "Китай",
+    "type": "place"
+   },
+   {
+    "name": "Скотт Бессент",
+    "type": "person"
+   },
+   {
+    "name": "Конгресс США",
+    "type": "org"
+   },
+   {
+    "name": "полупроводники",
+    "type": "topic"
+   }
+  ],
+  "visuals": {
+   "blocks": [],
+   "v": 11,
+   "r": 6
+  },
+  "en": {
+   "title": "The US and China delay tariffs to focus on chip blockades",
+   "subtitle": "Scott Bessent’s Treasury promises markets a breathing space until July. But Congress has already initiated a tech blockade.",
+   "description": "Washington and Beijing extend their trade truce, but US export controls on chips threaten a deeper technology rift.",
+   "paragraphs": [
+    "Scott Bessent, the US treasury secretary, announced on X that Washington and Beijing had agreed to extend the Busan agreement by another [six months](https://thebell.io/ssha-ikitay-prodlili-torgovoe-peremirie-napolgoda). The trade truce, which was due to expire in January, is now officially in force until July 10th 2027. According to the treasury secretary, the six-month pause will allow the world’s two largest economies to avoid unnecessary shocks while the American administration pushes ahead with rebuilding basic industries. On paper, the two sides have reaffirmed the status quo: the White House will refrain from imposing prohibitive tariffs on Chinese imports, while Chinese authorities will delay retaliatory restrictions on critical raw materials.",
+    "Financial markets on both sides of the Pacific rushed to believe in the diplomatic restraint of financial authorities. Yet behind this public display of compromise, a very different process is under way. While Treasury officials settled the wording of the deferral, US Congress moved swiftly to launch a new phase in China’s technological isolation. A diplomatic gesture tailored for investors merely masks a radical shift in the rules governing the semiconductor sector, where tariffs are giving way to direct bans on the export of critical technologies.",
+    "This analysis addresses three questions regarding the true cost of the announced pause. First, how Washington intends to cut off China from advanced computing while maintaining a semblance of peace in conventional trade. Second, why the White House and Capitol Hill split over the risks to domestic exports and semiconductor giants. Finally, what price global industry will pay for Beijing’s counter-manoeuvre, which could turn the chip blockade into a raw-material squeeze for American manufacturing.",
+    "The festive optimism on financial markets did not last. Scott Bessent’s post pushed Bitcoin up [by 0.9% to $47,595](https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce), while South Korea’s Kospi index gained [0.4%](https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce) on hopes for a quiet start to the year. Yet the pre-holiday bounce quickly dissolved against decisions taken by lawmakers in Washington. The Export Controls Modernisation Act of 2026 passed Capitol Hill with rare unity: the House of Representatives approved strict measures by [331 votes](https://www.intellinews.com/trump-warns-china-chip-curbs-bill-risks-trade-war/) without a single vote against, while the Senate voted unanimously in the early hours of December 20th.",
+    "Investors in the semiconductor sector quickly priced in the direct risks of tech escalation. In Asian trading, Taiwan’s Taiex index fell by [nearly 6%](https://www.intellinews.com/trump-warns-china-chip-curbs-bill-risks-trade-war/) across two sessions, dropping by 2.16% on December 22nd and losing another 3.61% the following day. Shares in Taiwan Semiconductor Manufacturing Co, the foundry giant accounting for over 40% of the national market’s capitalisation, fell first by 2.28% and then by 3.73%. Credit agencies reinforced the losses in Asia: S&P Global Ratings downgraded Nvidia’s long-term rating [from AA to AA-](https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce) with a negative outlook, citing the threat of export violations.",
+    "Market reactions clearly showed that tariff agreements no longer dictate the health of the tech sector. While the Treasury attempts to fix rules for conventional goods, Congress is placing critical computing infrastructure under direct export controls. The rally sparked by news on tariffs proved a short-lived illusion: true escalation has shifted from customs rates to strict administrative barriers on chips and AI.",
+    "The mechanism of technological blockade relies on a clear two-tier classification of chips by computing power. The American bill entirely prohibits the Department of Commerce from issuing licences for exports to China of top-end processors in the restricted category, including the latest Blackwell architecture, while requiring a mandatory 15-day notice to Congress for less powerful chips such as the [H200](https://www.intellinews.com/trump-warns-china-chip-curbs-bill-risks-trade-war/). Simultaneously, Washington is shutting off remote access to computing capacity: the text obliges Commerce to introduce licensing for the use of [AI chips via cloud services](https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce) by clients from high-risk countries. To deprive Beijing of alternative import sources, the embedded [MATCH Act](https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill) amendment forces Japan and other American allies, under threat of sanctions, to align their equipment-control rules with Capitol Hill’s requirements.",
+    "In parallel, American regulators are closing off informal logistics channels in the developing world exposed by high-profile investigations into re-exports. The blacklisting of Singapore-based Megaspeed by the US Commerce Department over suspected re-exports of advanced Nvidia products to China triggered a chain reaction across the region. The American chipmaker has already frozen server shipments to four South-East Asian countries, while Malaysia’s government has had to initiate a sweeping audit of all semiconductor importers. Regulators are shifting focus from verifying end-users to conducting comprehensive audits of supply chains involving Asian intermediaries.",
+    "In response to Washington’s legislative offensive, China’s leadership is preparing leverage over raw materials. Officials at China's Ministry of Commerce announced the immediate preparation of countermeasures against American restrictions. Chinese authorities are considering a total export ban on rare-earth metals vital to American firms manufacturing electronics. Should a raw-materials embargo be introduced, the tariff truce announced by Mr Bessent would become meaningless: halting supplies of rare earths would idle American factories faster than any customs duties.",
+    "Donald Trump publicly opposed the bill passed by Congress, warning that severe chip curbs would lead to a full-scale trade war. The White House’s chief concern relates to the risk of imperilling agreements reached with Xi Jinping at their Miami summit on December 15th. Washington fears that Beijing could respond by halting promised purchases of American farm goods, shifting the costs of the tech feud onto the US agricultural sector. The president had hoped to restrict bans solely to the latest Blackwell architecture while retaining licensing for chips such as the H200, avoiding retaliatory measures against American exports.",
+    "The divide between the White House and Capitol Hill is hitting America’s Asian allies, which must adapt to new barriers with varying degrees of pain. While the Taiwanese market suffers a sharp sell-off under direct pressure on foundry manufacturers, Seoul’s exchanges show relative resilience. South Korea’s Kospi index rose by 0.97% following an earlier dip as buyers returned to Samsung Electronics shares, which gained 1.06%. Seoul and Tokyo are attempting to shield their exporters through diplomatic manoeuvring, whereas Taipei bears the brunt of American regulatory pressure.",
+    "In this set of coordinates, the six-month tariff pause emerges as a clear case of trade-off accounting. The White House maintains duty-free imports of conventional goods and protects its farmers by offering lawmakers total tech isolation of Beijing as a buy-off. Preserving trade in basic goods serves as a convenient screen: Washington trades agricultural export stability for strict control over microchips, shifting collateral losses onto Asian manufacturers and the global semiconductor industry.",
+    "Donald Trump retains the option to veto the bill [until January 2nd](https://www.intellinews.com/trump-warns-china-chip-curbs-bill-risks-trade-war/), but this procedural move will merely delay the rules from taking effect. On January 3rd the new Congress convenes, with Democrats taking the majority in both chambers. Gregory Meeks, incoming chairman of the House Foreign Affairs Committee, announced plans to re-pass the legislation swiftly and make it veto-proof. Given unanimous passage in the Senate and support from [331 lawmakers](https://www.intellinews.com/trump-warns-china-chip-curbs-bill-risks-trade-war/) in the lower house, the administration lacks any real leverage to block the measure.",
+    "The procedural impasse in Washington shows that the White House’s tariff diplomacy has become entirely detached from Capitol Hill’s strategic decisions. The president’s team sought to preserve Chinese purchases of American grain and retain access to Chinese markets for legacy platforms, but the congressional majority overturned these calculations. The unanimous move by lawmakers signals that the tech blockade against China has become a bipartisan consensus independent of personal deals between leaders. Any attempts to soften the approach to microchip trade face stiff resistance from American institutions.",
+    "In this reality, Scott Bessent’s assurances of extending the Busan agreement [until July 10th 2027](https://thebell.io/ssha-ikitay-prodlili-torgovoe-peremirie-napolgoda) to \"avoid disruptions\" fade into a mere diplomatic ritual. Financial authorities in both countries officially logged a tariff pause precisely as the rules of engagement on the primary economic front were fundamentally altered. Customs tariffs have surrendered their role as the primary weapon to sweeping export controls on computing power. Investors have been granted six months of illusory peace on ordinary goods while the foundations of high-tech trade crumble under fresh prohibitions."
+   ],
+   "model": "gemini-3.6-flash"
+  }
+ },
+ {
   "kind": "position",
   "time_iso": "2026-12-24T13:54:40.862880+03:00",
   "rubric": "",
@@ -34,7 +122,28 @@
     "type": "instrument"
    }
   ],
-  "visuals": {}
+  "visuals": {
+   "blocks": [
+    {
+     "title": "Прибыль банков на фоне проблем сектора",
+     "a": {
+      "label": "",
+      "value": "27%",
+      "caption": "рост прибыли к прошлому году"
+     },
+     "b": {
+      "label": "",
+      "value": "369 млрд ₽",
+      "caption": "месячная прибыль в ноябре"
+     },
+     "type": "before_after",
+     "para": 0,
+     "source": "Центральный банк"
+    }
+   ],
+   "v": 11,
+   "r": 6
+  }
  },
  {
   "kind": "note",
@@ -29288,9 +29397,9 @@
    "blocks": [],
    "places": [
     {
-     "name": "ГОНКОНГ",
-     "lat": 22.3193,
-     "lon": 114.1694,
+     "name": "НАССАУ",
+     "lat": 25.048,
+     "lon": -77.3554,
      "scale": "country"
     },
     {
