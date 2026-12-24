@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-12-17T22:13:30.575751+03:00",
-  "time": "17.12 22:13",
-  "rubric": "china",
-  "form": "сухой тренд",
-  "layout": "от развязки",
-  "optics": [
-   "лестница власти",
-   "спектакль"
-  ],
-  "topic_key": "kongress-ssha-zapret-kitayskih-avtomobiley-2042",
-  "headline": "Конгресс США закрыл рынок для китайских автомобилей",
-  "fly": "Своим ходом",
-  "subhead": "Мерка оказалась символической, но затронула даже Mercedes-Benz.",
-  "final": "",
-  "actor": "congress usa",
-  "main_title": "Конгресс США одобрил запрет на китайские автомобили как минимум до 2042 года",
-  "sources": [
-   "https://theins.ru/news/300808",
-   "https://www.ng.ru/news/853238.html",
-   "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
-   "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
-  ],
-  "message_id": 473,
-  "slot": "2026-12-17 7 19 * * *"
- },
- {
   "time_iso": "2026-12-18T00:43:58.536955+03:00",
   "time": "18.12 00:43",
   "rubric": "regions",
@@ -1723,5 +1697,29 @@
   ],
   "message_id": 545,
   "slot": "2026-12-24 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-12-25T00:42:54.347870+03:00",
+  "time": "25.12 00:42",
+  "rubric": "property",
+  "form": "сухой тренд",
+  "layout": "от предмета",
+  "optics": [
+   "лестница власти",
+   "обменник"
+  ],
+  "topic_key": "reshetnikov-vozglavil-nabsovet-vtb",
+  "headline": "Министр экономического развития возглавил наблюдательный совет ВТБ",
+  "fly": "Сам себе контролёр",
+  "subhead": "Его же ведомство теперь официально согласует стратегию государственного банка.",
+  "final": "",
+  "actor": "vtb",
+  "main_title": "Набсовет ВТБ возглавил министр экономического развития Максим Решетников, и его же ведомство будет согласовывать стратегию банка",
+  "sources": [
+   "https://theins.ru/news/301054",
+   "https://frankmedia.ru/323639"
+  ],
+  "message_id": 546,
+  "slot": "2026-12-25 37 21 * * *"
  }
 ]
