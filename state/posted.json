@@ -1,55 +1,5 @@
 [
  {
-  "time_iso": "2026-12-17T02:49:00.659754+03:00",
-  "time": "17.12 02:49",
-  "rubric": "postsoviet",
-  "form": "вопрос",
-  "layout": "от развязки",
-  "optics": [
-   "спектакль",
-   "обменник"
-  ],
-  "topic_key": "baku-moscow-colonial-feud",
-  "headline": "Зачем Баку предъявил Москве счёт за имперское прошлое?",
-  "fly": "По бакинскому счёту",
-  "subhead": "МИД России ответил протестом на «призывы к сепаратизму». Но влиять на Баку Кремлю становится всё сложнее.",
-  "final": "",
-  "actor": "azerbaijan",
-  "main_title": "Azerbaijan sparks new feud with Russia",
-  "sources": [
-   "https://eurasianet.org/azerbaijan-sparks-new-feud-with-russia",
-   "https://eurasianet.org/beyond-south-caucasus-azerbaijans-expanding-eurasian-role",
-   "https://www.intellinews.com/chiles-revived-falklands-cargo-route-tests-reach-of-argentinas-malvinas-sanctions-bill/"
-  ],
-  "message_id": 464,
-  "slot": "2026-12-17 37 23 * * *"
- },
- {
-  "time_iso": "2026-12-17T05:11:09.997212+03:00",
-  "time": "17.12 05:11",
-  "rubric": "property",
-  "form": "чему учит",
-  "layout": "от цифры",
-  "optics": [
-   "обратный эффект",
-   "слепое пятно"
-  ],
-  "topic_key": "genprokuratura-nalogi-byvshie-vladelcy-nacionalizaciya",
-  "headline": "Чему учат госказну изъятые активы на триллионы рублей",
-  "fly": "Посчитали — прослезились",
-  "subhead": "Генпрокуратура забрала около сотни компаний, но обнаружила, что вместе с ними приходят налоговые долги.",
-  "final": "",
-  "actor": "genprokuratura",
-  "main_title": "Генпрокуратура предложила заставить бывших владельцев национализированных компаний доплатить за них налоги",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/16/genprokuratura-predlozhila-zastavit-byvshih-vladelcev-nacionalizirovannyh-a814477",
-   "https://www.kommersant.ru/doc/9186835",
-   "https://thebell.io/putin-vyvel-aktivy-akzo-nobel-iz-pod-vremennogo-upravleniya"
-  ],
-  "message_id": 465,
-  "slot": "2026-12-17 7 2 * * *"
- },
- {
   "time_iso": "2026-12-17T08:40:43.453027+03:00",
   "time": "17.12 08:40",
   "rubric": "regulation",
@@ -1730,5 +1680,30 @@
   ],
   "message_id": 536,
   "slot": "2026-12-24 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-24T08:40:59.759069+03:00",
+  "time": "24.12 08:40",
+  "rubric": "regions",
+  "form": "сухой тренд",
+  "layout": "от предмета",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "regional-income-gap-2026",
+  "headline": "Разрыв в доходах регионов России достиг рекорда",
+  "fly": "Дистанционная работа",
+  "subhead": "Половина скромного заработка в депрессивных субъектах уходит на покупку еды",
+  "final": "",
+  "actor": "frank media",
+  "main_title": "Разрыв в доходах между регионами России достиг рекордных 237 тысяч рублей",
+  "sources": [
+   "https://frankmedia.ru/323399",
+   "https://www.fontanka.ru/2026/12/24/76854590/",
+   "https://www.chita.ru/text/politics/2026/12/24/76854383/"
+  ],
+  "message_id": 537,
+  "slot": "2026-12-24 37 5 * * *"
  }
 ]
