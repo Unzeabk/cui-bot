@@ -1,52 +1,5 @@
 [
  {
-  "time_iso": "2026-12-17T10:43:39.964488+03:00",
-  "time": "17.12 10:43",
-  "rubric": "postsoviet",
-  "form": "вопрос",
-  "layout": "от развязки",
-  "optics": [
-   "спектакль",
-   "обменник"
-  ],
-  "topic_key": "vkusno-i-tochka-bishkek-first-abroad",
-  "headline": "Как в Бишкеке открылся первый ресторан Вкусно и точка",
-  "fly": "Кино и немцы",
-  "subhead": "Проект в здании бывшего кинотеатра ведет местный франчайзи.",
-  "final": "",
-  "actor": "vkusno i tochka",
-  "main_title": "«Вкусно — и точка» открыла первый ресторан за рубежом",
-  "sources": [
-   "https://www.rbc.ru/society/17/12/2026/6b2390922a9409bb904646b8",
-   "https://www.dw.com/ru/словакия-и-венгрия-разблокировали-переговоры-о-вступлении-украины-в-ес/a-80246526?maca=rus-rss-ru-all-1126-rdf",
-   "https://meduza.io/news/2026/12/17/vengriya-i-slovakiya-razblokirovali-peregovory-o-vstuplenii-ukrainy-v-evrosoyuz"
-  ],
-  "message_id": 467,
-  "slot": "2026-12-17 37 7 * * *"
- },
- {
-  "time_iso": "2026-12-17T11:58:07.141364+03:00",
-  "time": "17.12 11:58",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Предел физики",
-   "Пузырь веры"
-  ],
-  "topic_key": "finance",
-  "headline": "Почему российским банкам больше нечем покупать госдолг",
-  "fly": "В долг бессрочно",
-  "final": "",
-  "main_title": "‘Arrested by Coincidence’: The Desperate Fight to Free a Belgian-Russian Citizen From Prison",
-  "sources": [
-   "https://www.theguardian.com/world/2026/dec/17/ukraine-war-briefing-us-envoys-witkoff-and-kushner-travel-to-belarus-to-witness-prisoner-exchange",
-   "https://t.me/agentstvonews/18768",
-   "https://www.themoscowtimes.com/2026/12/16/arrested-by-coincidence-the-desperate-fight-to-free-a-belgian-russian-citizen-a812541"
-  ],
-  "message_id": 468,
-  "slot": "2026-12-17 22 8 * * *"
- },
- {
   "time_iso": "2026-12-17T12:45:13.523736+03:00",
   "time": "17.12 12:45",
   "rubric": "abroad",
@@ -1705,5 +1658,29 @@
   ],
   "message_id": 538,
   "slot": "2026-12-24 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-24T12:42:56.092833+03:00",
+  "time": "24.12 12:42",
+  "rubric": "business",
+  "form": "сухой тренд",
+  "layout": "от предмета",
+  "optics": [
+   "метрика-оборотень",
+   "обменник"
+  ],
+  "topic_key": "stankomashstroy-smec-vina-lokalizatsiya",
+  "headline": "Станкостроительный завод из Тольятти получил претензии в подмене оборудования",
+  "fly": "Чужие шильдики",
+  "subhead": "Вьетнамский производитель пожаловался на переклеенные таблички со своими товарными знаками.",
+  "final": "",
+  "actor": "smec vina",
+  "main_title": "Вьетнамский завод станков пожаловался в Минпромторг на «Станкомашстрой»",
+  "sources": [
+   "https://www.vedomosti.ru/technology/articles/2026/12/24/1423451-vetnamskii-zavod-pozhalovalsya-v-minpromtorg",
+   "https://www.kommersant.ru/doc/9207238"
+  ],
+  "message_id": 539,
+  "slot": "2026-12-24 37 9 * * *"
  }
 ]
