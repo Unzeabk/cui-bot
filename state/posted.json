@@ -1703,5 +1703,29 @@
   ],
   "message_id": 541,
   "slot": "2026-12-24 22 12 * * *"
+ },
+ {
+  "time_iso": "2026-12-24T17:11:54.913908+03:00",
+  "time": "24.12 17:11",
+  "rubric": "tech",
+  "form": "абсурд как явление",
+  "layout": "от цифры",
+  "optics": [
+   "сдвиг горизонта",
+   "жертвенная бухгалтерия"
+  ],
+  "topic_key": "importozameschenie-ii-zatraty",
+  "headline": "Российский бизнес заплатит триллион рублей за суверенные нейросети",
+  "fly": "Своим умом",
+  "subhead": "Отдача от технологий сдвигается на пять лет, а расходы вырастут на треть.",
+  "final": "",
+  "actor": "mintsifra",
+  "main_title": "Российская ИИ-индустрия может недополучить до 1,3 трлн рублей к 2030 году из-за ограничений доступа к зарубежным нейросетям",
+  "sources": [
+   "https://novayagazeta.eu/articles/2026/12/24/rossiiskaia-ii-industriia-mozhet-nedopoluchit-do-13-trln-rublei-k-2030-godu-iz-za-ogranichenii-dostupa-k-zarubezhnym-neirosetiam-news",
+   "https://www.cnews.ru/news/line/2026-12-24_just_ai_agent_platform_otkryvaet_funktsional"
+  ],
+  "message_id": 542,
+  "slot": "2026-12-24 7 14 * * *"
  }
 ]
