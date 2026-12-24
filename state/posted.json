@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-17T19:43:34.100358+03:00",
-  "time": "17.12 19:43",
-  "rubric": "newmarkets",
-  "form": "вопрос",
-  "layout": "от предмета",
-  "optics": [
-   "обменник",
-   "предел физики"
-  ],
-  "topic_key": "rossiya-solnechnaya-energetika-kyrgyzstan",
-  "headline": "Как российские панели осветили киргизский курорт",
-  "fly": "Свет с востока",
-  "subhead": "В Иссык-Кульской области заработала крупнейшая в регионе солнечная станция.",
-  "final": "",
-  "actor": "rosatom",
-  "main_title": "Россия укрепилась на рынке возобновляемой энергетики Центральной Азии",
-  "sources": [
-   "https://www.vedomosti.ru/politics/articles/2026/12/17/1421476-rossiya-ukrepilas-na-rinke-energetiki",
-   "https://www.intellinews.com/angola-authorises-tender-for-400kv-power-line-linking-its-grid-with-namibia/",
-   "https://lenta.ru/news/2026/12/17/v-rossii-utverdili-sroki-provedeniya-oge-i-ege-v-2027-godu/"
-  ],
-  "message_id": 471,
-  "slot": "2026-12-17 37 16 * * *"
- },
- {
   "time_iso": "2026-12-17T20:57:23.241163+03:00",
   "time": "17.12 20:57",
   "rubric": "position",
@@ -1725,5 +1700,23 @@
   ],
   "message_id": 543,
   "slot": "2026-12-24 37 16 * * *"
+ },
+ {
+  "time_iso": "2026-12-24T20:58:12.045291+03:00",
+  "time": "24.12 20:58",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "budget",
+  "headline": "АСВ снижает отчисления по длинным вкладам ради спасения сбережений",
+  "fly": "Короткий рубль",
+  "final": "",
+  "main_title": "АСВ пытается повысить привлекательность длинных депозитов",
+  "sources": [
+   "https://www.kommersant.ru/doc/9208494",
+   "https://www.rbc.ru/rbcfreenews/6b0eec7e4e607a0871593bec"
+  ],
+  "message_id": 544,
+  "slot": "2026-12-24 52 17 * * *"
  }
 ]
