@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-18T00:43:58.536955+03:00",
-  "time": "18.12 00:43",
-  "rubric": "regions",
-  "form": "неожиданная география",
-  "layout": "от цифры",
-  "optics": [
-   "предел физики",
-   "спектакль"
-  ],
-  "topic_key": "oteko-ammiak-krasnodar-spik",
-  "headline": "Краснодарский край строит аммиачный комплекс на 1,7 трлн рублей",
-  "fly": "Дорогое удовольствие",
-  "subhead": "Инвестор подписал специнвестконтракты, но энергоресурсы и рынки сбыта пока не найдены.",
-  "final": "",
-  "actor": "oeteko",
-  "main_title": "ОТЭКО вложит 1,7 трлн рублей в производство аммиака и карбамида",
-  "sources": [
-   "https://www.vedomosti.ru/business/articles/2026/12/18/1421825-oteko-vlozhit-v-proizvodstvo-ammiaka",
-   "https://www.vedomosti.ru/business/articles/2026/12/17/1421848-ideya-investsbora-dlya-rasshivki-uzkih-mest"
-  ],
-  "message_id": 474,
-  "slot": "2026-12-18 37 21 * * *"
- },
- {
   "time_iso": "2026-12-18T02:42:32.490427+03:00",
   "time": "18.12 02:42",
   "rubric": "europe",
@@ -1721,5 +1697,30 @@
   ],
   "message_id": 546,
   "slot": "2026-12-25 37 21 * * *"
+ },
+ {
+  "time_iso": "2026-12-25T02:43:59.659756+03:00",
+  "time": "25.12 02:43",
+  "rubric": "culture",
+  "form": "конец явления",
+  "layout": "от развязки",
+  "optics": [
+   "сдвиг горизонта",
+   "слепое пятно"
+  ],
+  "topic_key": "2x2-ending-foreign-cartoons-2027",
+  "headline": "Телеканал 2х2 окончательно очищает эфир от американских мультфильмов",
+  "fly": "Прощай, оружие смеха",
+  "subhead": "Семь уходящих проектов Paramount занимали 40% декабрьского вещания, а замену канал пока не раскрывает.",
+  "final": "",
+  "actor": "2x2",
+  "main_title": "«2х2» прекратит показывать «Губку Боба» с 2027 года",
+  "sources": [
+   "https://www.kommersant.ru/doc/9208577",
+   "https://www.rbc.ru/technology_and_media/23/08/2022/630386779a7947b45973c51b",
+   "https://novayagazeta.eu/articles/2026/12/24/gubku-boba-i-multserial-po-kung-fu-pande-perestanut-pokazyvat-na-rossiiskom-tv-news"
+  ],
+  "message_id": 547,
+  "slot": "2026-12-25 37 23 * * *"
  }
 ]
