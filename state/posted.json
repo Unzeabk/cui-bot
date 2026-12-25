@@ -1722,5 +1722,26 @@
   ],
   "message_id": 550,
   "slot": "2026-12-25 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-25T11:32:42.009591+03:00",
+  "time": "25.12 11:32",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Жертвенная бухгалтерия",
+   "Предел физики"
+  ],
+  "topic_key": "newmarkets",
+  "headline": "Япония раздувает бюджет до рекордных $938 млрд",
+  "fly": "Печатать до последнего",
+  "final": "",
+  "main_title": "Japan's fiscal 2027 budget to jump a quarter to record $938bn",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-spend-record-78-5-billion-on-defense-in-fy2027",
+   "https://asia.nikkei.com/economy/japan-s-fiscal-2027-budget-to-jump-a-quarter-to-record-938bn"
+  ],
+  "message_id": 551,
+  "slot": "2026-12-25 22 8 * * *"
  }
 ]
