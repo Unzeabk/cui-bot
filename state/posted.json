@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-18T19:42:45.045012+03:00",
-  "time": "18.12 19:42",
-  "rubric": "business",
-  "form": "конец явления",
-  "layout": "от цифры",
-  "optics": [
-   "спектакль",
-   "жертвенная бухгалтерия"
-  ],
-  "topic_key": "akzo-nobel-prodazha-rossiyskih-aktivov",
-  "headline": "Нидерландская Akzo Nobel полностью продала свои российские заводы",
-  "fly": "Без лишнего шума",
-  "subhead": "Снятие временного управления по уставшему указу открыло дорогу нераскрытой частной сделке",
-  "final": "",
-  "actor": "akzo nobel",
-  "main_title": "Akzo Nobel ушла с российского рынка",
-  "sources": [
-   "https://www.interfax.ru/business/1137596"
-  ],
-  "message_id": 481,
-  "slot": "2026-12-18 37 16 * * *"
- },
- {
   "time_iso": "2026-12-18T20:58:22.037800+03:00",
   "time": "18.12 20:58",
   "rubric": "position",
@@ -1765,5 +1742,24 @@
   ],
   "message_id": 555,
   "slot": "2026-12-25 37 16 * * *"
+ },
+ {
+  "time_iso": "2026-12-25T20:57:24.534375+03:00",
+  "time": "25.12 20:57",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "finance",
+  "headline": "ЦБ зря наращивает лимиты цифрового рубля",
+  "fly": "Без процента не растет",
+  "final": "",
+  "main_title": "Банк России с 1 января поднимет лимит пополнения счета цифрового рубля",
+  "sources": [
+   "https://t.me/markettwits/398451",
+   "https://www.cbr.ru/press/PR/?file=639336386686038830NPS.htm",
+   "https://www.rbc.ru/rbcfreenews/6af72911eac7a7bfa1343a3e"
+  ],
+  "message_id": 556,
+  "slot": "2026-12-25 52 17 * * *"
  }
 ]
