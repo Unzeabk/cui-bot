@@ -1,25 +1,5 @@
 [
  {
-  "time_iso": "2026-12-18T20:58:22.037800+03:00",
-  "time": "18.12 20:58",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "finance",
-  "headline": "Попытка удержать инфляцию ключевой ставкой исчерпала свой эффект",
-  "fly": "Накопительный эффект",
-  "final": "",
-  "main_title": "ЦБ ужесточил сигнал о своих будущих действиях",
-  "sources": [
-   "https://www.rbc.ru/finances/18/12/2026/6b254b2df3e43ba3589fdd3d",
-   "https://www.kommersant.ru/doc/9202785",
-   "https://www.kommersant.ru/doc/9203070",
-   "https://www.vedomosti.ru/finance/articles/2026/12/18/1422092-nabiullina-obyasnila"
-  ],
-  "message_id": 482,
-  "slot": "2026-12-18 52 17 * * *"
- },
- {
   "time_iso": "2026-12-18T22:19:37.020352+03:00",
   "time": "18.12 22:19",
   "rubric": "abroad",
@@ -1761,5 +1741,30 @@
   ],
   "message_id": 556,
   "slot": "2026-12-25 52 17 * * *"
+ },
+ {
+  "time_iso": "2026-12-25T22:11:28.377496+03:00",
+  "time": "25.12 22:11",
+  "rubric": "europe",
+  "form": "странная мелочь",
+  "layout": "от предмета",
+  "optics": [
+   "разумные по одному",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "finskie-vvs-sbili-rossiyskuyu-raketu-x101",
+  "headline": "Диспетчеры из Петербурга предупредили Финляндию о российской ракете",
+  "fly": "Звонок из Центра",
+  "subhead": "Хельсинки перехватил ракету у армейского склада, не дав техническому сбою превратиться в прямой конфликт.",
+  "final": "",
+  "actor": "stubb",
+  "main_title": "Финляндия заявила, что сбила российскую крылатую ракету, запущенную с самолета",
+  "sources": [
+   "https://www.bbc.com/russian/articles/cqn77rr4l8m1o?at_medium=RSS&at_campaign=rss",
+   "https://ru.themoscowtimes.com/2026/12/25/finskie-voennye-zayavili-chto-rossiya-predupredila-ih-o-prilete-rakety-i-pri-a815030",
+   "https://t.me/agentstvonews/18923"
+  ],
+  "message_id": 557,
+  "slot": "2026-12-25 7 19 * * *"
  }
 ]
