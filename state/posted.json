@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-18T22:19:37.020352+03:00",
-  "time": "18.12 22:19",
-  "rubric": "abroad",
-  "form": "чему учит",
-  "layout": "от развязки",
-  "optics": [
-   "теневой двойник",
-   "предел физики"
-  ],
-  "topic_key": "shengen-visas-russia-declaration-social-fund",
-  "headline": "Еврокомиссия ужесточила правила проверки россиян при выдаче шенгенских виз",
-  "fly": "Бумага всё терпит",
-  "subhead": "Заявителей обязали подписывать декларацию о неучастии в боевых действиях и предоставлять расширенную трудовую историю.",
-  "final": "",
-  "actor": "evrokomissiya",
-  "main_title": "Еврокомиссия обязала россиян при подаче на шенгенскую визу сообщать о том, что они не участвовали в войне с Украиной",
-  "sources": [
-   "https://meduza.io/news/2026/12/18/evrokomissiya-obyazala-rossiyan-pri-podache-na-shengenskuyu-vizu-soobschat-o-tom-chto-oni-ne-uchastvovali-v-voyne-s-ukrainoy",
-   "https://t.me/thebell_io/40306",
-   "https://frankmedia.ru/322344"
-  ],
-  "message_id": 483,
-  "slot": "2026-12-18 7 19 * * *"
- },
- {
   "time_iso": "2026-12-19T00:44:33.329329+03:00",
   "time": "19.12 00:44",
   "rubric": "economy",
@@ -1766,5 +1741,30 @@
   ],
   "message_id": 557,
   "slot": "2026-12-25 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-12-26T00:42:41.290682+03:00",
+  "time": "26.12 00:42",
+  "rubric": "labour",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "жертвенная бухгалтерия",
+   "предел физики"
+  ],
+  "topic_key": "minzdrav-ogranichit-bolnichnye",
+  "headline": "Минздрав сократит больничные для часто болеющих работников",
+  "fly": "Короткий перерыв",
+  "subhead": "Расходы бюджета на временную нетрудоспособность выросли на 20%",
+  "final": "",
+  "actor": "minzdrav",
+  "main_title": "Минздрав предлагает ограничить больничный пятью днями для часто болеющих работников",
+  "sources": [
+   "https://www.bfm.ru/news/628133",
+   "https://ru.themoscowtimes.com/2026/12/25/minzdrav-predlozhil-ogranichit-vydachu-bolnichnyh-chasto-boleyushchim-rossiyanam-a815031",
+   "https://www.e1.ru/text/health/2026/12/26/76860063/"
+  ],
+  "message_id": 558,
+  "slot": "2026-12-26 37 21 * * *"
  }
 ]
