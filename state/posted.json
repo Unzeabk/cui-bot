@@ -1,23 +1,5 @@
 [
  {
-  "time_iso": "2026-12-18T13:57:59.642740+03:00",
-  "time": "18.12 13:57",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "property",
-  "headline": "Принудительный выкуп чужих акций требует реальных выплат",
-  "fly": "С вещами на выход",
-  "final": "",
-  "main_title": "Власти РФ разрешили принудительный выкуп акций у иностранных мионоритариев без спецодобрений",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/18/vlasti-rf-razreshili-prinuditelnyy-vykup-akciy-u-inostrannyh-mionoritariev-bez-a814618",
-   "https://www.vedomosti.ru/finance/news/2026/12/18/1422032-putin-otmenil"
-  ],
-  "message_id": 479,
-  "slot": "2026-12-18 52 10 * * *"
- },
- {
   "time_iso": "2026-12-18T17:25:23.904411+03:00",
   "time": "18.12 17:25",
   "rubric": "labour",
@@ -1760,5 +1742,30 @@
   ],
   "message_id": 553,
   "slot": "2026-12-25 52 10 * * *"
+ },
+ {
+  "time_iso": "2026-12-25T17:10:33.660574+03:00",
+  "time": "25.12 17:10",
+  "rubric": "russia",
+  "form": "невозможный факт",
+  "layout": "от развязки",
+  "optics": [
+   "предел физики",
+   "слепое пятно"
+  ],
+  "topic_key": "prizyv-2027-uvelichenie-shtatov",
+  "headline": "Кремль закрывает армейские штаты вторым по масштабу призывом",
+  "fly": "Круглый год под ружьём",
+  "subhead": "Военкоматы получили право непрерывно рассылать повестки и проводить медосмотры весь календарный год.",
+  "final": "",
+  "actor": "kremlin",
+  "main_title": "Putin Orders Conscription of 286,000 New Recruits in 2027",
+  "sources": [
+   "https://www.themoscowtimes.com/2026/12/25/putin-orders-conscription-of-286-000-new-recruits-in-2027-a812618",
+   "https://www.dw.com/ru/путин-издал-указ-о-воинском-призыве-286-000-человек-в-2027-году/a-80295721?maca=rus-rss-ru-all-1126-rdf",
+   "https://t.me/agentstvonews/18921"
+  ],
+  "message_id": 554,
+  "slot": "2026-12-25 7 14 * * *"
  }
 ]
