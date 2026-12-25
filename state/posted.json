@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-18T08:39:18.833358+03:00",
-  "time": "18.12 08:39",
-  "rubric": "finance",
-  "form": "вопрос",
-  "layout": "от развязки",
-  "optics": [
-   "лестница власти",
-   "предел физики"
-  ],
-  "topic_key": "cb-klyuchevaya-stavka-december-2026",
-  "headline": "Ставка ЦБ останется на прежнем уровне после одобрения сверху",
-  "fly": "Тише едем",
-  "subhead": "Инфляция вышла из прогноза, но регулятор не спешит менять стоимость денег.",
-  "final": "",
-  "actor": "cbrf",
-  "main_title": "Russia Set to Hold Key Rate After Putin Backs Governor",
-  "sources": [
-   "https://www.bloomberg.com/news/articles/2026-12-18/russia-set-to-hold-key-rate-after-putin-backs-governor",
-   "https://www.pnp.ru/economics/cb-provedet-poslednee-v-2026-godu-zasedanie-po-klyuchevoy-stavke.html",
-   "https://www.kommersant.ru/doc/9187686"
-  ],
-  "message_id": 477,
-  "slot": "2026-12-18 37 5 * * *"
- },
- {
   "time_iso": "2026-12-18T12:41:47.644411+03:00",
   "time": "18.12 12:41",
   "rubric": "economy",
@@ -1721,5 +1696,31 @@
   ],
   "message_id": 549,
   "slot": "2026-12-25 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-25T10:42:58.007673+03:00",
+  "time": "25.12 10:42",
+  "rubric": "regions",
+  "form": "вопрос",
+  "layout": "от развязки",
+  "optics": [
+   "жертвенная бухгалтерия",
+   "слепое пятно"
+  ],
+  "topic_key": "kommunalnaya-avariya-dudinka-2026",
+  "headline": "Кто оплатит ремонт размороженных домов в Дудинке",
+  "fly": "Спасение замерзающих",
+  "subhead": "Губернатор Красноярского края приехал к замерзающим жителям после критики из Кремля, но пообещал бюджетные деньги только на внешние сети.",
+  "final": "",
+  "actor": "kotyukov",
+  "main_title": "Губернатор Красноярского края заявил жителям Дудинки, что трубы (которые прорвало в мороз) — это их собственность. Он приехал в город после заявления Путина",
+  "sources": [
+   "https://meduza.io/news/2026/12/25/gubernator-krasnoyarskogo-kraya-zayavil-zhitelyam-dudinki-chto-truby-kotorye-prorvalo-v-moroz-eto-ih-sobstvennost",
+   "https://www.rbc.ru/rbcfreenews/6b2d257012f4e2798969e288",
+   "https://www.bfm.ru/news/628042",
+   "https://novayagazeta.eu/articles/2026/12/25/truby-v-podezde-vasha-sobstvennost-krasnoiarskii-gubernator-otvetil-na-zhaloby-zhitelei-zamerzaiushchei-dudinki-posle-avarii-news"
+  ],
+  "message_id": 550,
+  "slot": "2026-12-25 37 7 * * *"
  }
 ]
