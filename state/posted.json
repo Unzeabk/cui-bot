@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-19T08:42:21.418061+03:00",
-  "time": "19.12 08:42",
-  "rubric": "postsoviet",
-  "form": "вопрос",
-  "layout": "от развязки",
-  "optics": [
-   "жертвенная бухгалтерия",
-   "лестница власти"
-  ],
-  "topic_key": "armenia-rossiya-razvod-granicy-eaes",
-  "headline": "Сколько Армения заплатит за отказ от союза с Москвой?",
-  "fly": "Граница на пересменке",
-  "subhead": "База в Гюмри защищена договором до 2044 года. Зато газ может подорожать сразу.",
-  "final": "",
-  "actor": "armenia",
-  "main_title": "СЕРА: Армения добивается цивилизованного развода с Россией",
-  "sources": [
-   "https://news.am/ru/news/1082314",
-   "https://meduza.io/news/2026/12/18/zaluzhnyy-podal-v-otstavku-s-dolzhnosti-posla-ukrainy-v-velikobritanii",
-   "https://www.intellinews.com/zaluzhnyi-submits-resignation-as-ukraines-ambassador-to-uk/"
-  ],
-  "message_id": 487,
-  "slot": "2026-12-19 37 5 * * *"
- },
- {
   "time_iso": "2026-12-19T10:41:56.020057+03:00",
   "time": "19.12 10:41",
   "rubric": "budget",
@@ -1765,5 +1740,31 @@
   ],
   "message_id": 561,
   "slot": "2026-12-26 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-26T10:44:04.347152+03:00",
+  "time": "26.12 10:44",
+  "rubric": "usa",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "лестница власти",
+   "предел физики"
+  ],
+  "topic_key": "amerikanskiy-korabl-u-beregov-kuby",
+  "headline": "Американская плавучая база подошла к Кубе перед Новым годом",
+  "fly": "Корабль уплыл, тревога осталась",
+  "subhead": "Пассажиры круизного лайнера сняли десантные вертолеты в двенадцати километрах от пляжа",
+  "final": "",
+  "actor": "uss hershel woody williams",
+  "main_title": "Возле побережья Кубы заметили американский военный корабль с вертолетами спецназа",
+  "sources": [
+   "https://novayagazeta.eu/articles/2026/12/26/vozle-poberezhia-kuby-zametili-amerikanskii-voennyi-korabl-s-vertoletami-spetsnaza-news",
+   "https://news.am/ru/news/1083709",
+   "https://kz.kursiv.media/2026-12-26/svvo-amerikanskaya-plavuchaya-voennaya-baza-podoshla-k-beregam-kuby/?utm_source=rss&utm_medium=rss&utm_campaign=svvo-amerikanskaya-plavuchaya-voennaya-baza-podoshla-k-beregam-kuby",
+   "https://www.vedomosti.ru/politics/news/2026/12/26/1424177-beregov-kubi"
+  ],
+  "message_id": 562,
+  "slot": "2026-12-26 37 7 * * *"
  }
 ]
