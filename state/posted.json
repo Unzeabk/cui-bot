@@ -1,55 +1,5 @@
 [
  {
-  "time_iso": "2026-12-19T10:41:56.020057+03:00",
-  "time": "19.12 10:41",
-  "rubric": "budget",
-  "form": "странная мелочь",
-  "layout": "от цифры",
-  "optics": [
-   "лестница власти",
-   "обменник"
-  ],
-  "topic_key": "minfin-minimalnye-ceny-vodka-akciz-2027",
-  "headline": "Тридцать рублей наценки на водку достанутся Минфину",
-  "fly": "На троих с Минфином",
-  "subhead": "Акциз на спирт с нового года вырастет на 6,6%.",
-  "final": "",
-  "actor": "minfin",
-  "main_title": "В России повысят минимальные цены на водку, коньяк и виски",
-  "sources": [
-   "https://meduza.io/news/2026/12/19/v-rossii-povysyat-minimalnye-tseny-na-vodku-konyak-i-viski"
-  ],
-  "message_id": 488,
-  "slot": "2026-12-19 37 7 * * *"
- },
- {
-  "time_iso": "2026-12-19T11:54:33.002582+03:00",
-  "time": "19.12 11:54",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Жертвенная бухгалтерия",
-   "Предел физики"
-  ],
-  "topic_key": "economy",
-  "headline": "Дорогая нефть больше не спасает российскую экономику",
-  "fly": "Не в коня корм",
-  "final": "",
-  "main_title": "Инвесторы заглянули в будущее // Жесткие заявления регулятора обвалили индекс Московской биржи",
-  "sources": [
-   "https://t.me/thebell_io/40307",
-   "https://t.me/russianmacro/23904",
-   "https://t.me/centralbank_russia/4034",
-   "https://t.me/russianmacro/23900",
-   "https://thebell.io/shest-shokov-kotorye-grozyat-rynkam-v-2027-godu-kak-zashchitit-portfel",
-   "https://t.me/russianmacro/23902",
-   "https://thebell.io/kak-ekonomika-zakanchivaet-2026-god-i-za-chem-sledit-v-2027-m-10-idey-na-sleduyushchiy-god-dlya-investorov-i-kak-ii-menyaet-lyudey",
-   "https://www.kommersant.ru/doc/9203040"
-  ],
-  "message_id": 489,
-  "slot": "2026-12-19 22 8 * * *"
- },
- {
   "time_iso": "2026-12-19T12:44:41.488399+03:00",
   "time": "19.12 12:44",
   "rubric": "sanctions",
@@ -1766,5 +1716,29 @@
   ],
   "message_id": 562,
   "slot": "2026-12-26 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-26T12:42:09.801579+03:00",
+  "time": "26.12 12:42",
+  "rubric": "china",
+  "form": "абсурд как явление",
+  "layout": "от цифры",
+  "optics": [
+   "пузырь веры",
+   "предел физики"
+  ],
+  "topic_key": "kitayskie-laboratornye-almazy-tseny",
+  "headline": "Китайский наплыв синтетических алмазов обвалил цены на мировом рынке",
+  "fly": "Бриллиантовый дым",
+  "subhead": "Синтетические камни продаются с дисконтом до 95%. АЛРОСА тем временем отчитывается о находке редкого голубого кристалла в Якутии.",
+  "final": "",
+  "actor": "beijing",
+  "main_title": "Reuters рассказал о двойном ударе Китая по мировому рынку алмазов",
+  "sources": [
+   "https://www.rbc.ru/rbcfreenews/6aedbb92127f0434d87ff98f",
+   "https://t.me/markettwits/398472"
+  ],
+  "message_id": 563,
+  "slot": "2026-12-26 37 9 * * *"
  }
 ]
