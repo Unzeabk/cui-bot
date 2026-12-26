@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-19T12:44:41.488399+03:00",
-  "time": "19.12 12:44",
-  "rubric": "sanctions",
-  "form": "вопрос",
-  "layout": "от предмета",
-  "optics": [
-   "спектакль",
-   "предел физики"
-  ],
-  "topic_key": "euroclear-verhovnyy-sud-rf-200-mlrd",
-  "headline": "Зачем бельгийскому депозитарию решение Верховного суда России?",
-  "fly": "Закон есть закон",
-  "subhead": "Разбирательство по иску Банка России продолжается в закрытом режиме.",
-  "final": "",
-  "actor": "euroclear",
-  "main_title": "Euroclear попросил Верховный суд РФ пересмотреть взыскание 200 млрд евро",
-  "sources": [
-   "https://rg.ru/2026/12/19/euroclear-poprosil-verhovnyj-sud-rf-peresmotret-vzyskanie-200-mlrd-evro.html",
-   "https://www.kommersant.ru/doc/9203535"
-  ],
-  "message_id": 490,
-  "slot": "2026-12-19 37 9 * * *"
- },
- {
   "time_iso": "2026-12-19T13:56:42.308375+03:00",
   "time": "19.12 13:56",
   "rubric": "position",
@@ -1740,5 +1716,27 @@
   ],
   "message_id": 563,
   "slot": "2026-12-26 37 9 * * *"
+ },
+ {
+  "time_iso": "2026-12-26T12:58:53.836843+03:00",
+  "time": "26.12 12:58",
+  "rubric": "week",
+  "form": "неделя",
+  "optics": [],
+  "topic_key": "nedelya-2026-52",
+  "headline": "Неделя: ВТБ, Минцифры, Сеул, Мурманск, Ozon, Сбербанк",
+  "fly": "",
+  "final": "",
+  "main_title": "Хорошие новости для тех, кто планирует в новом году больше откладывать и копить: Сбер повысил ставки по накопительному счёту до 15%…",
+  "sources": [
+   "https://meduza.io/news/2026/12/26/mintsifry-hochet-obyazat-shkoly-i-bolnitsy-ispolzovat-suverennyy-ii-yandeks-vystupil-protiv",
+   "https://t.me/banksta/108464",
+   "https://t.me/banksta/108463",
+   "https://www.interfax.ru/russia/1139082",
+   "https://www.ng.ru/news/853685.html",
+   "https://t.me/thebell_io/40381"
+  ],
+  "message_id": 564,
+  "slot": "2026-12-26 52 9 * * 6"
  }
 ]
