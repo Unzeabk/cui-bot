@@ -1,24 +1,5 @@
 [
  {
-  "time_iso": "2026-12-19T13:56:42.308375+03:00",
-  "time": "19.12 13:56",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "finance",
-  "headline": "Банк России напрасно пугает рынок новым повышением ставки",
-  "fly": "Слово не воробей",
-  "final": "",
-  "main_title": "Банк России принял решение сохранить ключевую ставку на уровне 14,00% годовых (18.12.2026)",
-  "sources": [
-   "https://t.me/AK47pfl/21981",
-   "https://t.me/centralbank_russia/4033",
-   "https://www.cbr.ru/press/PR/?file=18122026_133000key.htm"
-  ],
-  "message_id": 491,
-  "slot": "2026-12-19 52 10 * * *"
- },
- {
   "time_iso": "2026-12-19T17:14:07.230705+03:00",
   "time": "19.12 17:14",
   "rubric": "defense",
@@ -1756,5 +1737,31 @@
   ],
   "message_id": 565,
   "slot": "2026-12-26 52 10 * * *"
+ },
+ {
+  "time_iso": "2026-12-26T17:11:11.954456+03:00",
+  "time": "26.12 17:11",
+  "rubric": "postsoviet",
+  "form": "вопрос",
+  "layout": "от развязки",
+  "optics": [
+   "сдвиг горизонта",
+   "лестница власти"
+  ],
+  "topic_key": "uzbekistan-nefteprovod-omsk-buhara",
+  "headline": "Зачем Ташкенту строить нефтепровод из Омска в Бухару?",
+  "fly": "Труба на полвека",
+  "subhead": "Узбекистан удвоит переработку за $2 млрд, закрепив импорт российской нефти на 50 лет.",
+  "final": "",
+  "actor": "gazprom",
+  "main_title": "Узбекистан планирует построить нефтепровод из российского Омска в Бухару",
+  "sources": [
+   "https://24.kg/article/uzbekistan-planiruet-postroit-nefteprovod-iz-rossijskogo-omska-v-buharu",
+   "https://ura.news/news/1053156583",
+   "https://www.interfax.ru/business/1139102",
+   "https://news.am/ru/news/1083768"
+  ],
+  "message_id": 566,
+  "slot": "2026-12-26 7 14 * * *"
  }
 ]
