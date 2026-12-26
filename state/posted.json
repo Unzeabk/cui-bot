@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-19T05:12:53.063923+03:00",
-  "time": "19.12 05:12",
-  "rubric": "tech",
-  "form": "сухой тренд",
-  "layout": "от цифры",
-  "optics": [
-   "обменник",
-   "предел физики"
-  ],
-  "topic_key": "huawei-ai-patents-2026",
-  "headline": "Huawei пообещала быстрый рост числа ИИ-патентов",
-  "fly": "Бумажные тигры",
-  "subhead": "Рынок спорит об оценках инфраструктуры, а корпорации договариваются о стандартах",
-  "final": "",
-  "actor": "huawei",
-  "main_title": "Huawei IP chief expects rapid growth in its AI data center patents",
-  "sources": [
-   "https://asia.nikkei.com/editor-s-picks/interview/huawei-ip-chief-expects-rapid-growth-in-its-ai-data-center-patents",
-   "https://www.rbc.ru/rbcfreenews/6b1d55cb6c62b83f8280528f",
-   "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
-  ],
-  "message_id": 486,
-  "slot": "2026-12-19 7 2 * * *"
- },
- {
   "time_iso": "2026-12-19T08:42:21.418061+03:00",
   "time": "19.12 08:42",
   "rubric": "postsoviet",
@@ -1767,5 +1742,28 @@
   ],
   "message_id": 560,
   "slot": "2026-12-26 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-26T08:41:39.955361+03:00",
+  "time": "26.12 08:41",
+  "rubric": "budget",
+  "form": "абсурд как явление",
+  "layout": "от предмета",
+  "optics": [
+   "жертвенная бухгалтерия",
+   "лестница власти"
+  ],
+  "topic_key": "sekvestr-sotskontraktov-2027",
+  "headline": "Соцконтракт на открытие бизнеса стал привилегией ветеранов",
+  "fly": "Бедность не порок",
+  "subhead": "Остальным малоимущим предложено искать деньги у регионов, чей трансферт из Москвы упал до 15-летнего минимума.",
+  "final": "",
+  "actor": "minfin",
+  "main_title": "В России втрое урежут средства на борьбу с бедностью ради поддержки «ветеранов СВО» и членов их семей",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/25/v-rossii-vtroe-urezhut-sredstva-na-borbu-s-bednostyu-radi-podderzhki-veteranov-a815033"
+  ],
+  "message_id": 561,
+  "slot": "2026-12-26 37 5 * * *"
  }
 ]
