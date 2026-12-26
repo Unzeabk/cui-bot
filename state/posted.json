@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-19T19:43:11.268058+03:00",
-  "time": "19.12 19:43",
-  "rubric": "europe",
-  "form": "невозможный факт",
-  "layout": "от предмета",
-  "optics": [
-   "жертвенная бухгалтерия",
-   "слепое пятно"
-  ],
-  "topic_key": "vzlom-nalogovoy-hmrc-velikobritaniya",
-  "headline": "Британская налоговая скрыла взлом данных 8,5 млн граждан",
-  "fly": "Меньше знаешь, крепче платишь",
-  "subhead": "Регулятор признал нарушение закона, но разрешил ведомству не предупреждать пострадавших.",
-  "final": "",
-  "actor": "hmrc",
-  "main_title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-  "sources": [
-   "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-   "https://therecord.media/british-brands-report-wave-of-christmas-breaches"
-  ],
-  "message_id": 493,
-  "slot": "2026-12-19 37 16 * * *"
- },
- {
   "time_iso": "2026-12-19T20:56:51.752290+03:00",
   "time": "19.12 20:56",
   "rubric": "position",
@@ -1765,5 +1741,24 @@
   ],
   "message_id": 567,
   "slot": "2026-12-26 37 16 * * *"
+ },
+ {
+  "time_iso": "2026-12-26T20:56:55.748274+03:00",
+  "time": "26.12 20:56",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "regulation",
+  "headline": "Контроль переводов микробизнеса не наполнит казну",
+  "fly": "Все ходы записаны",
+  "final": "",
+  "main_title": "Шохин: инструменты поддержки бизнеса нужно донастроить",
+  "sources": [
+   "https://www.finmarket.ru/main/article/6777409",
+   "https://www.finmarket.ru/main/article/6778031",
+   "https://www.vedomosti.ru/economics/news/2026/12/24/1423669-nalogovie-rezhimi"
+  ],
+  "message_id": 568,
+  "slot": "2026-12-26 52 17 * * *"
  }
 ]
