@@ -1,23 +1,5 @@
 [
  {
-  "time_iso": "2026-12-19T20:56:51.752290+03:00",
-  "time": "19.12 20:56",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "labour",
-  "headline": "Попытка запретить сотрудникам нейросети накажет сам бизнес",
-  "fly": "Инициатива наказуема",
-  "final": "",
-  "main_title": "Запретить сотрудникам использовать ИИ собирается пятая часть компаний",
-  "sources": [
-   "https://www.finmarket.ru/main/article/6773582",
-   "https://www.finmarket.ru/main/article/6773617"
-  ],
-  "message_id": 494,
-  "slot": "2026-12-19 52 17 * * *"
- },
- {
   "time_iso": "2026-12-19T22:13:30.342756+03:00",
   "time": "19.12 22:13",
   "rubric": "russia",
@@ -1760,5 +1742,28 @@
   ],
   "message_id": 568,
   "slot": "2026-12-26 52 17 * * *"
+ },
+ {
+  "time_iso": "2026-12-26T21:47:01.402707+03:00",
+  "time": "26.12 21:47",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Предел физики",
+   "Разумные по одному"
+  ],
+  "topic_key": "economy",
+  "headline": "Семьдесят процентов предприятий столкнулись с дефицитом спроса",
+  "fly": "Горшочек, не вари",
+  "final": "",
+  "main_title": "Промышленности не хватает спроса // Мониторинг конъюнктуры",
+  "sources": [
+   "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "https://www.kommersant.ru/doc/9208412",
+   "https://www.ng.ru/news/853688.html",
+   "https://ru.themoscowtimes.com/2026/12/26/kartina-neradostnaya-krupnye-promyshlennye-kompanii-zayavili-o-nastuplenii-a815049"
+  ],
+  "message_id": 569,
+  "slot": "2026-12-26 22 18 * * *"
  }
 ]
