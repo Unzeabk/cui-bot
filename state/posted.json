@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-19T02:48:12.217466+03:00",
-  "time": "19.12 02:48",
-  "rubric": "newmarkets",
-  "form": "абсурд как явление",
-  "layout": "от развязки",
-  "optics": [
-   "сдвиг горизонта",
-   "обменник"
-  ],
-  "topic_key": "qatar-lng-force-majeure-2027",
-  "headline": "Катар отложил поставки газа до мая 2027 года",
-  "fly": "Закон сохранения энергии",
-  "subhead": "Форс-мажор на предприятии продлен почти на полгода",
-  "final": "",
-  "actor": "qatarenergy",
-  "main_title": "🚫🛢🇶🇦#спг #катар #форсмажор",
-  "sources": [
-   "https://t.me/markettwits/397807",
-   "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html"
-  ],
-  "message_id": 485,
-  "slot": "2026-12-19 37 23 * * *"
- },
- {
   "time_iso": "2026-12-19T05:12:53.063923+03:00",
   "time": "19.12 05:12",
   "rubric": "tech",
@@ -1765,5 +1741,31 @@
   ],
   "message_id": 559,
   "slot": "2026-12-26 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-26T05:11:30.711168+03:00",
+  "time": "26.12 05:11",
+  "rubric": "world",
+  "form": "неожиданная география",
+  "layout": "от развязки",
+  "optics": [
+   "метрика-оборотень",
+   "обменник"
+  ],
+  "topic_key": "ataki-na-tankery-v-omane",
+  "headline": "Удары у берегов Омана вернули нефти военную премию",
+  "fly": "У синего моря",
+  "subhead": "Иранский конфликт сместился на внешние рейды, но рост цен гасят американские запасы сырья.",
+  "final": "",
+  "actor": "ukmto",
+  "main_title": "Two Tankers Attacked Off Oman, UKMTO Says",
+  "sources": [
+   "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
+   "https://www.kommersant.ru/doc/9224827",
+   "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+   "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1"
+  ],
+  "message_id": 560,
+  "slot": "2026-12-26 7 2 * * *"
  }
 ]
