@@ -1,5 +1,182 @@
 [
  {
+  "kind": "analysis",
+  "time_iso": "2026-12-26T21:47:00.341002+03:00",
+  "rubric": "",
+  "fly": "Горшочек, не вари",
+  "headline": "Семьдесят процентов предприятий столкнулись с дефицитом спроса",
+  "subhead": "Кадровый голод отступил, но станки встали по другой причине.",
+  "paragraphs": [
+   "Декабрьский опросный лист Института народнохозяйственного прогнозирования (ИНП) РАН зафиксировал кардинальный сдвиг в индустрии: в 2026 году [70% промышленных предприятий](https://www.kommersant.ru/doc/9208412) назвали недостаточный внутренний спрос главным ограничением для выпуска. Три года назад, на пике бюджетного стимулирования 2023 года, этот фактор сдерживал лишь [37% директоров](https://www.kommersant.ru/doc/9208412). Кризис дефицита мощностей и гонки зарплат окончательно сменился глубоким кризисом сбыта.",
+   "Настоящий разбор отвечает на три главных вопроса промышленной повестки. Во-первых, куда делся платежеспособный покупатель, еще недавно обеспечивавший загрузку цехов. Во-вторых, почему заводы не спасает начавшееся снижение ключевой ставки Банка России. В-третьих, чем именно грозит экономике затоваривание складов в условиях, когда производство продолжает работать без физического заказа.",
+   "Привычные объяснения проблем нехваткой рабочих рук или отсутствием станков ломаются о данные статистики. Ограничение роста со стороны кадрового голода упало за два года вдвое — с [50% в 2024 году до 25%](https://www.kommersant.ru/doc/9208412). Недостаток оборудования сдерживает лишь [7% производств](https://www.kommersant.ru/doc/9208412), что стало минимум с начала текущего века. Физические ресурсы на заводах освободились, но применить их негде.",
+   "Денежно-кредитная политика регулятора также перестала быть главным раздражителем для директоров. Дороговизна кредитов сдерживала выпуск у [29% предприятий](https://www.kommersant.ru/doc/9208412) против рекордных 31% в 2025 году. При этом [48% опрошенных](https://www.kommersant.ru/doc/9208412) прямо заявили, что их динамика выпуска вовсе не зависит от уровня ключевой ставки ЦБ: промышленность остановилась из-за отсутствия конечного покупателя.",
+   "Затухание масштабного бюджетного импульса обнажило реальное состояние производственных цепочек. За девять месяцев 2026 года российский ВВП прибавил лишь [0,6%](https://ru.themoscowtimes.com/2026/12/26/kartina-neradostnaya-krupnye-promyshlennye-kompanii-zayavili-o-nastuplenii-a815049) — показатель замедлился почти вдвое по сравнению с прошлым годом и вшестеро уступает темпам времен бума 2023–2024 годов. Темпы роста всей индустрии сжались до [0,2%](https://ru.themoscowtimes.com/2026/12/26/kartina-neradostnaya-krupnye-promyshlennye-kompanii-zayavili-o-nastuplenii-a815049), оказавшись на уровне статистической погрешности. Из двадцати четырех ключевых обрабатывающих секторов сразу [пятнадцать скатились в рецессию](https://ru.themoscowtimes.com/2026/12/26/kartina-neradostnaya-krupnye-promyshlennye-kompanii-zayavili-o-nastuplenii-a815049).",
+   "Спад синхронно охватил базовые секторы гражданской индустрии, лишенные прямого казенного заказа. За девять месяцев выпуск одежды сократился на [5,1%](https://ru.themoscowtimes.com/2026/12/26/kartina-neradostnaya-krupnye-promyshlennye-kompanii-zayavili-o-nastuplenii-a815049), деревообработка просела на [3,9%](https://ru.themoscowtimes.com/2026/12/26/kartina-neradostnaya-krupnye-promyshlennye-kompanii-zayavili-o-nastuplenii-a815049), а пищевая промышленность потеряла 0,5%. Металлургические заводы фиксируют падение второй год подряд: производство просело на [3,4%](https://ru.themoscowtimes.com/2026/12/26/kartina-neradostnaya-krupnye-promyshlennye-kompanii-zayavili-o-nastuplenii-a815049), а выплавка стали опустилась до антирекорда за последние пятнадцать лет. Химические предприятия сократили выпуск на 0,1%.",
+   "Военная промышленность уперлась в жесткий физический потолок и перестала маскировать просадку остальной экономики. Оборонные заводы вышли на предельное плато загрузки мощностей, из-за чего наращивать физический выпуск прежними темпами сектор больше не способен. Вклад государственного оборонного заказа в общую динамику исчерпал себя. Гражданские предприятия остались без казенной поддержки перед лицом резко обедневшего частного спроса.",
+   "Второй удар по внутреннему производителю нанес внешний рынок, перекрывший расчеты на освободившиеся ниши. Показатель негативного влияния иностранной конкуренции на выпуск с 2022 года вырос более чем вдвое и вернулся к историческим максимумам 2012–2014 годов. Место ушедших западных корпораций заняли азиатские производители, прежде всего китайские фабрики. Заводские склады заполняются товарами, которые проигрывают конкуренцию более дешевой восточной продукции.",
+   "Вопреки надеждам части менеджмента на внешние рынки, попытки компенсировать просадку внутреннего потребления экспортом натолкнулись на жесткие барьеры. Ограничения со стороны экспортного спроса достигли исторического максимума за весь тридцатитрехлетний период наблюдений — на них жалуются рекордные [40% промышленных предприятий](https://www.kommersant.ru/doc/9208412). При этом текущий объем зарубежных продаж называют нормальным лишь [23% производителей](https://www.kommersant.ru/doc/9208412), что точно воспроизводит результаты глубокого падения кризисного 2009 года. На этом фоне показатель негативного влияния экономической неопределенности поднялся до [59%](https://www.kommersant.ru/doc/9208412), оказавшись заметно выше уровня первого года полномасштабных боевых действий.",
+   "Текущий масштаб дефицита покупателей ставит происходящее в крайне редкий исторический контекст. За все время проведения регулярных конъюнктурных опросов российская индустрия испытывала более тяжелые проблемы со сбытом лишь единожды — в [1994 году](https://www.kommersant.ru/doc/9208412), когда на недостаточный спрос указывали 79% директоров, а гиперинфляция сопровождалась обвалом экономики. Для сравнения: в кризисном 2009 году об отсутствии покупателей заявляли 64% компаний, тогда как в 2026 году этот показатель достиг [70%](https://www.kommersant.ru/doc/9208412). Предыдущие три года форсированного расширения производственных линий и закупки оборудования завершились макроэкономическим затовариванием складов вместо роста.",
+   "Отдельный сегмент обработки все еще сохраняет чувствительность к траектории ключевой ставки ЦБ: [12% предприятий](https://www.kommersant.ru/doc/9208412) рассчитывают возобновить рост выпуска при снижении стоимости кредита до 10–11%, а еще [18% производителей](https://www.kommersant.ru/doc/9208412) оживятся лишь при уровнях 8–9%. Но даже ослабление денежно-кредитной политики не решает проблемы ликвидности: доля заводов, сдерживаемых недостатком оборотных средств, за три года выросла с 9% до [20%](https://www.kommersant.ru/doc/9208412). В конце года баланс производственных планов в декабре окончательно вернулся в минус, а индекс промышленного оптимизма колеблется вблизи [минус 10 пунктов](https://www.kommersant.ru/doc/9208412) — лишние производственные мощности вынужденно готовятся к консервации.",
+   "Надежда части топ-менеджмента на то, что оборонный госзаказ обеспечит базовую загрузку цехов, а разворот экспорта на восток компенсирует просадку внутри страны, натолкнулась на жесткие барьеры. Ограничения со стороны внешнего спроса в 2026 году назвали ключевым барьером рекордные 40% промышленных предприятий — это исторический максимум за весь тридцатитрехлетний период наблюдений ИНП РАН. Текущий объем экспортных продаж считают нормальным лишь 23% производителей, что в точности воспроизводит показатели глубокого кризиса 2009 года.",
+   "Давление внешней изоляции усилилось ростом экономической неопределенности, которую назвали фактором риска 59% директоров против 55% в первый год военных действий. Переориентация на азиатские рынки не принесла ожидаемого эффекта: российские заводы одновременно теряют зарубежных покупателей и уступают внутренний рынок китайскому импорту, влияние которого вернулось на пиковые уровни 2012–2014 годов.",
+   "Масштаб возникшей проблемы со сбытом выводит 2026 год на редкую историческую высоту. За все время наблюдений показатели спроса были хуже лишь единожды — в 1994 году, когда на дефицит покупателей жаловались 79% предприятий на фоне гиперинфляции и трехкратного сжатия ВВП. В кризисном 2009 году об отсутствии спроса заявляли 64% компаний, тогда как на пике бюджетного стимулирования 2023 года этот показатель опускался до 37%.",
+   "Системный сбой заключается в том, что массовые инвестиции в оборудование и расширение мощностей периода 2023–2024 годов уперлись в отсутствие конечного потребителя. Промышленная инфраструктура, отстроенная под государственное финансирование, не может перестроиться под сжавшийся частный рынок. В результате заводы продолжают расходовать ресурсы, работая на склад и забивая готовой продукцией цеха, многие из которых готовит к остановке снижение производственных планов.",
+   "Часть отечественного бизнеса все еще рассчитывает на смягчение монетарной политики регулятора. Лишь 12% промышленных предприятий планируют наращивать выпуск продукции при снижении ключевой ставки Банка России до 10–11%, а еще 18% заводов согласны расширять производство только при ее падении до 8–9%. Однако одно лишь удешевление кредитных ресурсов не способно исправить положение без восстановления конечного покупателя. Ключевым ограничением для индустрии становится кассовый разрыв: доля производителей, рост которых сдерживает недостаток оборотных средств, увеличилась с 9% в 2023 году до 20% в 2026-м, а дефицит инвестиций прямо блокирует работу еще 15% компаний.",
+   "Финансовые сложности директоров разворачиваются на фоне непрерывного ухудшения оперативных конъюнктурных оценок. В четвертом квартале 2026 года индекс промышленного оптимизма ИНП РАН зафиксировал устойчивое пребывание в отрицательной зоне на уровне около минус 10 пунктов. Баланс фактических изменений спроса в конце года снизился еще на пять пунктов, что окончательно лишило фабрики надежд на предновогоднее оживление продаж. В результате баланс производственных планов предприятий в декабре потерял четыре пункта и вновь ушел в минус, отражая отказ руководства от поддержания текущих объемов.",
+   "Производственная модель, завязанная на непрерывную загрузку цехов без оглядки на спрос, исчерпала внутренние ресурсы. В условиях затоваривания складов и острого дефицита живых денег предприятия более не могут продолжать выпуск продукции про запас. Закупленное в период активного бюджетного стимулирования оборудование и запущенные мощности неизбежно выпадают из экономического оборота. Не получив запроса на свою продукцию ни на внутреннем рынке, ни со стороны внешнеторговых контрагентов, промышленность вынуждена готовиться к консервации станков и длительной стагнации."
+  ],
+  "final": "",
+  "topic_key": "economy",
+  "message_id": 569,
+  "cover": "cover-analysis-20261226-2144.jpg",
+  "telegraph": "https://cuibono.press/p/2026-12-26-economy",
+  "place": {
+   "name": "Москва",
+   "lat": 55.75,
+   "lon": 37.61,
+   "scale": "country"
+  },
+  "seo_title": "Дефицит спроса в промышленности: 70% предприятий столкнулись со сбытом в 2026",
+  "seo_description": "В 2026 году 70% промышленных предприятий назвали недостаток спроса главным барьером для выпуска. Кадровый голод отступил, но заводы столкнулись с кризисом сбыта.",
+  "entities": [
+   {
+    "name": "Банк России",
+    "type": "org"
+   },
+   {
+    "name": "ключевая ставка",
+    "type": "instrument"
+   },
+   {
+    "name": "ВВП",
+    "type": "instrument"
+   },
+   {
+    "name": "военная промышленность",
+    "type": "topic"
+   }
+  ],
+  "visuals": {
+   "blocks": [
+    {
+     "title": "Смена главного барьера для промышленности",
+     "a": {
+      "label": "2023 год",
+      "value": "37%",
+      "caption": "предприятий отмечали дефицит спроса"
+     },
+     "b": {
+      "label": "2026 год",
+      "value": "70%",
+      "caption": "предприятий называют спрос главным ограничением"
+     },
+     "type": "before_after",
+     "para": 0,
+     "source": "ИНП РАН"
+    },
+    {
+     "title": "Участники внешнего рынка",
+     "wins": [
+      {
+       "name": "Азиатские производители",
+       "why": "заняли место ушедших западных корпораций"
+      }
+     ],
+     "pays": [
+      {
+       "name": "Российские заводы",
+       "why": "склады заполняются нераспроданной продукцией"
+      }
+     ],
+     "type": "players",
+     "para": 7,
+     "source": ""
+    },
+    {
+     "quote": "За все время проведения регулярных конъюнктурных опросов российская индустрия испытывала более тяжелые проблемы со сбытом лишь единожды — в 1994 году",
+     "type": "pull",
+     "para": 9,
+     "source": ""
+    }
+   ],
+   "v": 11,
+   "r": 6
+  },
+  "en": {
+   "title": "Seventy percent of enterprises face demand deficit",
+   "subtitle": "Labour shortages have eased, but machinery has stopped for another reason.",
+   "description": "Seventy per cent of Russian industrial enterprises cite insufficient domestic demand as the main constraint on output, matching levels last seen in 1994.",
+   "paragraphs": [
+    "A December survey by the Institute of Economic Forecasting of the Russian Academy of Sciences records a fundamental shift in industry: in 2026, [70% of industrial enterprises](https://www.kommersant.ru/doc/9208412) named insufficient domestic demand as the main constraint on output. Three years ago, at the peak of fiscal stimulus in 2023, this factor constrained only [37% of directors](https://www.kommersant.ru/doc/9208412). The crisis of capacity shortages and wage races has finally given way to a deep sales crisis.",
+    "This analysis addresses three main questions on the industrial agenda. First, where has the solvent buyer gone, who until recently ensured the loading of workshops. Second, why plants are not saved by the beginning reduction of the Bank of Russia's key rate. Third, exactly what threatens the economy with the overstocking of warehouses in conditions where production continues to work without a physical order.",
+    "Familiar explanations of problems by lack of labour or absence of machinery break against statistical data. The restriction of growth from the side of labour shortages fell twofold over two years — from [50% in 2024 to 25%](https://www.kommersant.ru/doc/9208412). The lack of equipment constrains only [7% of productions](https://www.kommersant.ru/doc/9208412), which has become a minimum since the beginning of the current century. Physical resources in plants have freed up, but there is nowhere to apply them.",
+    "The monetary policy of the regulator has also ceased to be the main irritant for directors. The high cost of loans constrained output at [29% of enterprises](https://www.kommersant.ru/doc/9208412) against a record 31% in 2025. At the same time, [48% of respondents](https://www.kommersant.ru/doc/9208412) directly stated that their output dynamics do not depend at all on the level of the Central Bank's key rate: industry has stopped because of the absence of the final buyer.",
+    "The fading of the large-scale budget impulse exposed the real state of production chains. For the first nine months of 2026, Russian GDP added only [0.6%](https://ru.themoscowtimes.com/2026/12/26/kartina-neradostnaya-krupnye-promyshlennye-kompanii-zayavili-o-nastuplenii-a815049) — the indicator slowed down almost twice compared to last year and is six times inferior to the pace of the boom times of 2023–2024. The growth rate of the entire industry compressed to [0.2%](https://ru.themoscowtimes.com/2026/12/26/kartina-neradostnaya-krupnye-promyshlennye-kompanii-zayavili-o-nastuplenii-a815049), turning out at the level of statistical error. Out of twenty-four key manufacturing sectors, as many as [fifteen slid into recession](https://ru.themoscowtimes.com/2026/12/26/kartina-neradostnaya-krupnye-promyshlennye-kompanii-zayavili-o-nastuplenii-a815049).",
+    "The decline synchronously covered basic sectors of the civil industry, devoid of direct state orders. For nine months, clothing output contracted by [5.1%](https://ru.themoscowtimes.com/2026/12/26/kartina-neradostnaya-krupnye-promyshlennye-kompanii-zayavili-o-nastuplenii-a815049), wood processing sank by [3.9%](https://ru.themoscowtimes.com/2026/12/26/kartina-neradostnaya-krupnye-promyshlennye-kompanii-zayavili-o-nastuplenii-a815049), and the food industry lost 0.5%. Metallurgical plants record a drop for the second year in a row: production sank by [3.4%](https://ru.themoscowtimes.com/2026/12/26/kartina-neradostnaya-krupnye-promyshlennye-kompanii-zayavili-o-nastuplenii-a815049), and steel smelting dropped to an anti-record for the last fifteen years. Chemical enterprises reduced output by 0.1%.",
+    "The military industry hit a hard physical ceiling and ceased to mask the downturn of the rest of the economy. Defense plants reached a limit plateau of capacity utilization, because of which the sector is no longer able to increase physical output at the previous pace. The contribution of the state defense order to general dynamics has exhausted itself. Civilian enterprises were left without state support in the face of sharply impoverished private demand.",
+    "The second blow to the domestic producer was dealt by the external market, which blocked calculations for freed niches. The indicator of the negative impact of foreign competition on output has more than doubled since 2022 and returned to the historical highs of 2012–2014. The place of departed Western corporations was taken by Asian producers, primarily Chinese factories. Factory warehouses are filling up with goods that lose competition to cheaper Eastern products.",
+    "Contrary to the hopes of some management for external markets, attempts to compensate for the downturn in domestic consumption with exports ran into rigid barriers. Restrictions from export demand reached a historical maximum for the entire thirty-three-year observation period — a record [40% of industrial enterprises](https://www.kommersant.ru/doc/9208412) complain about them. At the same time, the current volume of foreign sales is called normal by only [23% of producers](https://www.kommersant.ru/doc/9208412), which precisely reproduces the results of the deep drop of the crisis year 2009. Against this background, the indicator of the negative impact of economic uncertainty rose to [59%](https://www.kommersant.ru/doc/9208412), turning out noticeably higher than the level of the first year of full-scale hostilities.",
+    "The current scale of the buyer deficit puts what is happening in a very rare historical context. For the entire time of conducting regular business surveys, Russian industry experienced more severe sales problems only once — in [1994](https://www.kommersant.ru/doc/9208412), when 79% of directors pointed to insufficient demand, and hyperinflation was accompanied by economic collapse. For comparison: in the crisis year of 2009, 64% of companies declared the absence of buyers, whereas in 2026 this indicator reached [70%](https://www.kommersant.ru/doc/9208412). The previous three years of forced expansion of production lines and equipment purchases ended in macroeconomic overstocking of warehouses instead of growth.",
+    "A separate processing segment still retains sensitivity to the trajectory of the Central Bank's key rate: [12% of enterprises](https://www.kommersant.ru/doc/9208412) expect to resume output growth with a decrease in the cost of credit to 10–11%, and another [18% of producers](https://www.kommersant.ru/doc/9208412) will revive only at levels of 8–9%. But even the easing of monetary policy does not solve the liquidity problem: the share of plants constrained by a shortage of working capital has grown from 9% to [20%](https://www.kommersant.ru/doc/9208412) over three years. At the end of the year, the balance of production plans in December finally returned to negative, and the industrial optimism index hovers near [minus 10 points](https://www.kommersant.ru/doc/9208412) — excess production capacities are forcedly preparing for mothballing.",
+    "The hope of some top management that the defense state order would provide basic workshop loading and the turn of exports to the east would compensate for the internal downturn encountered rigid barriers. Restrictions from external demand in 2026 were named a key barrier by a record 40% of industrial enterprises — this is a historical maximum for the entire thirty-three-year observation period of the INP RAS. The current volume of export sales is considered normal by only 23% of producers, which accurately reproduces the indicators of the deep crisis of 2009.",
+    "The pressure of external isolation increased with the growth of economic uncertainty, which was named a risk factor by 59% of directors against 55% in the first year of military actions. Reorientation to Asian markets did not bring the expected effect: Russian plants are simultaneously losing foreign buyers and yielding the domestic market to Chinese imports, the influence of which has returned to the peak levels of 2012–2014.",
+    "The scale of the arising sales problem puts 2026 at a rare historical height. For the entire time of observations, demand indicators were worse only once — in 1994, when 79% of enterprises complained about a deficit of buyers against the background of hyperinflation and a threefold contraction of GDP. In the crisis year of 2009, 64% of companies declared the absence of demand, whereas at the peak of budget stimulus in 2023 this indicator fell to 37%.",
+    "The systemic failure lies in the fact that massive investments in equipment and capacity expansion of the period 2023–2024 ran into the absence of a final consumer. Industrial infrastructure, built up for state financing, cannot adapt to the contracted private market. As a result, plants continue to spend resources, working for the warehouse and clogging workshops with finished products, many of which are preparing for shutdown due to a decrease in production plans.",
+    "Part of domestic business still counts on the easing of the regulator's monetary policy. Only 12% of industrial enterprises plan to increase product output when the Bank of Russia's key rate drops to 10–11%, and another 18% of plants agree to expand production only when it falls to 8–9%. However, mere cheapening of credit resources cannot fix the situation without the restoration of the final buyer. A key constraint for industry becomes the cash gap: the share of producers whose growth is constrained by a lack of working capital increased from 9% in 2023 to 20% in 2026, and the shortage of investments directly blocks the work of another 15% of companies.",
+    "The financial difficulties of directors unfold against the background of continuous deterioration of operational business assessments. In the fourth quarter of 2026, the INP RAS industrial optimism index recorded a steady stay in the negative zone at around minus 10 points. The balance of actual demand changes at the end of the year fell by another five points, which finally deprived factories of hopes for pre-New Year sales revival. As a result, the balance of enterprises' production plans in December lost four points and went into the negative again, reflecting management's refusal to maintain current volumes.",
+    "The production model tied to continuous loading of workshops without regard to demand has exhausted its internal resources. In conditions of overstocked warehouses and an acute deficit of cash, enterprises can no longer continue producing goods for reserve. Equipment purchased during the active budget stimulus and launched capacities inevitably drop out of economic turnover. Having received no request for their products either in the domestic market or from foreign trade counterparties, industry is forced to prepare for the mothballing of machinery and prolonged stagnation."
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "visuals": {
+    "blocks": [
+     {
+      "title": "The shift in industry’s main barrier",
+      "a": {
+       "label": "2023",
+       "value": "37%",
+       "caption": "of firms noted weak demand"
+      },
+      "b": {
+       "label": "2026",
+       "value": "70%",
+       "caption": "of firms cite demand as the main constraint"
+      },
+      "type": "before_after",
+      "para": 0,
+      "source": "IEF RAS"
+     },
+     {
+      "title": "External market participants",
+      "wins": [
+       {
+        "name": "Asian producers",
+        "why": "took the place of departed Western corporations"
+       }
+      ],
+      "pays": [
+       {
+        "name": "Russian factories",
+        "why": "warehouses are filling with unsold goods"
+       }
+      ],
+      "type": "players",
+      "para": 7,
+      "source": ""
+     },
+     {
+      "quote": "Throughout the history of regular business surveys, Russian industry has faced worse sales problems only once, in 1994",
+      "type": "pull",
+      "para": 9,
+      "source": ""
+     }
+    ],
+    "place": null
+   },
+   "vis_key": "[[{\"a\": {\"caption\": \"предприятий отмечали дефицит спроса\", \"label\": \"2023 год\", \"value\": \"37%\"}, \"b\": {\"caption\": \"предприятий называют спрос главным ограничением\", \"label\": \"2026 год\", \"value\": \"70%\"}, \"para\": 0, \"source\": \"ИНП РАН\", \"title\": \"Смена главного барьера для промышленности\", \"type\": \"before_after\"}, {\"para\": 7, \"pays\": [{\"name\": \"Российские заводы\", \"why\": \"склады заполняются нераспроданной продукцией\"}], \"source\": \"\", \"title\": \"Участники внешнего рынка\", \"type\": \"players\", \"wins\": [{\"name\": \"Азиатские производители\", \"why\": \"заняли место ушедших западных корпораций\"}]}, {\"para\": 9, \"quote\": \"За все время проведения регулярных конъюнктурных опросов российская индустрия испытывала более тяжелые проблемы со сбытом лишь единожды — в 1994 году\", \"source\": \"\", \"type\": \"pull\"}], null]"
+  }
+ },
+ {
   "kind": "position",
   "time_iso": "2026-12-26T20:56:54.865552+03:00",
   "rubric": "",
@@ -31080,8 +31257,8 @@
    "places": [
     {
      "name": "НАССАУ",
-     "lat": 25.048,
-     "lon": -77.3554,
+     "lat": 25.0596,
+     "lon": -77.345,
      "scale": "country"
     },
     {
