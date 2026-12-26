@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-19T17:14:07.230705+03:00",
-  "time": "19.12 17:14",
-  "rubric": "defense",
-  "form": "конец явления",
-  "layout": "от цифры",
-  "optics": [
-   "обратный эффект",
-   "слепое пятно"
-  ],
-  "topic_key": "otmena-vetkontrolya-armiya-merkuriy",
-  "headline": "Электронный контроль армейского пайка подошёл к концу",
-  "fly": "Тайны полевой кухни",
-  "subhead": "Минсельхоз переводит снабжение семи силовых ведомств на глухую бумагу.",
-  "final": "",
-  "actor": "minselhoz",
-  "main_title": "Минсельхоз хочет отменить электронный ветконтроль за поставками продуктов армии, чтобы скрыть информацию о получателях и маршрутах поставок",
-  "sources": [
-   "https://theins.ru/news/300858"
-  ],
-  "message_id": 492,
-  "slot": "2026-12-19 7 14 * * *"
- },
- {
   "time_iso": "2026-12-19T19:43:11.268058+03:00",
   "time": "19.12 19:43",
   "rubric": "europe",
@@ -1763,5 +1740,30 @@
   ],
   "message_id": 566,
   "slot": "2026-12-26 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-26T19:41:36.204167+03:00",
+  "time": "26.12 19:41",
+  "rubric": "economy",
+  "form": "чему учит",
+  "layout": "от цифры",
+  "optics": [
+   "обратный эффект",
+   "метрика-оборотень"
+  ],
+  "topic_key": "magazinnye-krazhi-kassy-samoobsluzhivaniya",
+  "headline": "Чему кассы самообслуживания научили российских ритейлеров",
+  "fly": "Мимо кассы",
+  "subhead": "Терминалы без сотрудников совпали с новой проблемой: россияне стали в шесть раз чаще выносить из магазинов продукты питания.",
+  "final": "",
+  "actor": "bit",
+  "main_title": "В России в шесть раз выросло число магазинных краж — до 328 тысяч в год. Чаще всего воруют еду",
+  "sources": [
+   "https://meduza.io/news/2026/12/26/v-rossii-v-shest-raz-vyroslo-chislo-magazinnyh-krazh-do-328-tysyach-v-god-chasche-vsego-voruyut-edu",
+   "https://ru.themoscowtimes.com/2026/12/26/rossiyane-stali-v-6-raz-chashche-krast-edu-odezhdu-i-tovary-v-magazinah-a815044",
+   "https://novayagazeta.eu/articles/2026/12/26/v-rossii-za-piat-let-chislo-vyiavlennykh-magazinnykh-krazh-vyroslo-pochti-v-shest-raz-news"
+  ],
+  "message_id": 567,
+  "slot": "2026-12-26 37 16 * * *"
  }
 ]
