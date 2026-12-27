@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-20T19:50:19.026006+03:00",
-  "time": "20.12 19:50",
-  "rubric": "culture",
-  "form": "невозможный факт",
-  "layout": "от предмета",
-  "optics": [
-   "спектакль",
-   "обменник"
-  ],
-  "topic_key": "iran-ban-gta-6-2026",
-  "headline": "Иран запретил видеоигру с рекордной мировой выручкой",
-  "fly": "Запретный плод сладок",
-  "subhead": "Ограничения ввели спустя месяц после релиза, когда геймеры уже начали покупать копии на сером рынке",
-  "final": "",
-  "actor": "iran",
-  "main_title": "Иран запретил GTA VI из-за сцен насилия и сексуального контента",
-  "sources": [
-   "https://kz.kursiv.media/2026-12-20/tsse-iran-zapretil-gta-vi-iz-za-sczen-nasiliya-i-seksualnogo-kontenta/?utm_source=rss&utm_medium=rss&utm_campaign=tsse-iran-zapretil-gta-vi-iz-za-sczen-nasiliya-i-seksualnogo-kontenta",
-   "https://www.fontanka.ru/2026/12/20/76846309/",
-   "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
-  ],
-  "message_id": 504,
-  "slot": "2026-12-20 37 16 * * *"
- },
- {
   "time_iso": "2026-12-20T20:59:10.517000+03:00",
   "time": "20.12 20:59",
   "rubric": "position",
@@ -1715,5 +1690,24 @@
   ],
   "message_id": 576,
   "slot": "2026-12-27 22 15 * * *"
+ },
+ {
+  "time_iso": "2026-12-27T20:57:04.588557+03:00",
+  "time": "27.12 20:57",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "finance",
+  "headline": "Банк России заменяет депозиты населения своими кредитами",
+  "fly": "Заемный хлеб",
+  "final": "",
+  "main_title": "👀 Денежная масса и кредит экономике в ноябре росли не так сильно, как в предыдущем месяце",
+  "sources": [
+   "https://www.vedomosti.ru/opinion/columns/2026/12/25/1423816-banki-pereshli-k-ustoichivomu-defitsitu-likvidnosti",
+   "https://t.me/centralbank_russia/4079",
+   "https://t.me/russianmacro/23931"
+  ],
+  "message_id": 577,
+  "slot": "2026-12-27 52 17 * * *"
  }
 ]
