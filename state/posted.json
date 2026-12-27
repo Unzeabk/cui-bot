@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-20T08:47:21.456102+03:00",
-  "time": "20.12 08:47",
-  "rubric": "economy",
-  "form": "сухой тренд",
-  "layout": "от предмета",
-  "optics": [
-   "предел физики",
-   "обменник"
-  ],
-  "topic_key": "vilov-mintaya-2026",
-  "headline": "Минтай бьет рекорды перед сжатием квот",
-  "fly": "В сетях и на мели",
-  "subhead": "Рыбаки вылавливают больше рыбы на фоне пустых участков по другим биоресурсам",
-  "final": "",
-  "actor": "rosstat",
-  "main_title": "Вылов минтая по итогам 11 месяцев вырос на 5,3%",
-  "sources": [
-   "https://www.vedomosti.ru/business/news/2026/12/18/1421652-vilov-mintaya"
-  ],
-  "message_id": 499,
-  "slot": "2026-12-20 37 5 * * *"
- },
- {
   "time_iso": "2026-12-20T10:41:15.872444+03:00",
   "time": "20.12 10:41",
   "rubric": "china",
@@ -1762,5 +1739,28 @@
   ],
   "message_id": 573,
   "slot": "2026-12-27 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-27T10:39:15.750988+03:00",
+  "time": "27.12 10:39",
+  "rubric": "postsoviet",
+  "form": "вопрос",
+  "layout": "от цифры",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "georgia-gas-tariffs-2027",
+  "headline": "Как Тбилиси разделил газ на льготный и дорогой?",
+  "fly": "Две цены на газ",
+  "subhead": "Новый контракт с Баку не уберег абонентов от двухъярусных тарифов",
+  "final": "",
+  "actor": "gnerc",
+  "main_title": "Georgia Approves Higher Household Gas and Water Tariffs",
+  "sources": [
+   "https://civil.ge/archives/765340"
+  ],
+  "message_id": 574,
+  "slot": "2026-12-27 37 7 * * *"
  }
 ]
