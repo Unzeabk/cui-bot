@@ -1,24 +1,5 @@
 [
  {
-  "time_iso": "2026-12-20T20:59:10.517000+03:00",
-  "time": "20.12 20:59",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "defense",
-  "headline": "Бесконечный ремонт Крымского моста больше не решает задач",
-  "fly": "Сизифов труд",
-  "final": "",
-  "main_title": "New Ukrainian Strikes Halt Transport Across Crimean Bridge, Kyiv Says",
-  "sources": [
-   "https://www.e1.ru/text/transport/2026/12/20/76846487/",
-   "https://www.themoscowtimes.com/2026/12/20/new-ukrainian-strikes-halt-transport-across-crimean-bridge-kyiv-says-a812579",
-   "https://meduza.io/news/2026/12/20/genshtab-vsu-zayavil-chto-zheleznodorozhnaya-chast-krymskogo-mosta-neprigodna-dlya-ispolzovaniya-posle-novogo-udara"
-  ],
-  "message_id": 505,
-  "slot": "2026-12-20 52 17 * * *"
- },
- {
   "time_iso": "2026-12-20T22:15:30.106570+03:00",
   "time": "20.12 22:15",
   "rubric": "budget",
@@ -1709,5 +1690,30 @@
   ],
   "message_id": 577,
   "slot": "2026-12-27 52 17 * * *"
+ },
+ {
+  "time_iso": "2026-12-27T22:12:32.553569+03:00",
+  "time": "27.12 22:12",
+  "rubric": "postsoviet",
+  "form": "неожиданная география",
+  "layout": "от предмета",
+  "optics": [
+   "предел физики",
+   "лестница власти"
+  ],
+  "topic_key": "us-smr-nuclear-central-asia",
+  "headline": "Американские малые реакторы опережают АЭС «Росатома» в Центральной Азии",
+  "fly": "Атом в малом формате",
+  "subhead": "Ташкент и Астана подписывают ядерные соглашения с США, пока гигантские стройки откладываются на годы.",
+  "final": "",
+  "actor": "rosatom",
+  "main_title": "As TRIPP goes trans-Caspian, US makes nuclear inroads in Central Asia",
+  "sources": [
+   "https://eurasianet.org/as-tripp-goes-trans-caspian-us-makes-nuclear-inroads-in-central-asia",
+   "https://eurasianet.org/american-firm-announces-dawn-of-small-modular-atomic-age-in-uzbekistan",
+   "https://eurasianet.org/china-seals-landmark-satellite-deal-with-kazakhstan"
+  ],
+  "message_id": 578,
+  "slot": "2026-12-27 7 19 * * *"
  }
 ]
