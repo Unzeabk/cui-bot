@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-20T02:38:59.079728+03:00",
-  "time": "20.12 02:38",
-  "rubric": "finance",
-  "form": "сухой тренд",
-  "layout": "от развязки",
-  "optics": [
-   "обменник",
-   "предел физики"
-  ],
-  "topic_key": "texas-power-grid-fees-bitcoin-ai-2026",
-  "headline": "Техас переписал правила сети для майнеров и дата-центров",
-  "fly": "Ток и счёт",
-  "subhead": "Новые тарифы бьют по тем, кто пытался экономить на отключениях",
-  "final": "",
-  "actor": "texas",
-  "main_title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-  "sources": [
-   "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "https://www.mining.com/magrathea-advances-us-magnesium-plant-toward-construction-in-utah/"
-  ],
-  "message_id": 497,
-  "slot": "2026-12-20 37 23 * * *"
- },
- {
   "time_iso": "2026-12-20T05:14:01.911855+03:00",
   "time": "20.12 05:14",
   "rubric": "postsoviet",
@@ -1764,5 +1740,29 @@
   ],
   "message_id": 571,
   "slot": "2026-12-27 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-27T05:15:28.695783+03:00",
+  "time": "27.12 05:15",
+  "rubric": "newmarkets",
+  "form": "неожиданная география",
+  "layout": "от предмета",
+  "optics": [
+   "обменник",
+   "лестница власти"
+  ],
+  "topic_key": "izrail-nvidia-azerbaijan-nebius",
+  "headline": "Израиль спрячет ИИ-инфраструктуру с чипами Nvidia в Азербайджане",
+  "fly": "Вдали от дома",
+  "subhead": "Если зарубежная площадка не откроется к ноябрю 2027 года, сервисы временно запустят внутри страны. Зато к 2032 году израильской экономике потребуются 100 000 ускорителей.",
+  "final": "",
+  "actor": "nvidia",
+  "main_title": "Israel to reportedly install thousands of Nvidia processors in Azerbaijan for AI project",
+  "sources": [
+   "https://oc-media.org/israel-to-reportedly-install-thousands-of-nvidia-processors-in-azerbaijan-for-ai-project/",
+   "https://oc-media.org/georgia-increases-gas-and-water-tariffs/"
+  ],
+  "message_id": 572,
+  "slot": "2026-12-27 7 2 * * *"
  }
 ]
