@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-20T17:11:10.950084+03:00",
-  "time": "20.12 17:11",
-  "rubric": "europe",
-  "form": "неожиданная география",
-  "layout": "от развязки",
-  "optics": [
-   "пузырь веры",
-   "предел физики"
-  ],
-  "topic_key": "france-budget-2027-leconu",
-  "headline": "Франция приняла бюджет две тысячи двадцать седьмого года досрочно",
-  "fly": "Бюджетный пасьянс",
-  "subhead": "Рынки выдохнули перед выборами, но дефицит в пять процентов остался",
-  "final": "",
-  "actor": "france",
-  "main_title": "France passes 2027 budget, but specter of financial crisis remains",
-  "sources": [
-   "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "https://www.bloomberg.com/news/articles/2026-12-20/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-mxvvvfeu",
-   "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-  ],
-  "message_id": 503,
-  "slot": "2026-12-20 7 14 * * *"
- },
- {
   "time_iso": "2026-12-20T19:50:19.026006+03:00",
   "time": "20.12 19:50",
   "rubric": "culture",
@@ -1714,5 +1689,31 @@
   ],
   "message_id": 575,
   "slot": "2026-12-27 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-27T18:34:54.521647+03:00",
+  "time": "27.12 18:34",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Предел физики",
+   "Лестница власти"
+  ],
+  "topic_key": "newmarkets",
+  "headline": "Добыча меди в Чили упёрлась в тающий снег",
+  "fly": "После нас хоть потоп",
+  "final": "",
+  "main_title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
+  "sources": [
+   "https://ria.ru/20261227/durov-2141689415.html",
+   "https://www.mining.com/chile-orders-open-ended-halt-of-anglos-los-bronces-mine/",
+   "https://t.me/banksta/108515",
+   "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621",
+   "https://t.me/agentstvonews/18941",
+   "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/",
+   "https://www.mining.com/los-bronces-spill-from-power-failure-to-mine-shutdown/"
+  ],
+  "message_id": 576,
+  "slot": "2026-12-27 22 15 * * *"
  }
 ]
