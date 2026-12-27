@@ -1,76 +1,5 @@
 [
  {
-  "time_iso": "2026-12-20T10:41:15.872444+03:00",
-  "time": "20.12 10:41",
-  "rubric": "china",
-  "form": "странная мелочь",
-  "layout": "от развязки",
-  "optics": [
-   "слепое пятно",
-   "обменник"
-  ],
-  "topic_key": "kitay-import-udobreniy-nefti-rossiya-2026",
-  "headline": "Китай нарастил закупки российской нефти и удобрений",
-  "fly": "Почва под ногами",
-  "subhead": "Пекин увеличивает импорт сырья из России, пока поставки нефти из других стран снижаются.",
-  "final": "",
-  "actor": "general administration of customs china",
-  "main_title": "Китай за январь - ноябрь нарастил импорт удобрений из России почти на 30%",
-  "sources": [
-   "https://tass.ru/ekonomika/28436301",
-   "https://rg.ru/2026/12/20/kitaj-narastil-import-rossijskoj-nefti.html"
-  ],
-  "message_id": 500,
-  "slot": "2026-12-20 37 7 * * *"
- },
- {
-  "time_iso": "2026-12-20T12:55:18.073834+03:00",
-  "time": "20.12 12:55",
-  "rubric": "usa",
-  "form": "сухой тренд",
-  "layout": "от цифры",
-  "optics": [
-   "обменник",
-   "предел физики"
-  ],
-  "topic_key": "us-chip-tracking-rules-taiwan-suppliers-2026",
-  "headline": "Вашингтон планирует ввести правила проверки локации для передовых чипов",
-  "fly": "Координаты на чипе",
-  "subhead": "Министерство торговли США обещает представить новые требования в течение нескольких недель",
-  "final": "",
-  "actor": "taiwan semiconductor",
-  "main_title": "Taiwan chip suppliers hit by expanded US entity blacklist",
-  "sources": [
-   "https://www.intellinews.com/taiwan-chip-suppliers-hit-by-expanded-us-entity-blacklist/",
-   "https://asia.nikkei.com/business/tech/semiconductors/us-eyes-new-chip-tracking-rules-within-weeks-lutnick-says"
-  ],
-  "message_id": 501,
-  "slot": "2026-12-20 37 9 * * *"
- },
- {
-  "time_iso": "2026-12-20T16:01:16.785142+03:00",
-  "time": "20.12 16:01",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Лестница власти",
-   "Предел физики"
-  ],
-  "topic_key": "china",
-  "headline": "BYD уступил гонконгский контракт государственной корпорации CRRC",
-  "fly": "На запасных путях",
-  "final": "",
-  "main_title": "В Италии раскрыли, что отставка Залужного означает для Зеленского",
-  "sources": [
-   "https://ria.ru/20261220/otstavka-2139864129.html",
-   "https://asia.nikkei.com/business/transportation/byd-loses-out-on-hong-kong-next-gen-smart-mass-transit-project",
-   "https://www.rbc.ru/society/01/12/2026/6b0eae8f3644cd394710942e",
-   "https://eurasianet.org/central-asia-celebrates-uzbek-chess-champ"
-  ],
-  "message_id": 502,
-  "slot": "2026-12-20 22 12 * * *"
- },
- {
   "time_iso": "2026-12-20T17:11:10.950084+03:00",
   "time": "20.12 17:11",
   "rubric": "europe",
@@ -1762,5 +1691,28 @@
   ],
   "message_id": 574,
   "slot": "2026-12-27 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-27T17:12:08.584369+03:00",
+  "time": "27.12 17:12",
+  "rubric": "newmarkets",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "сдвиг горизонта",
+   "лестница власти"
+  ],
+  "topic_key": "india-3-trade-deals-us-eu-canada",
+  "headline": "Индия заключила торговые соглашения с ЕС, США и Канадой",
+  "fly": "Тройной удар",
+  "subhead": "Рынки на триллионы долларов открыты. Фермеры требуют текст",
+  "final": "",
+  "actor": "new delhi",
+  "main_title": "India scores 3 trade deals with US, EU and Canada, but what's in store now?",
+  "sources": [
+   "https://asia.nikkei.com/economy/trade/india-scores-3-trade-deals-with-us-eu-and-canada-but-what-s-in-store-now"
+  ],
+  "message_id": 575,
+  "slot": "2026-12-27 7 14 * * *"
  }
 ]
