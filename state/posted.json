@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-21T05:12:23.696863+03:00",
-  "time": "21.12 05:12",
-  "rubric": "china",
-  "form": "сухой тренд",
-  "layout": "от предмета",
-  "optics": [
-   "обратный эффект",
-   "метрика-оборотень"
-  ],
-  "topic_key": "tsenovoe-preimushchestvo-kitayskikh-tovarov-2026",
-  "headline": "Китайские товары стали дешевле российских на тридцать процентов",
-  "fly": "Чужая дефляция",
-  "subhead": "Совокупный товарооборот ЕАЭС с КНР на этом фоне готовится поставить рекорд в 350 миллиардов долларов.",
-  "final": "",
-  "actor": "vedomosti",
-  "main_title": "Ценовое преимущество китайских товаров на рынке России превысило 30% за два года",
-  "sources": [
-   "https://www.vedomosti.ru/economics/articles/2026/12/21/1422431-tsenovoe-preimuschestvo-kitaiskih-tovarov"
-  ],
-  "message_id": 509,
-  "slot": "2026-12-21 7 2 * * *"
- },
- {
   "time_iso": "2026-12-21T08:43:31.395760+03:00",
   "time": "21.12 08:43",
   "rubric": "postsoviet",
@@ -1714,5 +1691,30 @@
   ],
   "message_id": 581,
   "slot": "2026-12-28 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-28T08:42:03.401391+03:00",
+  "time": "28.12 08:42",
+  "rubric": "sanctions",
+  "form": "вопрос",
+  "layout": "от развязки",
+  "optics": [
+   "предел физики",
+   "лестница власти"
+  ],
+  "topic_key": "tankery-kabel-farery-diversii",
+  "headline": "Танкеры теневого флота зависли над подводным кабелем",
+  "fly": "Тихий час",
+  "subhead": "Суда под санкциями изучают атлантическую инфраструктуру на фоне дискуссий о ночных диверсиях",
+  "final": "",
+  "actor": "sovremennik",
+  "main_title": "Два танкера «теневого флота» заметили в районе подводного кабеля у Фарерских островов. Они «зависли» над ним со вчерашнего дня",
+  "sources": [
+   "https://theins.ru/news/301124",
+   "https://meduza.io/feature/2026/12/27/wsj-tret-svyazyvaemyh-s-rossiey-vzryvov-i-podzhogov-v-evrope-sluchilas-s-3-chasov-nochi-do-4-30-utra",
+   "https://www.dw.com/ru/wsj-подозрительные-взрывы-в-европе-происходят-под-утро/a-80302561?maca=rus-rss-ru-all-1126-rdf"
+  ],
+  "message_id": 582,
+  "slot": "2026-12-28 37 5 * * *"
  }
 ]
