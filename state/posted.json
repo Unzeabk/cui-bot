@@ -1,27 +1,5 @@
 [
  {
-  "time_iso": "2026-12-21T10:56:18.265839+03:00",
-  "time": "21.12 10:56",
-  "rubric": "indicators",
-  "form": "показатели",
-  "optics": [],
-  "topic_key": "pokazateli-2026-51",
-  "headline": "Цифра недели — Золото, грамм",
-  "fly": "",
-  "final": "",
-  "main_title": "",
-  "sources": [
-   "https://frankmedia.ru/322489",
-   "https://rg.ru/2026/12/21/novak-zaiavil-ob-ozhidaemom-vvode-35-gvt-elektrogeneracii-v-2026-godu.html",
-   "https://t.me/markettwits/397896",
-   "https://www.cbr.ru/currency_base/daily/",
-   "https://www.cbr.ru/hd_base/KeyRate/",
-   "https://www.cbr.ru/hd_base/metall/metall_base_new/"
-  ],
-  "message_id": 512,
-  "slot": "2026-12-21 52 7 * * 1"
- },
- {
   "time_iso": "2026-12-21T12:40:22.306229+03:00",
   "time": "21.12 12:40",
   "rubric": "sanctions",
@@ -1712,5 +1690,28 @@
   ],
   "message_id": 584,
   "slot": "2026-12-28 52 7 * * 1"
+ },
+ {
+  "time_iso": "2026-12-28T12:46:24.191626+03:00",
+  "time": "28.12 12:46",
+  "rubric": "postsoviet",
+  "form": "странная мелочь",
+  "layout": "от развязки",
+  "optics": [
+   "метрика-оборотень",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "kazakhstan-ipn-vychet-2027",
+  "headline": "Казахстанцам урежут налог с зарплаты на тысячу",
+  "fly": "Тысяча на руках",
+  "subhead": "Бюджет отдает символическую сумму, пока социальные взносы забирают свое.",
+  "final": "",
+  "actor": "astana",
+  "main_title": "Казахстанцы будут платить немного меньше налога с зарплаты в 2027 году",
+  "sources": [
+   "https://kz.kursiv.media/2026-12-28/svan-kazahstancy-stanut-platit-nemnogo-menshe-podohodnogo-naloga-s-zarplaty-v-2027-godu/?utm_source=rss&utm_medium=rss&utm_campaign=svan-kazahstancy-stanut-platit-nemnogo-menshe-podohodnogo-naloga-s-zarplaty-v-2027-godu"
+  ],
+  "message_id": 585,
+  "slot": "2026-12-28 37 9 * * *"
  }
 ]
