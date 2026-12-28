@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-12-22T00:42:06.949603+03:00",
-  "time": "22.12 00:42",
-  "rubric": "economy",
-  "form": "конец явления",
-  "layout": "от предмета",
-  "optics": [
-   "предел физики",
-   "обменник"
-  ],
-  "topic_key": "russia-oil-output-low-2026",
-  "headline": "Россия добывает меньше всего нефти с 2003 года",
-  "fly": "Нефть на мелководье",
-  "subhead": "Переработка упала до минимума, а порты не справляются с излишками сырья.",
-  "final": "",
-  "actor": "bloomberg",
-  "main_title": "Россия добывает меньше всего нефти с 2003 года: из-за ударов по НПЗ ее негде перерабатывать и трудно продать — Bloomberg",
-  "sources": [
-   "https://t.me/thebell_io/40324",
-   "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
-   "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
-   "https://www.themoscowtimes.com/2026/12/21/russia-to-ferry-passengers-to-crimea-by-boat-after-ukrainian-strikes-a812584"
-  ],
-  "message_id": 515,
-  "slot": "2026-12-22 37 21 * * *"
- },
- {
   "time_iso": "2026-12-22T02:40:49.586612+03:00",
   "time": "22.12 02:40",
   "rubric": "regions",
@@ -1783,5 +1757,29 @@
   ],
   "message_id": 590,
   "slot": "2026-12-28 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-12-29T02:43:23.320855+03:00",
+  "time": "29.12 02:43",
+  "rubric": "labour",
+  "form": "конец явления",
+  "layout": "от развязки",
+  "optics": [
+   "предел физики",
+   "метрика-оборотень"
+  ],
+  "topic_key": "zamedlenie-rosta-zarplat-2027",
+  "headline": "Гонка зарплат в российской экономике окончательно подошла к концу",
+  "fly": "По одежке протягивай ножки",
+  "subhead": "Почти половина граждан планирует урезать расходы в следующем году",
+  "final": "",
+  "actor": "sberbank",
+  "main_title": "Сбербанк спрогнозировал россиянам худший с 2022 года рост реальных зарплат",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/28/sberbank-sprognoziroval-rossiyanam-hudshiy-s-2022-goda-rost-realnyh-zarplat-a815127",
+   "https://www.vedomosti.ru/economics/articles/2026/12/28/1424346-konsensus-prognoz-vedomostei-inflyatsiya-zamedlitsya"
+  ],
+  "message_id": 591,
+  "slot": "2026-12-29 37 23 * * *"
  }
 ]
