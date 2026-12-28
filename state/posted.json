@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-21T08:43:31.395760+03:00",
-  "time": "21.12 08:43",
-  "rubric": "postsoviet",
-  "form": "конец явления",
-  "layout": "от цифры",
-  "optics": [
-   "лестница власти",
-   "обменник"
-  ],
-  "topic_key": "saneg-license-revoked-turon-energy",
-  "headline": "Крупнейшая частная нефтяная компания Узбекистана уступает место государству",
-  "fly": "Король умер, да здравствует фонд",
-  "subhead": "Сотрудников уволили до того, как лицензии перешли к структуре Фонда реконструкции и развития.",
-  "final": "",
-  "actor": "saneg",
-  "main_title": "Лицензия Saneg аннулирована, сообщается о передаче её активов государственной компании",
-  "sources": [
-   "https://kun.uz/ru/news/2026/12/19/litsenziya-saneg-annulirovana-soobshchaetsya-o-peredache-eyo-aktivov-gosudarstvennoy-kompanii-65610"
-  ],
-  "message_id": 510,
-  "slot": "2026-12-21 37 5 * * *"
- },
- {
   "time_iso": "2026-12-21T10:43:19.582726+03:00",
   "time": "21.12 10:43",
   "rubric": "business",
@@ -1716,5 +1693,29 @@
   ],
   "message_id": 582,
   "slot": "2026-12-28 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-28T10:41:46.372596+03:00",
+  "time": "28.12 10:41",
+  "rubric": "europe",
+  "form": "сухой тренд",
+  "layout": "от цифры",
+  "optics": [
+   "лестница власти",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "slovak-pm-fico-moscow-december-2026",
+  "headline": "Словацкий премьер полетел в Москву на фоне потери большинства",
+  "fly": "Особый маршрут",
+  "subhead": "Правительственный Airbus сделал круг над Балтикой ради встреч в понедельник",
+  "final": "",
+  "actor": "robert fico",
+  "main_title": "Slovak PM Fico Heads to Moscow for Talks With Putin, Opposition Leader Says",
+  "sources": [
+   "https://www.themoscowtimes.com/2026/12/27/slovak-pm-fico-heads-to-moscow-for-talks-with-putin-opposition-leader-says-a812623",
+   "https://novayagazeta.eu/articles/2026/12/27/v-moskvu-priletel-pravitelstvennyi-spetsbort-iz-slovakii-v-nem-mozhet-nakhoditsia-robert-fitso-news"
+  ],
+  "message_id": 583,
+  "slot": "2026-12-28 37 7 * * *"
  }
 ]
