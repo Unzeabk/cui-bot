@@ -1706,5 +1706,29 @@
   ],
   "message_id": 586,
   "slot": "2026-12-28 52 10 * * *"
+ },
+ {
+  "time_iso": "2026-12-28T17:10:37.531789+03:00",
+  "time": "28.12 17:10",
+  "rubric": "budget",
+  "form": "вопрос",
+  "layout": "от предмета",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "aviabilet-sbor-samolety",
+  "headline": "Как пассажиры местных авиалиний оплатят запуск отечественных самолетов?",
+  "fly": "Билет в один конец",
+  "subhead": "Новый сбор привяжут к каждому проданному билету",
+  "final": "",
+  "actor": "minpromtorg",
+  "main_title": "Россиян обложат новым сбором, чтобы оплатить строительство отечественных самолетов",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/28/rossiyan-oblozhat-novym-sborom-chtoby-oplatit-stroitelstvo-otechestvennyh-a815112",
+   "https://www.vedomosti.ru/business/galleries/2026/12/27/1424147-samie-populyarnie-strani"
+  ],
+  "message_id": 587,
+  "slot": "2026-12-28 7 14 * * *"
  }
 ]
