@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-21T17:24:26.221741+03:00",
-  "time": "21.12 17:24",
-  "rubric": "regulation",
-  "form": "сухой тренд",
-  "layout": "от развязки",
-  "optics": [
-   "обменник",
-   "предел физики"
-  ],
-  "topic_key": "rossiyskoe-vino-kvoioty-2027",
-  "headline": "Рестораны и магазины обяжут выделить полки для российского вина",
-  "fly": "В винном листе",
-  "subhead": "Правительство получило право поднимать долю отечественного напитка до семидесяти процентов",
-  "final": "",
-  "actor": "pravitelstvo",
-  "main_title": "Рестораны и магазины могут обязать держать не менее 20% российских вин с 1 марта, квоту могут поднять до 70%",
-  "sources": [
-   "https://www.interfax.ru/business/1137991"
-  ],
-  "message_id": 514,
-  "slot": "2026-12-21 7 14 * * *"
- },
- {
   "time_iso": "2026-12-22T00:42:06.949603+03:00",
   "time": "22.12 00:42",
   "rubric": "economy",
@@ -1730,5 +1707,33 @@
   ],
   "message_id": 587,
   "slot": "2026-12-28 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-28T18:45:09.434995+03:00",
+  "time": "28.12 18:45",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Спектакль",
+   "Обменник"
+  ],
+  "topic_key": "usa",
+  "headline": "Белый дом вернул Доктрину Монро в порт Гаваны",
+  "fly": "Старик и порт",
+  "final": "",
+  "main_title": "US attacks Havana naval base in escalation of pressure campaign",
+  "sources": [
+   "https://news.am/ru/news/1084057",
+   "https://news.am/ru/news/1084054",
+   "https://meduza.io/news/2026/12/28/kuba-razorvala-diplomaticheskie-otnosheniya-s-ssha",
+   "https://ria.ru/20261228/tramp-2141983204.html",
+   "https://www.bbc.com/russian/articles/ck4gg3vjdlx4o?at_medium=RSS&at_campaign=rss",
+   "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
+   "https://t.me/markettwits/398639",
+   "https://www.themoscowtimes.com/2026/12/28/russia-denounces-us-strike-on-cuba-as-unprovoked-act-of-aggression-a812626",
+   "https://en.mercopress.com/2026/12/28/us-strikes-havana-port-trump-says-cuban-drone-programme-destroyed?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+  ],
+  "message_id": 588,
+  "slot": "2026-12-28 22 15 * * *"
  }
 ]
