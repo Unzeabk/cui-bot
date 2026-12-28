@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-12-21T10:43:19.582726+03:00",
-  "time": "21.12 10:43",
-  "rubric": "business",
-  "form": "сухой тренд",
-  "layout": "от развязки",
-  "optics": [
-   "обменник",
-   "предел физики"
-  ],
-  "topic_key": "t-tehnologii-konsolidirovali-tochku",
-  "headline": "Как Т-Технологии собрали сто процентов Точки за чужие деньги",
-  "fly": "В одних руках",
-  "subhead": "Сделка на восемьдесят четыре миллиарда обошлась без живых денег группы",
-  "final": "Экосистема приросла клиентами без затрат для основного капитала.",
-  "actor": "t-tehnologii",
-  "main_title": "«Т-Технологии» консолидировали 100% «Точки»",
-  "sources": [
-   "https://www.kommersant.ru/doc/9204348",
-   "https://www.vedomosti.ru/finance/news/2026/12/21/1422480-konsolidatsiyu-tochki",
-   "https://ru.themoscowtimes.com/2026/12/21/gruppa-t-tehnologii-zavershila-konsolidaciyu-100-banka-tochka-a814709",
-   "https://www.interfax.ru/business/1137899"
-  ],
-  "message_id": 511,
-  "slot": "2026-12-21 37 7 * * *"
- },
- {
   "time_iso": "2026-12-21T10:56:18.265839+03:00",
   "time": "21.12 10:56",
   "rubric": "indicators",
@@ -1717,5 +1691,26 @@
   ],
   "message_id": 583,
   "slot": "2026-12-28 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-28T10:54:24.475814+03:00",
+  "time": "28.12 10:54",
+  "rubric": "indicators",
+  "form": "показатели",
+  "optics": [],
+  "topic_key": "pokazateli-2026-52",
+  "headline": "Цифра недели — Инфляция, год",
+  "fly": "",
+  "final": "",
+  "main_title": "",
+  "sources": [
+   "https://t.me/AK47pfl/21994",
+   "https://www.cbr.ru/currency_base/daily/",
+   "https://www.cbr.ru/hd_base/KeyRate/",
+   "https://www.cbr.ru/hd_base/metall/metall_base_new/",
+   "https://www.vedomosti.ru/economics/news/2026/12/28/1424406-inflyatsiya-ozhidaetsya"
+  ],
+  "message_id": 584,
+  "slot": "2026-12-28 52 7 * * 1"
  }
 ]
