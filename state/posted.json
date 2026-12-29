@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-22T17:14:03.335755+03:00",
-  "time": "22.12 17:14",
-  "rubric": "defense",
-  "form": "странная мелочь",
-  "layout": "от предмета",
-  "optics": [
-   "жертвенная бухгалтерия",
-   "метрика-оборотень"
-  ],
-  "topic_key": "grazhdanskie-bolnitsy-minoborony-zakonoproekt-2026",
-  "headline": "Госдума разрешила Минобороны использовать гражданские больницы для лечения раненых",
-  "fly": "На койко-месте",
-  "subhead": "Военные стандарты помощи станут приоритетными в гражданских медучреждениях при мобилизации и конфликтах.",
-  "final": "",
-  "actor": "gosduma",
-  "main_title": "Госдума разрешила массово передавать гражданские больницы под лечение раненых с фронта",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/22/gosduma-razreshila-massovo-peredavat-grazhdanskie-bolnicy-pod-lechenie-ranenyh-s-a814823",
-   "https://www.kommersant.ru/doc/9206054"
-  ],
-  "message_id": 521,
-  "slot": "2026-12-22 7 14 * * *"
- },
- {
   "time_iso": "2026-12-22T19:42:35.814326+03:00",
   "time": "22.12 19:42",
   "rubric": "postsoviet",
@@ -1807,5 +1783,29 @@
   ],
   "message_id": 597,
   "slot": "2026-12-29 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-29T19:44:44.081291+03:00",
+  "time": "29.12 19:44",
+  "rubric": "sanctions",
+  "form": "сухой тренд",
+  "layout": "от предмета",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "urals-skidki-40-dollars-december-2026",
+  "headline": "Почему дисконт на российскую нефть превысил сорок долларов",
+  "fly": "За морем телушка — полушка",
+  "subhead": "Индия нашла более дешевое топливо на Ближнем Востоке",
+  "final": "",
+  "actor": "urals",
+  "main_title": "Скидки на российскую нефть Urals впервые с весны 2022-го превысили $40 за баррель",
+  "sources": [
+   "https://theins.ru/news/301200",
+   "https://meduza.io/news/2026/12/29/rossiyskuyu-neft-urals-prodayut-s-maksimalnoy-s-2022-goda-skidkoy"
+  ],
+  "message_id": 598,
+  "slot": "2026-12-29 37 16 * * *"
  }
 ]
