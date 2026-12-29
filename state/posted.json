@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-22T08:43:27.844636+03:00",
-  "time": "22.12 08:43",
-  "rubric": "property",
-  "form": "сухой тренд",
-  "layout": "от развязки",
-  "optics": [
-   "лестница власти",
-   "предел физики"
-  ],
-  "topic_key": "samolet-sanatsiya-moratoriy-dolgov",
-  "headline": "Санация «Самолета» начнется с заморозки выплат кредиторам",
-  "fly": "Законные основания",
-  "subhead": "Власти обсуждают мораторий на долги крупнейшего застройщика сроком до семи лет",
-  "final": "",
-  "actor": "samolet",
-  "main_title": "Замороженный процент // Выплаты по бондам и кредитам «Самолета» могут быть отложены",
-  "sources": [
-   "https://www.kommersant.ru/doc/9205070",
-   "https://www.rbc.ru/quote/22/12/2026/6b29fa6041088aca12fc0e34",
-   "https://frankmedia.ru/322814"
-  ],
-  "message_id": 518,
-  "slot": "2026-12-22 37 5 * * *"
- },
- {
   "time_iso": "2026-12-22T10:42:11.555353+03:00",
   "time": "22.12 10:42",
   "rubric": "postsoviet",
@@ -1780,5 +1755,30 @@
   ],
   "message_id": 593,
   "slot": "2026-12-29 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-29T10:40:14.993334+03:00",
+  "time": "29.12 10:40",
+  "rubric": "settlements",
+  "form": "невозможный факт",
+  "layout": "от предмета",
+  "optics": [
+   "теневой двойник",
+   "лестница власти"
+  ],
+  "topic_key": "t-tehnologii-pokupka-selectel",
+  "headline": "Банковская группа скупает дата-центры без привлечения банков",
+  "fly": "Холодный расчет",
+  "subhead": "Сделка стоимостью десятки миллиардов рублей обошлась без отвлечения капитала банковских структур.",
+  "final": "",
+  "actor": "t-tekhnologii",
+  "main_title": "«Т-технологии» купили 58% компании «Селект»",
+  "sources": [
+   "https://frankmedia.ru/324522",
+   "https://www.vedomosti.ru/investments/news/2026/12/29/1424732-kupili-selectel",
+   "https://ru.themoscowtimes.com/2026/12/29/t-tehnologii-kupila-58-it-kompanii-selectel-za-46-4-mlrd-r-a815154"
+  ],
+  "message_id": 594,
+  "slot": "2026-12-29 37 7 * * *"
  }
 ]
