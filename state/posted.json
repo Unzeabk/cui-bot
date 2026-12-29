@@ -1781,5 +1781,31 @@
   ],
   "message_id": 596,
   "slot": "2026-12-29 22 12 * * *"
+ },
+ {
+  "time_iso": "2026-12-29T17:12:38.876142+03:00",
+  "time": "29.12 17:12",
+  "rubric": "abroad",
+  "form": "странная мелочь",
+  "layout": "от развязки",
+  "optics": [
+   "жертвенная бухгалтерия",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "nalog-nedvizhimost-neresidenty-2027",
+  "headline": "Пять лет владения квартирой больше не спасут от налога",
+  "fly": "Ключи на стол",
+  "subhead": "Минфин предложил пересмотреть правила НДФЛ при продаже жилья налоговыми нерезидентами.",
+  "final": "",
+  "actor": "minfin",
+  "main_title": "Минфин собирается изменить порядок налогообложения сделок с недвижимостью для уехавших россиян",
+  "sources": [
+   "https://novayagazeta.eu/articles/2026/12/29/minfin-sobiraetsia-izmenit-poriadok-nalogooblozheniia-sdelok-s-nedvizhimostiu-dlia-uekhavshikh-rossiian-news",
+   "https://ria.ru/20261229/siluanov-2142259834.html",
+   "https://tass.ru/ekonomika/28464693",
+   "https://www.rbc.ru/quote/07/12/2026/6b16784fbf6c0bddfdce71b7"
+  ],
+  "message_id": 597,
+  "slot": "2026-12-29 7 14 * * *"
  }
 ]
