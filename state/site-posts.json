@@ -1,5 +1,194 @@
 [
  {
+  "kind": "analysis",
+  "time_iso": "2026-12-29T15:43:58.634403+03:00",
+  "rubric": "",
+  "fly": "Входной билет",
+  "headline": "ВТБ отдал почти четыреста миллиардов за миноритарную долю маркетплейса",
+  "subhead": "Банк потратил все деньги от допэмиссии на условные пять процентов финтеха. Чтобы оправдать эту сумму, актив пришлось бы оценить в семь триллионов рублей.",
+  "paragraphs": [
+   "Первый зампред правления ВТБ Дмитрий Пьянов в конце декабря объявил о завершении сделки, аналогов которой российский финансовый рынок еще не видел. Государственный банк направил практически всю чистую выручку от недавнего закрытого размещения акций на приобретение миноритарной доли в финтех-активах объединенной компании Wildberries и Russ. Ключевым звеном покупки стал Вайлдберриз банк, процедура перерегистрации прав на активы которого завершилась перед новогодними праздниками. В ходе внебиржевого размещения банк собрал рекордные [374,9 млрд рублей](https://www.interfax.ru/business/1139599). Бумаги продавали по цене 87 рублей за штуку, что оказалось сразу на 65% выше действующих биржевых котировок.",
+   "Ради этой транзакции государство пошло на редкий шаг и согласилось существенно сократить контроль над системным институтом. Доля государства в уставном капитале банка упала с [74,4% до 55,8%](https://frankmedia.ru/324378), а почти четверть обновленного капитала перешла пулу из десяти неназванных инвесторов. При этом гигантские привлеченные средства не задержались на балансе для покрытия процентных рисков или выполнения нормативов регулятора. Они целиком утекли частной торговой платформе в обмен на скромное владение банковским бизнесом маркетплейса, параметры которого стороны до сих пор отказываются раскрывать.",
+   "Этот маневр открывает серию вопросов об истинной архитектуре альянса, на которые предстоит ответить настоящему разбору. Прежде всего, по какой математической логике закрытый финтех маркетплейса оценивается в астрономические суммы, выводящие общую стоимость бизнеса далеко за пределы разумного рынка. Следом возникает вопрос о природе новых скрытых акционеров банка, предоставивших сотни миллиардов рублей под столь неочевидный актив. Наконец, остается выяснить, почему государственному гиганту с тридцатипятимиллионной армией вкладчиков пришлось платить запредельную цену за чужую расчетную инфраструктуру.",
+   "Первоначальная версия сделки опиралась на понятную рынку конструкцию: покупку пяти процентов акций расчетного банка маркетплейса. Финансовый сектор ожидал именно такой конфигурации, при которой государственный кредитор входит миноритарием в Вайлдберриз банк ради прямого доступа к платежной инфраструктуре крупнейшей платформы страны. Но при расходах в 375 млрд рублей за скромный пятипроцентный пакет привычная модель оценки корпоративного капитала мгновенно превратилась в абсурд.",
+   "Базовая математика требует умножить уплаченную сумму на двадцать, чтобы определить полную стоимость оцениваемого бизнеса. При таком подходе финтех-подразделение объединенной компании РВБ начинает стоить более 7 трлн рублей. Эта расчетная величина оставляет позади капитализацию крупнейших публичных корпораций России и спорит с оценкой сырьевых гигантов. Любая отраслевая метрика, привязанная к размеру собственного капитала банка, кредитному портфелю или объему комиссионных доходов, перед этой цифрой полностью теряет смысл.",
+   "Невозможность объяснить транзакцию через язык финансовой отчетности открыто признал сам топ-менеджмент покупателя. Дмитрий Пьянов прямо заявил, что активов реальной стоимостью свыше 7 трлн рублей на российском рынке попросту нет. Приобретенная юридическая доля в финтех-активах, по словам первого зампреда правления ВТБ, кратно разошлась с той пропорцией будущих экономических преимуществ, которую банк рассчитывает извлечь из партнерства.",
+   "Государственный гигант заплатил сотни миллиардов рублей за право собирать доход с чужой цифровой витрины, оставив в стороне привычную оценку баланса и материального имущества. Руководству публичного банка пришлось изобретать аргументацию, в которой миноритарный пакет служит лишь формальной оболочкой для нераскрываемых договоренностей о разделе будущей прибыли. Рыночная цена участия уступила место плановому платежу за вход в чужую экосистему.",
+   "Механизм финансирования этой масштабной сделки опирался на закрытую допэмиссию акций, которая ощутимо размыла долю государства в уставном капитале ВТБ. Госконтроль над системным институтом сократился с [74,4% до 55,8%](https://frankmedia.ru/324378), а сформированный пакет в 24,9% распределили среди не более чем десяти неназванных инвесторов. Представители банка отдельно опровергли ранее появлявшиеся в прессе версии о том, что покупателями акций выступали два закрытых паевых инвестиционных фонда. Новые акционеры заплатили за бумаги по 87 рублей за штуку — сразу на 65% выше рыночной цены, обеспечив банку рекордный приток капитала.",
+   "Движение капитала строилось по прямому маршруту, не задерживая собранную ликвидность на внутреннем балансе кредитной организации для покрытия рисков или выдачи коммерческих займов. Практически все привлеченные в результате размещения [374,9 млрд рублей](https://www.interfax.ru/business/1139599) госбанк направленно переправил на счета группы РВБ. Формальным обоснованием для такой крупной транзакции стала предварительная сборка всех финтех-активов маркетплейса под крылом Вайлдберриз банка, выкуп миноритарной доли в котором и позволил провести этот платеж. Перерегистрацию прав на активы стороны завершили в конце декабря, зафиксировав полную передачу собранных средств продавцам.",
+   "Сделка структурировалась таким образом, что приобретение миноритарного пакета в капитале расчетного банка платформы делало кредитора совладельцем остальных ее цифровых платежных сервисов. При этом стороны отказались публично [раскрывать список имущества](https://frankmedia.ru/324378), оборотные параметры и конкретные технологические решения, выкупленные в рамках этого масштабного партнерства. Объединенная торговая платформа забрала почти четыреста миллиардов рублей живого капитала, а государственный гигант довольствовался миноритарной юридической долей без детализации структуры приобретаемых активов.",
+   "Официальное обоснование сделки со стороны ВТБ строится на математике захвата розничного рынка. К концу 2026 года активная клиентская база госбанка насчитывала 35 млн человек. При сохранении прежней динамики и без масштабных альянсов кредитор рассчитывал на умеренный приток — до 45 млн клиентов к 2029 году, прибавляя чуть более 3 млн активных пользователей в год. Партнерство с торговой платформой РВБ топ-менеджмент позиционирует как трехкратный ускоритель розничной франшизы, который должен увеличить аудиторию до 65 млн человек и гарантировать банку второе место в стране с отрывом от конкурентов.",
+   "Однако сухой пересчет затрат превращает эту стратегическую цель в крайне дорогую покупку. Если сопоставить уплаченные 375 млрд рублей с обещанием расширить аудиторию до 65 млн человек, то цена ускорения превышает 12 тыс. рублей за каждого из 30 млн гипотетических клиентов маркетплейса. Для массового банковского сектора плата свыше двенадцати тысяч рублей за профиль покупателя, чья активность на платформе может ограничиться эпизодическими заказами, остается беспрецедентно высокой стоимостью привлечения.",
+   "Эта арифметика фиксирует сдвиг в распределении сил между традиционными банками и цифровыми платформами. Чтобы удержать темпы роста розничного бизнеса, системный кредитор вынужден покупать доступ к чужой цифровой кассе по цене монопольной сверхпремии. Вместо развития собственной розничной сети второй банк страны становится плательщиком за место на частной торговой полке, попадая в прямую зависимость от чужого покупательского трафика.",
+   "Строгие экономические параметры и детализированную математику этого масштабного союза госбанк предпочитает удерживать вне публичного поля. Точный размер выкупленной миноритарной доли в капитале Вайлдберриз банка, как и конкретная формула распределения доходов от совместной платежной инфраструктуры, до сих пор не раскрываются. Первый зампред правления ВТБ Дмитрий Пьянов лишь заверил, что вклад партнерства в финансовые результаты и розничную франшизу кредитора рынок увидит только в начале 2027 года в рамках презентации новой стратегии развития. До этого момента инвесторам предлагается принимать структуру расчетов на веру.",
+   "Подобная закрытость оставляет участников рынка перед нетипичной конструкцией, где астрономическая сумма сделки опирается исключительно на обещания будущих синергетических эффектов. Приобретая невидимую долю в экономическом бенефите вместо понятного корпоративного пакета акций, банк принимает на себя непрямые риски частной торговой платформы. Рынку предложено согласиться с тем, что юридические миноритарные проценты способны принести гипотетическую отдачу, эквивалентную владению активом стоимостью более 7 трлн рублей. Однако реальный правовой механизм защиты трехсот семидесяти пяти миллиардов рублей инвестиций остается полностью невидимым.",
+   "Декабрьский маневр ВТБ окончательно зафиксировал прецедент, в котором системные институты вынуждены платить колоссальные суммы за доступ к чужому покупательскому трафику. Государственная кредитная организация потратила [почти все средства от допэмиссии](https://www.interfax.ru/business/1139599) — собранные 374,9 млрд рублей — на приобретение неосязаемого права обслуживать чужие виртуальные заказы. Отказ от прямого контроля над капиталом ради покупки невидимого актива наглядно демонстрирует новый баланс сил: в борьбе за розничного клиента традиционная банковская система оказалась заложником цифровых маркетплейсов."
+  ],
+  "final": "",
+  "topic_key": "finance",
+  "message_id": 596,
+  "cover": "cover-analysis-20261229-1539.jpg",
+  "telegraph": "https://cuibono.press/p/2026-12-29-finance",
+  "place": {
+   "name": "Москва",
+   "lat": 55.75,
+   "lon": 37.61,
+   "scale": "country"
+  },
+  "seo_title": "ВТБ купил долю в финтехе Wildberries за 374,9 млрд рублей в 2024 году",
+  "seo_description": "ВТБ направил 374,9 млрд рублей от допэмиссии на покупку миноритарной доли в финтех-активах Wildberries и Russ. Сделка снизила долю государства до 55,8%.",
+  "entities": [
+   {
+    "name": "ВТБ",
+    "type": "org"
+   },
+   {
+    "name": "Wildberries",
+    "type": "org"
+   },
+   {
+    "name": "Russ",
+    "type": "org"
+   },
+   {
+    "name": "Дмитрий Пьянов",
+    "type": "person"
+   },
+   {
+    "name": "Вайлдберриз банк",
+    "type": "org"
+   }
+  ],
+  "visuals": {
+   "blocks": [
+    {
+     "title": "Движение капитала от допэмиссии к платформе",
+     "steps": [
+      {
+       "name": "Инвесторы",
+       "amount": "",
+       "label": ""
+      },
+      {
+       "name": "ВТБ",
+       "amount": "374,9 млрд ₽",
+       "label": "привлечено от размещения"
+      },
+      {
+       "name": "Группа РВБ",
+       "amount": "",
+       "label": ""
+      }
+     ],
+     "type": "flow",
+     "para": 8,
+     "source": "ВТБ"
+    },
+    {
+     "title": "Прогноз клиентской базы банка до партнерства и с ним",
+     "unit": "млн человек",
+     "points": [
+      [
+       "2026",
+       35.0
+      ],
+      [
+       "2029 (базовый)",
+       45.0
+      ],
+      [
+       "2029 (с РВБ)",
+       65.0
+      ]
+     ],
+     "highlight": 2,
+     "kind": "line",
+     "type": "chart",
+     "para": 10,
+     "source": "ВТБ"
+    }
+   ],
+   "v": 11,
+   "r": 6
+  },
+  "en": {
+   "title": "VTB pays almost 400bn roubles for a minority stake in a marketplace",
+   "subtitle": "The bank spent all proceeds from its share issue on a nominal 5% of a fintech asset. Justifying that figure would require valuing the firm at 7trn roubles.",
+   "description": "VTB spent 375bn roubles from a share issue on a minority fintech stake in Wildberries-Russ, implying a valuation of 7trn roubles.",
+   "paragraphs": [
+    "At the end of December, Dmitry Pyanov, first deputy chairman of VTB’s management board, announced the completion of an unprecedented deal on the Russian financial market. The state-owned bank deployed virtually all net proceeds from its recent closed share placement to acquire a minority stake in the fintech assets of the combined Wildberries and Russ company. The core element of the purchase was Wildberries Bank, the re-registration of asset rights for which was completed before the New Year holidays. In the over-the-counter placement, VTB raised a record [374.9bn roubles](https://www.interfax.ru/business/1139599). Shares were sold at 87 roubles apiece, 65% above prevailing exchange quotes.",
+    "To enable the transaction, the state took the rare step of significantly reducing its control over a systemically important institution. The state’s stake in VTB's charter capital fell from [74.4% to 55.8%](https://frankmedia.ru/324378), with nearly a quarter of the expanded capital going to a pool of ten unnamed investors. Yet the vast funds raised did not remain on the balance sheet to cover interest-rate risks or meet regulatory requirements. Instead, they flowed entirely to a private e-commerce platform in exchange for a modest equity holding in the marketplace's banking business, the details of which both sides still refuse to disclose.",
+    "This move raises several questions about the alliance’s true structure. First, by what mathematical logic is the marketplace's unlisted fintech asset valued at astronomical sums that push the overall worth of the business far beyond market sanity? Second, what is the nature of the bank's undisclosed new shareholders, who provided hundreds of billions of roubles for such an opaque asset? Finally, why did a state-owned giant with 35m depositors have to pay an exorbitant price for someone else's settlement infrastructure?",
+    "The initial version of the deal relied on a structure the market understood: the acquisition of a 5% stake in the marketplace’s settlement bank. The financial sector expected precisely this arrangement, in which the state lender would take a minority position in Wildberries Bank to gain direct access to the payment infrastructure of Russia's largest platform. But spending 375bn roubles on a modest 5% holding rendered conventional equity valuation models absurd.",
+    "Simple mathematics requires multiplying the price paid by twenty to derive the total implied valuation of the business. Under this approach, the fintech division of the combined RVB company is valued at over 7trn roubles. This calculated figure surpasses the market capitalisation of Russia's largest public corporations and rivals the valuation of its natural-resource giants. Any conventional industry metric tied to equity size, loan portfolio or fee income becomes meaningless against such a figure.",
+    "The buyer's senior management openly admitted that the transaction could not be explained through financial statements. Mr Pyanov stated plainly that assets with a real value exceeding 7trn roubles simply do not exist in the Russian market. According to VTB's first deputy chairman, the legal stake acquired in the fintech business diverged sharply from the proportion of future economic benefits the bank expects to derive from the partnership.",
+    "The state giant paid hundreds of billions of roubles for the right to capture revenue from someone else's digital storefront, setting aside conventional assessments of balance sheets and tangible assets. The public bank's management had to devise an argument in which a minority holding serves merely as a legal wrapper for undisclosed revenue-sharing agreements. Market pricing gave way to a fixed entry fee into another firm's ecosystem.",
+    "The financing mechanism for this large-scale deal relied on a closed share issuance that significantly diluted the state’s holding in VTB's charter capital. State control over the systemically important institution fell from [74.4% to 55.8%](https://frankmedia.ru/324378), while a newly created 24.9% block of shares was distributed among no more than ten unnamed investors. Bank representatives explicitly denied earlier media reports that two closed-end mutual funds were the buyers. The new shareholders paid 87 roubles per share—65% above the market price—providing the bank with a record capital inflow.",
+    "The capital moved along a direct route, without retaining the liquidity raised on the lender's balance sheet to absorb risks or issue commercial loans. Virtually all of the [374.9bn roubles](https://www.interfax.ru/business/1139599) raised in the placement was funnelled directly by the state bank to the accounts of the RVB group. The formal rationale for such a large transaction was the preliminary consolidation of all the marketplace's fintech assets under Wildberries Bank, the acquisition of a minority stake in which enabled the payment. The parties completed the transfer of asset rights in late December, completing the full transfer of funds to the sellers.",
+    "The deal was structured so that acquiring a minority stake in the platform's settlement bank made the lender a co-owner of its other digital payment services. Yet both parties declined to publicly [disclose the list of assets](https://frankmedia.ru/324378), turnover metrics or specific technological solutions acquired under the partnership. The combined e-commerce platform took nearly 400bn roubles in cash, while the state-owned giant contented itself with a minority legal stake without detailed disclosures on the structure of the acquired assets.",
+    "VTB's official justification for the deal rests on the logic of retail market expansion. By the end of 2026, the state bank’s active customer base stood at 35m people. Maintaining previous dynamics without major alliances, the lender projected modest growth to 45m customers by 2029, adding slightly over 3m active users annually. Senior management presents the partnership with the RVB platform as a threefold accelerator for its retail franchise, intended to expand its audience to 65m people and secure a firm second place in the country.",
+    "Yet a cold accounting of the costs renders this strategic objective extremely expensive. Set the 375bn roubles paid against the promise to expand the audience to 65m people, and the price of that acceleration exceeds 12,000 roubles for each of the 30m hypothetical marketplace customers. In mass-market banking, paying more than 12,000 roubles for a customer profile whose activity may be limited to occasional orders represents an unprecedented acquisition cost.",
+    "This arithmetic highlights a shift in the balance of power between traditional banks and digital platforms. To sustain growth in its retail business, a systemically important lender has been forced to buy access to someone else's digital checkout at a monopolistic premium. Rather than expanding its own retail network, Russia's second-largest bank is paying for shelf space on a private marketplace, becoming directly dependent on another firm's customer traffic.",
+    "The state bank prefers to keep the precise economic parameters and underlying details of this large-scale alliance private. Neither the exact size of the minority stake in Wildberries Bank nor the revenue-sharing formula for the joint payment infrastructure has been disclosed. Mr Pyanov merely assured observers that the market will see the partnership's contribution to financial results and the retail franchise only in early 2027 during the presentation of VTB's new strategy. Until then, investors are expected to take the payment structure on faith.",
+    "Such opacity leaves market participants with an unusual structure in which an astronomical transaction value relies entirely on promises of future synergies. By acquiring an invisible share of economic benefit rather than a clear block of corporate shares, the bank assumes the indirect risks of a private e-commerce platform. The market is asked to accept that a minor legal holding can generate a return equivalent to owning an asset worth over 7trn roubles. Yet any real legal mechanism protecting the 375bn roubles invested remains entirely invisible.",
+    "VTB's December move firmly established a precedent in which systemically important institutions are forced to pay colossal sums for access to third-party customer traffic. The state-owned lender spent [almost all proceeds from its share issuance](https://www.interfax.ru/business/1139599)—the 374.9bn roubles raised—to acquire an intangible right to process third-party virtual orders. Ceding direct capital control to buy an invisible asset clearly demonstrates the new balance of power: in the battle for retail clients, traditional banking has become hostage to digital marketplaces."
+   ],
+   "model": "gemini-3.6-flash",
+   "visuals": {
+    "blocks": [
+     {
+      "title": "Capital flow from secondary share issue to platform",
+      "steps": [
+       {
+        "name": "Investors",
+        "amount": "",
+        "label": ""
+       },
+       {
+        "name": "VTB",
+        "amount": "₽374.9bn",
+        "label": "raised from placement"
+       },
+       {
+        "name": "RVB Group",
+        "amount": "",
+        "label": ""
+       }
+      ],
+      "type": "flow",
+      "para": 8,
+      "source": "VTB"
+     },
+     {
+      "title": "Bank client base forecast before and after partnership",
+      "unit": "m people",
+      "points": [
+       [
+        "2026",
+        35.0
+       ],
+       [
+        "2029 (baseline)",
+        45.0
+       ],
+       [
+        "2029 (with RVB)",
+        65.0
+       ]
+      ],
+      "highlight": 2,
+      "kind": "line",
+      "type": "chart",
+      "para": 10,
+      "source": "VTB"
+     }
+    ],
+    "place": null
+   },
+   "vis_key": "[[{\"para\": 8, \"source\": \"ВТБ\", \"steps\": [{\"amount\": \"\", \"label\": \"\", \"name\": \"Инвесторы\"}, {\"amount\": \"374,9 млрд ₽\", \"label\": \"привлечено от размещения\", \"name\": \"ВТБ\"}, {\"amount\": \"\", \"label\": \"\", \"name\": \"Группа РВБ\"}], \"title\": \"Движение капитала от допэмиссии к платформе\", \"type\": \"flow\"}, {\"highlight\": 2, \"kind\": \"line\", \"para\": 10, \"points\": [[\"2026\", 35.0], [\"2029 (базовый)\", 45.0], [\"2029 (с РВБ)\", 65.0]], \"source\": \"ВТБ\", \"title\": \"Прогноз клиентской базы банка до партнерства и с ним\", \"type\": \"chart\", \"unit\": \"млн человек\"}], null]"
+  }
+ },
+ {
   "kind": "note",
   "time_iso": "2026-12-29T12:43:37.507922+03:00",
   "rubric": "property",
@@ -33047,37 +33236,37 @@
    "blocks": [],
    "places": [
     {
-     "name": "НАССАУ",
-     "lat": 25.048,
-     "lon": -77.3554,
+     "name": "GEORGE TOWN",
+     "lat": 19.3133,
+     "lon": -81.2546,
      "scale": "country"
     },
     {
-     "name": "БЕЛГРАД",
+     "name": "BELGRADE",
      "lat": 44.7866,
      "lon": 20.4489,
      "scale": "country"
     },
     {
-     "name": "НИЖНИЙ НОВГОРОД",
+     "name": "NIZHNY NOVGOROD",
      "lat": 56.3269,
      "lon": 44.0059,
      "scale": "country"
     },
     {
-     "name": "МОСКВА",
+     "name": "MOSCOW",
      "lat": 55.7558,
      "lon": 37.6173,
      "scale": "country"
     },
     {
-     "name": "ТАШКЕНТ",
+     "name": "TASHKENT",
      "lat": 41.2995,
      "lon": 69.2401,
      "scale": "country"
     },
     {
-     "name": "АНКАРА",
+     "name": "ANKARA",
      "lat": 39.9334,
      "lon": 32.8597,
      "scale": "country"
