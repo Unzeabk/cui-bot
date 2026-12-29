@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-22T12:56:29.591768+03:00",
-  "time": "22.12 12:56",
-  "rubric": "regulation",
-  "form": "сухой тренд",
-  "layout": "от развязки",
-  "optics": [
-   "лестница власти",
-   "предел физики"
-  ],
-  "topic_key": "fnss-nalogovye-proverki-nds-2026",
-  "headline": "Налоговая снизила порог выездных проверок до одного миллиона рублей",
-  "fly": "С миру по нитке",
-  "subhead": "В Москве отказались от негласного ориентира в пятнадцать миллионов рублей, и теперь под угрозой проверки оказываются компании, в цепочках которых есть сомнительные звенья.",
-  "final": "",
-  "actor": "fns",
-  "main_title": "Бизнес столкнулся с ужесточением подхода ФНС к схемам с «бумажным» НДС",
-  "sources": [
-   "https://frankmedia.ru/322924",
-   "https://www.kommersant.ru/doc/9205174"
-  ],
-  "message_id": 520,
-  "slot": "2026-12-22 37 9 * * *"
- },
- {
   "time_iso": "2026-12-22T17:14:03.335755+03:00",
   "time": "22.12 17:14",
   "rubric": "defense",
@@ -1782,5 +1758,28 @@
   ],
   "message_id": 595,
   "slot": "2026-12-29 37 9 * * *"
+ },
+ {
+  "time_iso": "2026-12-29T15:43:59.713852+03:00",
+  "time": "29.12 15:43",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Обменник",
+   "Лестница власти"
+  ],
+  "topic_key": "finance",
+  "headline": "ВТБ отдал почти четыреста миллиардов за миноритарную долю маркетплейса",
+  "fly": "Входной билет",
+  "final": "",
+  "main_title": "В магазинах Москвы и Петербурга выстроились очереди за электроникой. Из-за новых сборов с января она может сильно подорожать. Например, за iPhone 18 Pro Max придется отдать сверху еще 55 тысяч рублей",
+  "sources": [
+   "https://frankmedia.ru/324378",
+   "https://www.interfax.ru/business/1139599",
+   "https://meduza.io/feature/2026/12/29/v-magazinah-moskvy-i-peterburga-vystroilis-ocheredi-za-elektronikoy-iz-za-novyh-sborov-s-yanvarya-ona-mozhet-silno-podorozhat-naprimer-za-iphone-18-pro-max-pridetsya-otdat-sverhu-esche-55-tysyach-rubley",
+   "https://ru.themoscowtimes.com/2026/12/29/prishlos-otstoyat-poryadka-treh-chasov-moskvichi-i-zhiteli-regionov-rinulis-a815178"
+  ],
+  "message_id": 596,
+  "slot": "2026-12-29 22 12 * * *"
  }
 ]
