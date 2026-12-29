@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-22T19:42:35.814326+03:00",
-  "time": "22.12 19:42",
-  "rubric": "postsoviet",
-  "form": "сухой тренд",
-  "layout": "от цифры",
-  "optics": [
-   "лестница власти",
-   "обменник"
-  ],
-  "topic_key": "uzbekistan-marketplaces-tax-agents-2027",
-  "headline": "Маркетплейсы Узбекистана обяжут собирать налоги с продавцов",
-  "fly": "В один клик",
-  "subhead": "Платформы станут агентами казны для индивидуальных предпринимателей.",
-  "final": "",
-  "actor": "uzbekistan tax",
-  "main_title": "Маркетплейсы и агрегаторы в Узбекистане будут удерживать налоги с ИП и самозанятых",
-  "sources": [
-   "https://www.gazeta.uz/ru/2026/12/22/tax-agent/",
-   "https://www.bfm.ru/news/627747"
-  ],
-  "message_id": 522,
-  "slot": "2026-12-22 37 16 * * *"
- },
- {
   "time_iso": "2026-12-22T20:58:18.919284+03:00",
   "time": "22.12 20:58",
   "rubric": "position",
@@ -1807,5 +1783,24 @@
   ],
   "message_id": 598,
   "slot": "2026-12-29 37 16 * * *"
+ },
+ {
+  "time_iso": "2026-12-29T20:58:07.106687+03:00",
+  "time": "29.12 20:58",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "budget",
+  "headline": "Правительство должно отменить топливный демпфер для нефтяных компаний",
+  "fly": "ПОЗИЦИЯ · Мнение редакции",
+  "final": "",
+  "main_title": "«Мы значительно переплатили». Минфин хочет снизить выплаты нефтяникам из бюджета за сдерживание роста цен на бензин",
+  "sources": [
+   "https://t.me/banksta/108653",
+   "https://ru.themoscowtimes.com/2026/12/29/my-znachitelno-pereplatili-minfin-hochet-snizit-vyplaty-neftyanikam-iz-byudzheta-a815203",
+   "https://www.bloomberg.com/news/articles/2026-12-29/russia-mulls-cuts-to-trillions-of-rubles-in-refinery-payouts"
+  ],
+  "message_id": 599,
+  "slot": "2026-12-29 52 17 * * *"
  }
 ]
