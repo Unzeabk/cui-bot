@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-22T02:40:49.586612+03:00",
-  "time": "22.12 02:40",
-  "rubric": "regions",
-  "form": "невозможный факт",
-  "layout": "от развязки",
-  "optics": [
-   "лестница власти",
-   "предел физики"
-  ],
-  "topic_key": "tsod-sobstvennaya-generatsiya-minenergo",
-  "headline": "Крупнейшие дата-центры заставят строить собственные электростанции",
-  "fly": "Сам себе энергетик",
-  "subhead": "Региональные энергосети исчерпали запас свободной мощности.",
-  "final": "",
-  "actor": "minenergo",
-  "main_title": "Минэнерго может обязать владельцев крупных ЦОДов заняться собственной генерацией",
-  "sources": [
-   "https://www.vedomosti.ru/technology/articles/2026/12/22/1422746-obyazat-vladeltsev-tsodov-zanyatsya-generatsiei"
-  ],
-  "message_id": 516,
-  "slot": "2026-12-22 37 23 * * *"
- },
- {
   "time_iso": "2026-12-22T05:13:00.149738+03:00",
   "time": "22.12 05:13",
   "rubric": "settlements",
@@ -1781,5 +1758,28 @@
   ],
   "message_id": 591,
   "slot": "2026-12-29 37 23 * * *"
+ },
+ {
+  "time_iso": "2026-12-29T05:18:57.193399+03:00",
+  "time": "29.12 05:18",
+  "rubric": "business",
+  "form": "абсурд как явление",
+  "layout": "от цифры",
+  "optics": [
+   "разумные по одному",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "belkacar-restrukturizatsiya-sudebnaya-sanatsiya",
+  "headline": "BelkaCar объявила о банкротстве ради сохранения своего бизнеса",
+  "fly": "Заявка на жизнь",
+  "subhead": "Компания рассчитывает на судебную санацию по новому закону.",
+  "final": "",
+  "actor": "belcacar",
+  "main_title": "BelkaCar намерена реструктурировать долги через суд",
+  "sources": [
+   "https://www.vedomosti.ru/business/articles/2026/12/29/1424673-belkacar-namerena-restrukturirovat-dolgi"
+  ],
+  "message_id": 592,
+  "slot": "2026-12-29 7 2 * * *"
  }
 ]
