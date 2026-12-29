@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-23T00:48:12.037435+03:00",
-  "time": "23.12 00:48",
-  "rubric": "budget",
-  "form": "сухой тренд",
-  "layout": "от развязки",
-  "optics": [
-   "предел физики",
-   "жертвенная бухгалтерия"
-  ],
-  "topic_key": "rzhd-tarif-increase-2027",
-  "headline": "Бессрочная надбавка к тарифам РЖД соберёт девяносто миллиардов",
-  "fly": "Сбором по нитке",
-  "subhead": "Объём перевозок упал до минимума с 2009 года, а инвестпрограмму режут второй год подряд",
-  "final": "",
-  "actor": "rzd",
-  "main_title": "Бизнесу резко поднимут тарифы на железнодорожные перевозки, чтобы наполнить бюджет РЖД",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/22/biznesu-rezko-podnimut-tarify-na-zheleznodorozhnye-perevozki-chtoby-napolnit-a814842",
-   "https://www.fontanka.ru/2026/12/23/76851350/",
-   "https://www.kommersant.ru/doc/9205140"
-  ],
-  "message_id": 525,
-  "slot": "2026-12-23 37 21 * * *"
- },
- {
   "time_iso": "2026-12-23T02:43:18.929416+03:00",
   "time": "23.12 02:43",
   "rubric": "world",
@@ -1806,5 +1781,30 @@
   ],
   "message_id": 601,
   "slot": "2026-12-30 37 21 * * *"
+ },
+ {
+  "time_iso": "2026-12-30T02:41:43.212000+03:00",
+  "time": "30.12 02:41",
+  "rubric": "postsoviet",
+  "form": "неожиданная география",
+  "layout": "от развязки",
+  "optics": [
+   "обратный эффект",
+   "лестница власти"
+  ],
+  "topic_key": "starlink-direct-to-mobile-kazakhstan",
+  "headline": "Казахстан первым связал обычные смартфоны со спутниками Starlink",
+  "fly": "Небо над степью",
+  "subhead": "Пока соседи запрещают иностранные терминалы и урезают планы по развитию сетей.",
+  "final": "",
+  "actor": "starlink",
+  "main_title": "В Казахстане запустили доступ с айфона к спутниковому интернету Starlink",
+  "sources": [
+   "https://ru.themoscowtimes.com/2026/12/29/v-kazahstane-zapustili-dostup-s-ayfona-k-sputnikovomu-internetu-starlink-a815205",
+   "https://www.dw.com/ru/компания-spacex-начала-разработку-сети-lunarlink-для-связи-с-луной/a-80317661?maca=rus-rss-ru-all-1126-rdf",
+   "https://theins.ru/news/301212"
+  ],
+  "message_id": 602,
+  "slot": "2026-12-30 37 23 * * *"
  }
 ]
