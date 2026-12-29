@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-22T05:13:00.149738+03:00",
-  "time": "22.12 05:13",
-  "rubric": "settlements",
-  "form": "абсурд как явление",
-  "layout": "от предмета",
-  "optics": [
-   "обменник",
-   "теневой двойник"
-  ],
-  "topic_key": "raiffeisen-strabag-rasperia-settlement",
-  "headline": "Судебные изъятия заменили Raiffeisen вывод капитала из России",
-  "fly": "Без права перевода",
-  "subhead": "Размен замороженными активами не закрыл конфликт: калининградский арбитраж требует с австрийцев ещё 339 млн евро.",
-  "final": "",
-  "actor": "raiffeisen",
-  "main_title": "Австрия разрешила Raiffeisen продать акции Rasperia в счет российских потерь",
-  "sources": [
-   "https://frankmedia.ru/322711",
-   "https://thebell.io/avstriya-razreshila-raiffeisen-prodat-zamorozhennye-aktsii-eks-kompanii-deripaski",
-   "https://t.me/thebell_io/40327"
-  ],
-  "message_id": 517,
-  "slot": "2026-12-22 7 2 * * *"
- },
- {
   "time_iso": "2026-12-22T08:43:27.844636+03:00",
   "time": "22.12 08:43",
   "rubric": "property",
@@ -1781,5 +1756,29 @@
   ],
   "message_id": 592,
   "slot": "2026-12-29 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-29T08:44:51.454137+03:00",
+  "time": "29.12 08:44",
+  "rubric": "finance",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "жертвенная бухгалтерия",
+   "предел физики"
+  ],
+  "topic_key": "cb-cash-in-sbp-commission",
+  "headline": "ЦБ заставит банки платить за чужие банкоматы",
+  "fly": "Плата за железку",
+  "subhead": "Цифровым финтехам без собственной сети терминалов придётся делить расходы на инкассацию",
+  "final": "",
+  "actor": "cbr",
+  "main_title": "🏦 Пополнение счета наличными через сторонний банкомат: установлена комиссия для банков",
+  "sources": [
+   "https://t.me/centralbank_russia/4085",
+   "https://www.finextra.com/event-info/654/core-banking-systems-why-modernisation-will-underpin-innovation-in-2027?utm_medium=rssfinextra&utm_source=finextrafeed"
+  ],
+  "message_id": 593,
+  "slot": "2026-12-29 37 5 * * *"
  }
 ]
