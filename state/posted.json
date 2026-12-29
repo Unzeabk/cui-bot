@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-22T22:15:41.147656+03:00",
-  "time": "22.12 22:15",
-  "rubric": "usa",
-  "form": "конец явления",
-  "layout": "от предмета",
-  "optics": [
-   "обменник",
-   "предел физики"
-  ],
-  "topic_key": "us-congress-chip-export-controls-match-act",
-  "headline": "Конгресс США навязывает союзникам экспортные ограничения против Китая",
-  "fly": "Закон и порядок",
-  "subhead": "Вашингтон бьет по Пекину через голландские станки и японское оборудование",
-  "final": "",
-  "actor": "congress usa",
-  "main_title": "Конгресс США одобрил ужесточение экспорта чипов после скандала в Nvidia",
-  "sources": [
-   "https://t.me/thebell_io/40331",
-   "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
-   "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main"
-  ],
-  "message_id": 524,
-  "slot": "2026-12-22 7 19 * * *"
- },
- {
   "time_iso": "2026-12-23T00:48:12.037435+03:00",
   "time": "23.12 00:48",
   "rubric": "budget",
@@ -1807,5 +1782,29 @@
   ],
   "message_id": 600,
   "slot": "2026-12-29 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-12-30T00:46:15.467430+03:00",
+  "time": "30.12 00:46",
+  "rubric": "tech",
+  "form": "странная мелочь",
+  "layout": "от предмета",
+  "optics": [
+   "теневой двойник",
+   "лестница власти"
+  ],
+  "topic_key": "yandeks-raskrytie-dannyh-2026",
+  "headline": "Сервисы мобильности стали основным каналом передачи данных пользователей",
+  "fly": "Маршрут перестроен",
+  "subhead": "На такси, каршеринг и самокаты приходится 70% всех раскрытых запросов госорганов.",
+  "final": "",
+  "actor": "yandex",
+  "main_title": "«Яндекс» стал на 53% чаще передавать властям данные пользователей в 2026 году",
+  "sources": [
+   "https://meduza.io/news/2026/12/30/yandeks-stal-na-53-chasche-peredavat-vlastyam-dannye-polzovateley-v-2026-godu",
+   "https://novayagazeta.eu/articles/2026/12/29/iandeks-udovletvoril-rekordnoe-chislo-zaprosov-vlastei-na-raskrytie-dannykh-polzovatelei-news"
+  ],
+  "message_id": 601,
+  "slot": "2026-12-30 37 21 * * *"
  }
 ]
