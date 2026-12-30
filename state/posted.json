@@ -1,53 +1,5 @@
 [
  {
-  "time_iso": "2026-12-23T10:40:45.948549+03:00",
-  "time": "23.12 10:40",
-  "rubric": "economy",
-  "form": "итог срока",
-  "layout": "от цифры",
-  "optics": [
-   "лестница власти",
-   "сдвиг горизонта"
-  ],
-  "topic_key": "chistyukhin-uhod-tsb-mosbirzha",
-  "headline": "Шестой зампред Центробанка уходит перед новым сроком Набиуллиной",
-  "fly": "Выслуга лет",
-  "subhead": "Архитектор расчётов в обход санкций покидает регулятор на фоне обсуждения перехода на биржу.",
-  "final": "",
-  "actor": "cbr",
-  "main_title": "Владимир Чистюхин может перейти в руководство Мосбиржи",
-  "sources": [
-   "https://www.vedomosti.ru/finance/articles/2026/12/22/1423051-chistyuhin-mozhet-pereiti",
-   "https://www.themoscowtimes.com/2026/12/22/central-bank-deputy-to-exit-ahead-of-nabiullina-term-debate-a812597",
-   "https://thebell.io/pervyy-zamestitel-nabiullinoy-pokidaet-tsb"
-  ],
-  "message_id": 529,
-  "slot": "2026-12-23 37 7 * * *"
- },
- {
-  "time_iso": "2026-12-23T12:39:10.541904+03:00",
-  "time": "23.12 12:39",
-  "rubric": "china",
-  "form": "сухой тренд",
-  "layout": "от предмета",
-  "optics": [
-   "обменник",
-   "предел физики"
-  ],
-  "topic_key": "vladivostok-china-video-shtraf",
-  "headline": "Суд во Владивостоке оценил китайские споры в десять тысяч",
-  "fly": "Историческая справка",
-  "subhead": "Пекин инвестирует миллиарды, но местную идеологию защищают старыми протоколами",
-  "final": "",
-  "actor": "leninsky court",
-  "main_title": "Суд в России оштрафовал гражданина Китая, назвавшего Дальний Восток «исконно китайской территорией», а его жителей — захватчиками",
-  "sources": [
-   "https://novayagazeta.eu/articles/2026/12/23/sud-v-rossii-oshtrafoval-grazhdanina-kitaia-nazvavshego-dalnii-vostok-iskonno-kitaiskoi-territoriei-a-ego-zhitelei-zakhvatchikami-news"
-  ],
-  "message_id": 530,
-  "slot": "2026-12-23 37 9 * * *"
- },
- {
   "time_iso": "2026-12-23T17:10:36.783865+03:00",
   "time": "23.12 17:10",
   "rubric": "abroad",
@@ -1805,5 +1757,29 @@
   ],
   "message_id": 605,
   "slot": "2026-12-30 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-30T17:17:00.604994+03:00",
+  "time": "30.12 17:17",
+  "rubric": "business",
+  "form": "абсурд как явление",
+  "layout": "от цифры",
+  "optics": [
+   "теневой двойник",
+   "лестница власти"
+  ],
+  "topic_key": "astra-linux-smena-sobstvennika",
+  "headline": "Неизвестный инвестор выкупил пятую часть разработчика Astra Linux",
+  "fly": "Тайный покупатель",
+  "subhead": "Основатель уступил личный контроль, но вместе с гендиректором сохраняет большинство.",
+  "final": "",
+  "actor": "astra linux",
+  "main_title": "Главный владелец создателя AstraLinux потерял контроль над компанией",
+  "sources": [
+   "https://www.cnews.ru/news/top/2026-12-30_glavnyj_vladelets_sozdatelya",
+   "https://frankmedia.ru/324968"
+  ],
+  "message_id": 606,
+  "slot": "2026-12-30 7 14 * * *"
  }
 ]
