@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-12-23T22:16:12.737986+03:00",
-  "time": "23.12 22:16",
-  "rubric": "postsoviet",
-  "form": "абсурд как явление",
-  "layout": "от цифры",
-  "optics": [
-   "козёл отпущения",
-   "предел физики"
-  ],
-  "topic_key": "otstavka-glavy-uzbekneftegaza-sanginova",
-  "headline": "Ташкент наказал главу «Узбекнефтегаза» за законы геологии",
-  "fly": "Утечка кадров",
-  "subhead": "Крупнейшие месторождения выработаны на четыре пятых. Спрос продолжают предъявлять чиновникам.",
-  "final": "",
-  "actor": "uzbekneftegaz",
-  "main_title": "Главу «Узбекнефтегаза» Абдугани Сангинова освободили от должности",
-  "sources": [
-   "https://kun.uz/ru/news/2026/12/23/glavu-uzbekneftegaza-abdugani-sanginova-osvobodili-ot-dolzhnosti-66184",
-   "https://www.gazeta.uz/ru/2026/12/23/nodir-agzamov/",
-   "https://www.gazeta.uz/ru/2026/12/23/abdugani-sanginov/",
-   "https://www.gazeta.uz/ru/2026/12/23/alisher-samadov/"
-  ],
-  "message_id": 535,
-  "slot": "2026-12-23 7 19 * * *"
- },
- {
   "time_iso": "2026-12-24T02:41:34.925926+03:00",
   "time": "24.12 02:41",
   "rubric": "usa",
@@ -1739,5 +1713,29 @@
   ],
   "message_id": 608,
   "slot": "2026-12-30 7 19 * * *"
+ },
+ {
+  "time_iso": "2026-12-31T00:44:09.024496+03:00",
+  "time": "31.12 00:44",
+  "rubric": "tech",
+  "form": "абсурд как явление",
+  "layout": "от развязки",
+  "optics": [
+   "обменник",
+   "лестница власти"
+  ],
+  "topic_key": "anthropic-blokirovka-spacex-grok",
+  "headline": "Anthropic заблокировала доступ инженерам своего ключевого арендодателя",
+  "fly": "По чужим конспектам",
+  "subhead": "Контракт на аренду дата-центров не помешал стартапу закрыть аккаунты сотрудникам SpaceX и Tesla.",
+  "final": "",
+  "actor": "anthropic",
+  "main_title": "Anthropic отключила инженерам SpaceX и Tesla доступ к Claude — потому что они использовали его для обучения Grok",
+  "sources": [
+   "https://meduza.io/news/2026/12/30/anthropic-otklyuchila-inzheneram-spacex-i-tesla-dostup-k-claude-potomu-chto-oni-ispolzovali-ego-dlya-obucheniya-grok",
+   "https://t.me/markettwits/398856"
+  ],
+  "message_id": 609,
+  "slot": "2026-12-31 37 21 * * *"
  }
 ]
