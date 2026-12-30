@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-23T08:41:37.911958+03:00",
-  "time": "23.12 08:41",
-  "rubric": "finance",
-  "form": "сухой тренд",
-  "layout": "от предмета",
-  "optics": [
-   "обменник",
-   "лестница власти"
-  ],
-  "topic_key": "rnpk-povysila-tarify-ubytochnym-klientam",
-  "headline": "Российская национальная перестраховочная компания повышает тарифы убыточным клиентам",
-  "fly": "Мягкая посадка",
-  "subhead": "Выплаты монополиста за девять месяцев выросли вдвое и превысили сборы",
-  "final": "",
-  "actor": "rnpk",
-  "main_title": "РНПК повысила тарифы для убыточных клиентов",
-  "sources": [
-   "https://frankmedia.ru/323152",
-   "https://www.kommersant.ru/doc/9206301",
-   "https://www.vedomosti.ru/finance/articles/2026/12/23/1423095-rnpk-planiruet-davat-skidki"
-  ],
-  "message_id": 528,
-  "slot": "2026-12-23 37 5 * * *"
- },
- {
   "time_iso": "2026-12-23T10:40:45.948549+03:00",
   "time": "23.12 10:40",
   "rubric": "economy",
@@ -1806,5 +1781,29 @@
   ],
   "message_id": 604,
   "slot": "2026-12-30 37 5 * * *"
+ },
+ {
+  "time_iso": "2026-12-30T10:43:25.251744+03:00",
+  "time": "30.12 10:43",
+  "rubric": "labour",
+  "form": "вопрос",
+  "layout": "от предмета",
+  "optics": [
+   "обратный эффект",
+   "метрика-оборотень"
+  ],
+  "topic_key": "dms-tarify-rost-2027",
+  "headline": "Почему корпоративные полисы ДМС теряют ценность",
+  "fly": "Лечение по схеме",
+  "subhead": "Клиники поднимут цены на пятую часть, а работодатели режут наполнение страховок",
+  "final": "",
+  "actor": "vesedomosti",
+  "main_title": "Цены на медицинские услуги в России в 2027 году могут вырасти на 12-20%, пишут «Ведомости». Стоимость полисов ДМС при этом увеличится…",
+  "sources": [
+   "https://t.me/banksta/108685",
+   "https://www.vedomosti.ru/finance/articles/2026/12/30/1425011-strahovschiki-ozhidayut-rosta-tarifov"
+  ],
+  "message_id": 605,
+  "slot": "2026-12-30 37 7 * * *"
  }
 ]
