@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-23T05:12:26.589030+03:00",
-  "time": "23.12 05:12",
-  "rubric": "business",
-  "form": "вопрос",
-  "layout": "от цифры",
-  "optics": [
-   "предел физики",
-   "лестница власти"
-  ],
-  "topic_key": "pmh-tmk-gospodderzhka-minfin",
-  "headline": "Металлурги меняют коммерческие банки на Минфин",
-  "fly": "Помощь зала",
-  "subhead": "ПМХ и ТМК подали заявки на господдержку в подкомиссию министерства",
-  "final": "",
-  "actor": "tmk",
-  "main_title": "ПМХ и ТМК обратились за помощью в Минфин",
-  "sources": [
-   "https://www.vedomosti.ru/business/articles/2026/12/23/1423098-pmh-tmk-obratilis-za-pomoschyu",
-   "https://t.me/markettwits/398113"
-  ],
-  "message_id": 527,
-  "slot": "2026-12-23 7 2 * * *"
- },
- {
   "time_iso": "2026-12-23T08:41:37.911958+03:00",
   "time": "23.12 08:41",
   "rubric": "finance",
@@ -1806,5 +1782,29 @@
   ],
   "message_id": 603,
   "slot": "2026-12-30 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-30T08:42:30.867953+03:00",
+  "time": "30.12 08:42",
+  "rubric": "usa",
+  "form": "сухой тренд",
+  "layout": "от цифры",
+  "optics": [
+   "предел физики",
+   "спектакль"
+  ],
+  "topic_key": "taiwan-gray-zone-crisis-nikkei",
+  "headline": "Тайваньский кризис: как серая зона парализует промышленность",
+  "fly": "Точка сборки",
+  "subhead": "Моделирование Nikkei показывает, что кибератаки и дефицит сырья могут ударить по цепочкам поставок сильнее прямого конфликта",
+  "final": "",
+  "actor": "washington",
+  "main_title": "Taiwan gray-zone crisis could trigger cascading economic shocks: Nikkei panel",
+  "sources": [
+   "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/taiwan-gray-zone-crisis-could-trigger-cascading-economic-shocks-nikkei-panel",
+   "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/taiwan-crisis-could-force-rare-earth-rationing-in-japan-nikkei-panel"
+  ],
+  "message_id": 604,
+  "slot": "2026-12-30 37 5 * * *"
  }
 ]
