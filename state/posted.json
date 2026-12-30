@@ -1,48 +1,5 @@
 [
  {
-  "time_iso": "2026-12-23T19:42:35.992361+03:00",
-  "time": "23.12 19:42",
-  "rubric": "tech",
-  "form": "невозможный факт",
-  "layout": "от развязки",
-  "optics": [
-   "обратный эффект",
-   "слепое пятно"
-  ],
-  "topic_key": "yandex-maps-military-forests-2026",
-  "headline": "Фальшивые леса «Яндекса» рассекретили десятки военных объектов",
-  "fly": "За деревьями не видно",
-  "subhead": "Картографический сервис сменил размытие на фрагменты деревьев из других мест и сделал видимыми неизвестные позиции",
-  "final": "",
-  "actor": "yandex",
-  "main_title": "На «Яндекс.Картах» над сотнями военных баз России дорисовали леса. В итоге это позволило обнаружить объекты, о которых раньше никто не знал",
-  "sources": [
-   "https://meduza.io/news/2026/12/23/na-yandeks-kartah-nad-sotnyami-voennyh-baz-dorisovali-lesa-eto-pozvolilo-obnaruzhit-ob-ekty-o-kotoryh-ranee-ne-bylo-izvestno",
-   "https://t.me/agentstvonews/18884"
-  ],
-  "message_id": 533,
-  "slot": "2026-12-23 37 16 * * *"
- },
- {
-  "time_iso": "2026-12-23T20:59:14.152207+03:00",
-  "time": "23.12 20:59",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "regulation",
-  "headline": "Потребители все равно заплатят за защиту энергосетей",
-  "fly": "Спасение в коммунальном тарифе",
-  "final": "",
-  "main_title": "Годовая инфляция в России ускорилась до 7,82%",
-  "sources": [
-   "https://ngs.ru/text/economics/2026/12/24/76854222/",
-   "https://novayagazeta.eu/articles/2026/12/23/vlasti-rf-razreshili-vkliuchat-raskhody-na-zashchitu-ot-dronov-i-diversii-v-kommunalnye-tarify-news",
-   "https://frankmedia.ru/323359"
-  ],
-  "message_id": 534,
-  "slot": "2026-12-23 52 17 * * *"
- },
- {
   "time_iso": "2026-12-23T22:16:12.737986+03:00",
   "time": "23.12 22:16",
   "rubric": "postsoviet",
@@ -1758,5 +1715,29 @@
   ],
   "message_id": 607,
   "slot": "2026-12-30 37 16 * * *"
+ },
+ {
+  "time_iso": "2026-12-30T22:15:18.062786+03:00",
+  "time": "30.12 22:15",
+  "rubric": "finance",
+  "form": "сухой тренд",
+  "layout": "от цифры",
+  "optics": [
+   "предел физики",
+   "теневой двойник"
+  ],
+  "topic_key": "bittensor-hack-39m",
+  "headline": "Децентрализованная сеть потеряла тридцать девять миллионов долларов за раз",
+  "fly": "Чужие ключи",
+  "subhead": "Сеть задерживает возобновление работы после взлома, а часть похищенных средств ушла с блокчейна",
+  "final": "",
+  "actor": "bittensor",
+  "main_title": "Bittensor co-founder pledges to repay users after $39M hack",
+  "sources": [
+   "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7?syn-25a6b1a6=1"
+  ],
+  "message_id": 608,
+  "slot": "2026-12-30 7 19 * * *"
  }
 ]
