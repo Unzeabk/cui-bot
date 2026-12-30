@@ -1,52 +1,5 @@
 [
  {
-  "time_iso": "2026-12-23T17:10:36.783865+03:00",
-  "time": "23.12 17:10",
-  "rubric": "abroad",
-  "form": "чему учит",
-  "layout": "от цифры",
-  "optics": [
-   "лестница власти",
-   "метрика-оборотень"
-  ],
-  "topic_key": "ogranichenie-gosuslug-emigrantam-2026",
-  "headline": "Чему 22 эмигранта научили региональные службы ЗАГС",
-  "fly": "Без права на архив",
-  "subhead": "В списке Минюста числятся всего 22 человека, но регионы уже переписывают правила выдачи документов",
-  "final": "",
-  "actor": "mvd",
-  "main_title": "Российские регионы ограничивают доступ политэмигрантов к документам для легализации за рубежом",
-  "sources": [
-   "https://theins.ru/news/300992",
-   "https://theins.ru/news/300988"
-  ],
-  "message_id": 531,
-  "slot": "2026-12-23 7 14 * * *"
- },
- {
-  "time_iso": "2026-12-23T18:57:00.828122+03:00",
-  "time": "23.12 18:57",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Теневой двойник",
-   "Жертвенная бухгалтерия"
-  ],
-  "topic_key": "settlements",
-  "headline": "Россия покрывает дефицит топлива европейским бензином через Марокко",
-  "fly": "Круговорот топлива в природе",
-  "final": "",
-  "main_title": "Нефтегазовые доходы российского бюджета упадут до минимума за шесть лет",
-  "sources": [
-   "https://t.me/agentstvonews/18882",
-   "https://t.me/agentstvonews/18883",
-   "https://www.vedomosti.ru/business/news/2026/12/22/1422795-izvestiya-biznes",
-   "https://www.intellinews.com/russian-companies-report-their-weakest-demand-since-2020-as-costs-keep-climbing/"
-  ],
-  "message_id": 532,
-  "slot": "2026-12-23 22 15 * * *"
- },
- {
   "time_iso": "2026-12-23T19:42:35.992361+03:00",
   "time": "23.12 19:42",
   "rubric": "tech",
@@ -1781,5 +1734,29 @@
   ],
   "message_id": 606,
   "slot": "2026-12-30 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-30T19:43:32.788024+03:00",
+  "time": "30.12 19:43",
+  "rubric": "property",
+  "form": "невозможный факт",
+  "layout": "от развязки",
+  "optics": [
+   "жертвенная бухгалтерия",
+   "лестница власти"
+  ],
+  "topic_key": "angstrem-rasprodazha-zalogovyh-chipov",
+  "headline": "Завод «Ангстрем» распродаёт заложенную банку продукцию",
+  "fly": "Вплоть до последнего кристалла",
+  "subhead": "Партия уходит выше балансовой стоимости, но выручка покрывает лишь крошечную долю долгов завода.",
+  "final": "",
+  "actor": "angstrem",
+  "main_title": "«Ангстрем» распродает два миллиона чипов, заложенных банку",
+  "sources": [
+   "https://www.cnews.ru/news/top/2026-12-29_angstrem_rasprodaet_2_milliona",
+   "https://tass.ru/ekonomika/28468545"
+  ],
+  "message_id": 607,
+  "slot": "2026-12-30 37 16 * * *"
  }
 ]
