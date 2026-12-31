@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-24T22:17:23.778312+03:00",
-  "time": "24.12 22:17",
-  "rubric": "world",
-  "form": "абсурд как явление",
-  "layout": "от цифры",
-  "optics": [
-   "предел физики",
-   "обменник"
-  ],
-  "topic_key": "oil-prices-fall-after-trump-iran-statements",
-  "headline": "Нефть дешевеет на словах о паузе в ударах",
-  "fly": "Тихая гавань",
-  "subhead": "Трейдеры ждут обвала цен до 75 долларов к концу следующего года",
-  "final": "",
-  "actor": "brent",
-  "main_title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-  "sources": [
-   "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-   "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
-   "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1"
-  ],
-  "message_id": 545,
-  "slot": "2026-12-24 7 19 * * *"
- },
- {
   "time_iso": "2026-12-25T00:42:54.347870+03:00",
   "time": "25.12 00:42",
   "rubric": "property",
@@ -1737,5 +1712,29 @@
   ],
   "message_id": 618,
   "slot": "2026-12-31 7 19 * * *"
+ },
+ {
+  "time_iso": "2027-01-01T00:43:58.246399+03:00",
+  "time": "01.01 00:43",
+  "rubric": "settlements",
+  "form": "вопрос",
+  "layout": "от предмета",
+  "optics": [
+   "обратный эффект",
+   "предел физики"
+  ],
+  "topic_key": "cash-king-again-ai-cyberattacks",
+  "headline": "Почему власти Парижа советуют запасать наличные",
+  "fly": "Запасной карман",
+  "subhead": "Цифровые транзакции уступают перед угрозой новых кибератак",
+  "final": "",
+  "actor": "mastercard",
+  "main_title": "Cross-border payments 2030: Who will lead and who risks falling behind?",
+  "sources": [
+   "https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "https://www.scmp.com/economy/policy/article/3379890/cash-king-again-ai-cyberattacks-give-physical-money-new-lease-life"
+  ],
+  "message_id": 619,
+  "slot": "2027-01-01 37 21 * * *"
  }
 ]
