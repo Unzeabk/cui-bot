@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-24T10:40:22.086436+03:00",
-  "time": "24.12 10:40",
-  "rubric": "finance",
-  "form": "неожиданная география",
-  "layout": "от цифры",
-  "optics": [
-   "теневой двойник",
-   "лестница власти"
-  ],
-  "topic_key": "sber-crypto-exchange-launch-2026",
-  "headline": "Сбербанк первым из российских банков встроенно запустил обмен криптовалют",
-  "fly": "Из тени в свет",
-  "subhead": "Банковский сервис пока работает в изолированном контуре: вывод средств на внешние кошельки обещают открывать поэтапно.",
-  "final": "",
-  "actor": "sberbank",
-  "main_title": "Сбербанк запустил обмен криптовалюты в мобильном приложении для Android",
-  "sources": [
-   "https://frankmedia.ru/323411",
-   "https://www.vedomosti.ru/finance/news/2026/12/24/1423522-obmen-kriptovalyuti"
-  ],
-  "message_id": 538,
-  "slot": "2026-12-24 37 7 * * *"
- },
- {
   "time_iso": "2026-12-24T12:42:56.092833+03:00",
   "time": "24.12 12:42",
   "rubric": "business",
@@ -1737,5 +1713,29 @@
   ],
   "message_id": 611,
   "slot": "2026-12-31 37 7 * * *"
+ },
+ {
+  "time_iso": "2026-12-31T12:42:12.493263+03:00",
+  "time": "31.12 12:42",
+  "rubric": "china",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "china-central-asia-air-defense",
+  "headline": "Как Китай занимает рынок вооружений в Центральной Азии",
+  "fly": "Воздушный замок",
+  "subhead": "Традиционный поставщик занят другими фронтами, а соседи спешно закрывают небо новыми комплексами",
+  "final": "",
+  "actor": "rosatom",
+  "main_title": "China expands its role in Central Asia's air defense and military cooperation",
+  "sources": [
+   "https://eurasianet.org/china-expands-its-role-in-central-asias-air-defense-and-military-cooperation",
+   "https://www.vedomosti.ru/business/news/2026/12/29/1424877-mozhet-postroit"
+  ],
+  "message_id": 612,
+  "slot": "2026-12-31 37 9 * * *"
  }
 ]
