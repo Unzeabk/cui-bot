@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-24T12:42:56.092833+03:00",
-  "time": "24.12 12:42",
-  "rubric": "business",
-  "form": "сухой тренд",
-  "layout": "от предмета",
-  "optics": [
-   "метрика-оборотень",
-   "обменник"
-  ],
-  "topic_key": "stankomashstroy-smec-vina-lokalizatsiya",
-  "headline": "Станкостроительный завод из Тольятти получил претензии в подмене оборудования",
-  "fly": "Чужие шильдики",
-  "subhead": "Вьетнамский производитель пожаловался на переклеенные таблички со своими товарными знаками.",
-  "final": "",
-  "actor": "smec vina",
-  "main_title": "Вьетнамский завод станков пожаловался в Минпромторг на «Станкомашстрой»",
-  "sources": [
-   "https://www.vedomosti.ru/technology/articles/2026/12/24/1423451-vetnamskii-zavod-pozhalovalsya-v-minpromtorg",
-   "https://www.kommersant.ru/doc/9207238"
-  ],
-  "message_id": 539,
-  "slot": "2026-12-24 37 9 * * *"
- },
- {
   "time_iso": "2026-12-24T13:54:41.610369+03:00",
   "time": "24.12 13:54",
   "rubric": "position",
@@ -1737,5 +1713,24 @@
   ],
   "message_id": 612,
   "slot": "2026-12-31 37 9 * * *"
+ },
+ {
+  "time_iso": "2026-12-31T13:55:38.940108+03:00",
+  "time": "31.12 13:55",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "regulation",
+  "headline": "Маркетплейсы не должны отвечать за чужой ассортимент",
+  "fly": "Контрольная закупка",
+  "final": "",
+  "main_title": "Власти смогут удалять товары с Ozon, Wildberries и «Яндекс.Маркета»",
+  "sources": [
+   "https://24.kg/article/yurlica-mogut-smenit-nalogovyj-rezhim-onlajn-bez-vizita-v-nalogovuyu",
+   "https://www.cnews.ru/news/top/2026-12-31_vlasti_smogut_udalyat_tovary",
+   "https://www.themoscowtimes.com/2026/12/30/russia-hikes-tariffs-on-coffee-seafood-and-sweets-from-unfriendly-countries-a812643"
+  ],
+  "message_id": 613,
+  "slot": "2026-12-31 52 10 * * *"
  }
 ]
