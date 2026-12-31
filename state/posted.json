@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-12-24T15:34:08.906681+03:00",
-  "time": "24.12 15:34",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Спектакль",
-   "Жертвенная бухгалтерия"
-  ],
-  "topic_key": "china",
-  "headline": "США и Китай отложили пошлины ради удара по чипам",
-  "fly": "Худой мир",
-  "final": "",
-  "main_title": "США и Китай продлили торговое перемирие на полгода",
-  "sources": [
-   "https://thebell.io/ssha-ikitay-prodlili-torgovoe-peremirie-napolgoda",
-   "https://t.me/agentstvonews/18893",
-   "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
-   "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
-   "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-chip-crackdown-tests-china-trade-truce-ahead-of-jan.-10-deadline",
-   "https://www.intellinews.com/trump-warns-china-chip-curbs-bill-risks-trade-war/"
-  ],
-  "message_id": 541,
-  "slot": "2026-12-24 22 12 * * *"
- },
- {
   "time_iso": "2026-12-24T17:11:54.913908+03:00",
   "time": "24.12 17:11",
   "rubric": "tech",
@@ -1735,5 +1709,30 @@
   ],
   "message_id": 614,
   "slot": "2026-12-31 22 12 * * *"
+ },
+ {
+  "time_iso": "2026-12-31T17:13:54.429584+03:00",
+  "time": "31.12 17:13",
+  "rubric": "europe",
+  "form": "абсурд как явление",
+  "layout": "от предмета",
+  "optics": [
+   "спектакль",
+   "жертвенная бухгалтерия"
+  ],
+  "topic_key": "germaniya-potolok-tsen-benzin",
+  "headline": "Берлин ограничил маржу заправок после отмены скидки",
+  "fly": "Капля в баке",
+  "subhead": "Государственный потолок сбережёт водителям считанные центы. Налоги заберут в десять раз больше",
+  "final": "",
+  "actor": "bundestag",
+  "main_title": "Бензин в Германии дорожает: поможет ли план правительства",
+  "sources": [
+   "https://www.dw.com/ru/бензин-в-германии-дорожает-поможет-ли-план-правительства/a-80322886?maca=rus-rss-ru-all-1126-rdf",
+   "https://www.dw.com/ru/германия-установила-рекорд-по-числу-новых-электромобилей-в-2026-году/a-80324772?maca=rus-rss-ru-all-1126-rdf",
+   "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+  ],
+  "message_id": 615,
+  "slot": "2026-12-31 7 14 * * *"
  }
 ]
