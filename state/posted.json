@@ -1,24 +1,5 @@
 [
  {
-  "time_iso": "2026-12-24T13:54:41.610369+03:00",
-  "time": "24.12 13:54",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "economy",
-  "headline": "Банки зарабатывают триллионы на фоне роста проблемных кредитов",
-  "fly": "Свои люди",
-  "final": "",
-  "main_title": "Ботиру Парпиеву присвоено звание «Заслуженный наставник молодёжи Узбекистана»",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/24/pribyl-bankov-rf-v-noyabre-vyrosla-na-18-do-369-mlrd-r-cbr-a814949",
-   "https://www.cbr.ru/press/PR/?file=639336351843267954CRHIST.htm",
-   "https://www.gazeta.uz/ru/2026/12/24/parpiev/"
-  ],
-  "message_id": 540,
-  "slot": "2026-12-24 52 10 * * *"
- },
- {
   "time_iso": "2026-12-24T15:34:08.906681+03:00",
   "time": "24.12 15:34",
   "rubric": "analysis",
@@ -1732,5 +1713,27 @@
   ],
   "message_id": 613,
   "slot": "2026-12-31 52 10 * * *"
+ },
+ {
+  "time_iso": "2026-12-31T15:38:08.940739+03:00",
+  "time": "31.12 15:38",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Предел физики",
+   "Метрика-оборотень"
+  ],
+  "topic_key": "budget",
+  "headline": "Минфин запланировал сократить дефицит при падающей нефти",
+  "fly": "Концы с концами",
+  "final": "",
+  "main_title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
+   "https://t.me/AK47pfl/22003",
+   "https://www.finmarket.ru/main/article/6781311"
+  ],
+  "message_id": 614,
+  "slot": "2026-12-31 22 12 * * *"
  }
 ]
