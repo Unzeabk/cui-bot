@@ -1,5 +1,178 @@
 [
  {
+  "kind": "analysis",
+  "time_iso": "2026-12-31T15:38:07.454949+03:00",
+  "rubric": "",
+  "fly": "Концы с концами",
+  "headline": "Минфин запланировал сократить дефицит при падающей нефти",
+  "subhead": "В расчёты заложили ускорение экономики. Нефтяная выручка может рухнуть на треть",
+  "paragraphs": [
+   "Итоговые оценки исполнения бюджета за 2026 год Министерство финансов раскрыло под занавес уходящего года. Министр финансов Антон Силуанов 28 декабря сообщил, что дефицит составит около 2,7% валового внутреннего продукта вместо 3,2%, прогнозировавшихся в сентябрьских проектировках. Снижение относительной планки выглядит признаком финансовой дисциплины, однако в абсолютных значениях бюджетная конструкция пережила резкое расширение. Закон на 2026 год изначально предполагал нехватку средств в 3,79 трлн рублей, тогда как обновлённая оценка выросла до [6,27 трлн рублей](https://t.me/AK47pfl/22003) — кассовый разрыв увеличился сразу на 66%.",
+   "На этом фоне проект финансового плана на 2027 год демонстрирует неожиданную уверенность в сжатии бюджетного дисбаланса. Правительство рассчитывает сократить дефицит до 5,44 трлн рублей, опустив его до 2,2% ВВП при общем объеме совокупных расходов казны в 48,74 трлн рублей. Добиваться этого результата Минфин планирует в обстановке резкого изменения мировой конъюнктуры, когда российская нефтяная отрасль рискует потерять почти треть валютной выручки. Официальные таблицы предполагают, что нефтегазовые доходы удержатся на уровне 7 трлн рублей, а темпы роста национальной экономики ускорятся более чем вдвое — до 1,4% против ожидаемых по итогам 2026 года скромных 0,6%.",
+   "Карта нового финансового года содержит противоречие, которое чиновники предпочитают не выносить в публичную плоскость. Этот разбор отвечает на вопросы, за счёт каких ресурсов правительство собирается сокращать чистый дефицит при падающей сырьевой ренте, насколько реален заложенный в закон ценовой коридор на экспортные углеводороды и почему внутренний несырьевой сектор больше не обладает запасом прочности для компенсации выпадающих сборов. Ответ на них определяет пределы устойчивости суверенной финансовой системы на горизонте следующих двенадцати месяцев.",
+   "Официальные расчеты правительственных экономистов на 2027 год опираются на внешне осторожную, но в действительности весьма хрупкую гипотезу. Параметры главного финансового документа верстались исходя из среднегодовой стоимости российской экспортной нефти на уровне $53 за баррель, в то время как базовая планка бюджетного правила зафиксирована на отметке $50. При прогнозном среднегодовом курсе 87,4 рубля за доллар это дает расчетную планку отсечения в 4 370 рублей за баррель. Вся конструкция Минфина построена на убеждении, что рынок сырья удержится в границах этого коридора и гарантирует казне поступление запланированных 7 трлн рублей углеводородных налогов.",
+   "Но реальный рынок сырья поломал эти расчеты еще до того, как наступил новый финансовый год. По данным агентства Argus, в конце декабря фактические котировки смеси Urals в российских портах отгрузки провалились до $49–50 за баррель. Скидка к мировому эталону Brent превысила $40, превратив экспорт каждого морского танкера в борьбу за минимальную рентабельность. Российская нефть торгуется строго на уровне или даже ниже установленной законом цены отсечения, превращая любые надежды на пополнение резервов в чистую абстракцию.",
+   "Не менее тревожная динамика разворачивается и в рублевом эквиваленте, который напрямую определяет наполняемость единого казначейского счета. Расчетная цена барреля Urals в отечественной валюте за последнее время потеряла 12,8%, рухнув до 5 540 рублей. Для сравнения, средняя рублевая цена бочки с начала 2026 года составляла 6 646 рублей, обеспечивая правительству надежный финансовый буфер. Разница более чем в тысячу рублей на барреле представляет собой прямой провал по сборам налога на добычу полезных ископаемых, компенсировать который без изменения курсовой политики не удастся.",
+   "Вместо ожидаемой стабилизации сырьевые доходы сжимаются сразу по двум направлениям: падает мировая долларовая цена и одновременно расширяется санкционный дисконт. Балансировка бюджетных обязательств при барреле дешевле 5 500 рублей становится трудноразрешимой задачей без масштабной девальвации рубля или резкого наращивания внутренней задолженности. Заложенные в закон ориентиры оказались оторваны от реальности в портах, где покупатели сырья диктуют продавцу все более жесткие условия сделок.",
+   "Фундаментальная уязвимость правительственного плана кроется в траектории глобальных сырьевых цен. Согласно декабрьскому прогнозу Управления энергетической информации США, средняя стоимость эталонного сорта Brent опустится на 11,5% — с $96 до $85 за баррель. Международные аналитики фиксируют общее охлаждение спроса, которое потянет за собой котировки российской тяжелой смеси. Любое удешевление мирового эталона автоматически срезает валютную базу, с которой начисляются ключевые налоги в отечественный бюджет.",
+   "При сохранении санкционных ограничений этот спад грозит обернуться для добывающих компаний потерей почти трети внешних поступлений. По декабрьской оценке экспертов KSE Institute, в 2027 году доходы России от поставок нефти и нефтепродуктов сократятся на 29% и составят $139 млрд. Контраст с предшествующим периодом выглядит сокрушительным: по итогам 2026 года экспорт сырья принес стране $196 млрд, продемонстрировав рост на 24% в годовом выражении. Выпадение сразу $57 млрд внешнеторговой выручки лишает экономику притока твердой валюты, который обеспечивал устойчивость финансового баланса.",
+   "Второй удар по экспортной ренте наносит беспрецедентная географическая зависимость морских маршрутов. По данным мониторинговой группы LSEG от 28 декабря, на Китай и Индию сейчас приходится около 80% всех танкерных отгрузок российской сырой нефти. Отечественные производители фактически заперты внутри этого восточного коридора и лишены возможности перенаправлять партии на альтернативные рынки. Скорое восстановление поставок из стран Персидского залива усилит конкуренцию на этих площадках, побуждая азиатских покупателей жестко торговаться за величину дисконта.",
+   "Вся тяжесть борьбы за азиатский рынок неизбежно ложится на государственные доходы. Чтобы не уступить ниши ближневосточным конкурентам, экспортерам придется мириться с растущими логистическими потерями и удерживать глубокие скидки на терминалах. Между тем правительственные расчеты требуют от нефтяного сектора стабильной отдачи: закон на 2027 год предусматривает поступление 7 трлн рублей нефтегазовых доходов. Когда внешний поток сжимается на треть, плановый объем ренты превращается в неразрешимую задачу для фискального ведомства.",
+   "Сторонники мягкого сценария рассчитывают на скорую геополитическую разрядку, способную разом снять внешнее давление на сырьевой сектор. Гипотетическая деэскалация конфликта обещает восстановление мощностей отечественной нефтепереработки и резкое сокращение логистических издержек морской доставки. Смягчение санкций теоретически позволит сократить дисконт Urals к мировым сортам, а сокращение государственных расходов снизит потребность казны в долговых ресурсах. В этих условиях длинные выпуски ОФЗ действительно могли бы вырасти в цене. Однако у разрядки есть обратная сторона: сопутствующее укрепление курса рубля способно окончательно запереть рублевую выручку экспортеров на невыгодных для Минфина уровнях.",
+   "Надежды компенсировать сырьевые потери за счет внутреннего несырьевого роста разбиваются о производственные реалии. Федеральная служба государственной статистики подтвердила, что абсолютный объем ВВП за третий квартал 2026 года составил [60,8 трлн рублей](https://www.finmarket.ru/main/article/6781311), показав прирост физического объема лишь на 1% в годовом сопоставлении. Экономическая динамика последовательно замедляется после подъема на 1,3% во втором квартале и падения на 0,2% на старте года. За девять месяцев расширение экономики составило скромные 0,8%, поэтому правительственные ожидания рывка до 1,4% в 2027 году выглядят оторванными от фактов.",
+   "Куда опаснее скрытый тектонический сдвиг внутри самой структуры валового продукта. По данным Росстата, доля оплаты труда в третьем квартале увеличилась с 46,4% до 46,9% ВВП на фоне ожесточенной конкуренции работодателей за людей. Необходимость постоянно индексировать фонд оплаты труда ударила по финансовому фундаменту предприятий: доля валовой прибыли бизнеса сжалась с 44,6% до 44,4%. Одновременно сократились и поступления чистых налогов на производство и импорт — их вес в структуре доходов просел с 9,0% до 8,7%. Внутренняя промышленность стремительно теряет свободную маржу, поэтому закрыть выпадающие нефтегазовые триллионы за счет налогов на отечественный бизнес правительство не сможет.",
+   "Справедливости ради, удержать баланс в уходящем году помог исключительный запас сырьевой прочности. Всплеск экспортной выручки до $196 млрд, подскочившей сразу на 24% в годовом выражении, позволил профинансировать раздувание дефицита без секвестра программ. Минфин покрыл кассовый разрыв в 6,27 трлн рублей накопленной ликвидностью, избежав резких решений посреди года. Однако этот буфер исчерпан, и повторить пиковые доходы в наступающем сезоне не выйдет.",
+   "Правительственный план теперь опирается на ускорение несырьевого сектора, реальность которого вызывает сомнения у профильных ведомств. Минэкономразвития заложило в бюджет подъем ВВП на 1,4% после скромного прироста на 0,6% в 2026 году. Центральный банк оценивает траекторию осторожнее: в октябре регулятор сузил прогноз роста до 0,5–1,0%, ожидая по факту 0,7–0,8%. Опрос аналитиков агентством «Интерфакс» фиксирует те же 0,7% по итогам 2026 года и лишь 1,1% в 2027 году.",
+   "Разрыв в оценках подчеркивает уязвимость исходных расчетов Минфина. Чтобы собрать запланированные 7 трлн рублей нефтегазовых налогов и удержать дефицит в рамках 5,44 трлн, казне нужно сохранение устойчивого валютного потока. Международные прогнозы обещают падение нефтяной выручки почти на треть, а сжатие корпоративной маржи лишает внутренний сектор запаса прочности. Компенсировать выпадающие сырьевые триллионы за счет перегруженной налогами промышленности не получится.",
+   "Стройная конструкция главного финансового плана упирается в пределы физического мира. На бумаге дефицит 2027 года сжимается до 2,2% ВВП при расходах в 48,74 трлн рублей. Но в портах отгрузки смесь Urals уже опустилась ниже $50 за баррель, пробив черту отсечения бюджетного правила. Расчет на быстрое ускорение экономики при падающей нефти оставляет правительству слишком мало пространства для маневра."
+  ],
+  "final": "",
+  "topic_key": "budget",
+  "message_id": 614,
+  "cover": "cover-analysis-20261231-1533.jpg",
+  "telegraph": "https://cuibono.press/p/2026-12-31-budget",
+  "place": {
+   "name": "Москва",
+   "lat": 55.75,
+   "lon": 37.61,
+   "scale": "country"
+  },
+  "seo_title": "Минфин запланировал сократить дефицит бюджета до 2,2% ВВП в 2027 году",
+  "seo_description": "Министерство финансов рассчитывает снизить дефицит бюджета в 2027 году до 2,2% ВВП на фоне падения нефтяных доходов и сокращения экспортной выручки.",
+  "entities": [
+   {
+    "name": "Министерство финансов",
+    "type": "org"
+   },
+   {
+    "name": "Антон Силуанов",
+    "type": "person"
+   },
+   {
+    "name": "ключевая ставка",
+    "type": "instrument"
+   },
+   {
+    "name": "нефть",
+    "type": "instrument"
+   }
+  ],
+  "visuals": {
+   "blocks": [
+    {
+     "title": "Ускорение экономики против нефтяной ренты",
+     "a": {
+      "label": "",
+      "value": "0,6%",
+      "caption": "ожидаемый рост ВВП в 2026 году"
+     },
+     "b": {
+      "label": "",
+      "value": "1,4%",
+      "caption": "прогноз роста ВВП в 2027 году"
+     },
+     "type": "vs",
+     "para": 1,
+     "source": "Официальные таблицы Минфина"
+    },
+    {
+     "title": "Прогнозы роста ВВП на 2027 год",
+     "unit": "%",
+     "points": [
+      [
+       "Минэк",
+       1.4
+      ],
+      [
+       "Интерфакс",
+       1.1
+      ],
+      [
+       "ЦБ (верхняя граница)",
+       1.0
+      ]
+     ],
+     "highlight": 0,
+     "type": "compare",
+     "para": 15,
+     "source": "Минэкономразвития, ЦБ, Интерфакс"
+    }
+   ],
+   "v": 11,
+   "r": 6
+  },
+  "en": {
+   "title": "The Finance Ministry plans to shrink the budget deficit as oil falls",
+   "subtitle": "Calculations assume faster economic growth. Oil revenues could collapse by a third",
+   "description": "Russia's Finance Ministry aims to trim the budget deficit to 2.2% of GDP in 2027, relying on optimistic growth targets despite falling oil revenues.",
+   "paragraphs": [
+    "The Finance Ministry disclosed its final estimates for the 2026 budget execution at the end of the year. On December 28th Anton Siluanov, the finance minister, reported that the deficit would be about 2.7% of gross domestic product, down from the 3.2% projected in September. The lower relative figure suggests fiscal discipline. In absolute terms, however, the budget expanded sharply. The original budget law for 2026 envisaged a shortfall of 3.79 trillion roubles, whereas the updated estimate rose to [6.27 trillion roubles](https://t.me/AK47pfl/22003)—a cash gap widening by 66%.",
+    "Against this backdrop, the draft financial plan for 2027 shows unexpected confidence in narrowing the fiscal imbalance. The government expects to cut the deficit to 5.44 trillion roubles, or 2.2% of GDP, with total treasury expenditure reaching 48.74 trillion roubles. The Finance Ministry aims to achieve this outcome amid a sharp shift in global market conditions, as Russia's oil industry risks losing nearly a third of its foreign-currency revenues. Official estimates assume that oil-and-gas revenues will hold at 7 trillion roubles, while economic growth will more than double to 1.4%, up from a modest 0.6% expected for 2026.",
+    "The outline for the new financial year contains a contradiction that officials prefer not to discuss publicly. How does the government plan to cut the net deficit as commodity rents fall? How realistic is the statutory price corridor for exported hydrocarbons? Why does the domestic non-resource sector no longer have the resilience to compensate for falling tax receipts? The answers will determine the limits of the sovereign financial system's stability over the next twelve months.",
+    "The government's official calculations for 2027 rest on an assumption that is ostensibly cautious but fragile in practice. The budget parameters were drawn up based on an average annual price for Russian export oil of $53 a barrel, compared with the fiscal rule's baseline cut-off price of $50. At an expected average exchange rate of 87.4 roubles to the dollar, this yields a cut-off threshold of 4,370 roubles a barrel. The Finance Ministry's framework relies on the belief that commodity markets will stay within this corridor, securing the planned 7 trillion roubles in hydrocarbon taxes.",
+    "Yet physical commodity markets upended these calculations before the new financial year began. According to Argus, an agency, actual prices for Urals crude at Russian export ports fell to $49-50 a barrel in late December. The discount to Brent, the global benchmark, widened beyond $40, turning every seaborne tanker export into a struggle for minimal profitability. Russian oil is trading at or below the statutory cut-off price, making hopes of rebuilding reserves purely abstract.",
+    "The dynamics in rouble terms, which directly govern receipts into the single treasury account, are equally worrying. The calculated price of a barrel of Urals in local currency has fallen by 12.8% to 5,540 roubles. By comparison, the average rouble price per barrel since the start of 2026 was 6,646 roubles, providing the government with a reliable fiscal buffer. A shortfall of more than 1,000 roubles per barrel represents a direct loss of mineral extraction tax revenue, which cannot be offset without adjusting exchange-rate policy.",
+    "Instead of stabilising, commodity revenues are shrinking on two fronts: global dollar prices are falling, while sanction-related discounts are widening. Balancing budgetary commitments with crude below 5,500 roubles per barrel becomes intractable without a substantial devaluation of the rouble or a sharp increase in domestic debt. The targets in the budget law have detached from the reality at ports, where crude buyers dictate increasingly tough terms.",
+    "A fundamental vulnerability in the government’s plan lies in the trajectory of global commodity prices. According to a December forecast by the US Energy Information Administration, the average price of Brent will fall by 11.5%, from $96 to $85 a barrel. International analysts note a broader cooling in demand, which will drag down prices for Russian heavy crude. Any decline in the global benchmark automatically erodes the foreign-currency base against which key domestic taxes are calculated.",
+    "If sanctions remain, this decline threatens to strip extracting companies of nearly a third of their foreign earnings. According to a December estimate by experts at the KSE Institute, Russia's revenues from exports of oil and petroleum products will fall by 29% in 2027 to $139bn. The contrast with the preceding period is stark: in 2026 raw-material exports brought in $196bn, up 24% year on year. The loss of $57bn in foreign-trade earnings deprives the economy of the hard-currency inflows that underpinned fiscal stability.",
+    "A second blow to export rents stems from an unprecedented geographic dependence in maritime routes. According to data from LSEG, a monitoring group, published on December 28th, China and India now account for around 80% of all seaborne shipments of Russian crude oil. Russian producers are effectively trapped within this eastern corridor, unable to divert cargoes to alternative markets. A coming recovery in shipments from Gulf countries will intensify competition in these markets, encouraging Asian buyers to bargain hard over discounts.",
+    "The burden of competing for Asian market share falls squarely on state revenues. To avoid losing ground to Middle Eastern rivals, exporters must accept rising logistics costs and maintain steep discounts at terminals. Yet government calculations demand stable returns from the oil sector: the 2027 budget law targets 7 trillion roubles in oil-and-gas receipts. With external flows shrinking by a third, meeting this revenue target poses an insurmountable challenge for the fiscal authorities.",
+    "Proponents of a benign scenario hope for a rapid geopolitical détente that could relieve external pressure on the commodity sector at a stroke. A hypothetical de-escalation promises to restore domestic refining capacity and slash seaborne shipping costs. Easing sanctions could theoretically narrow the Urals discount against global benchmarks, while reduced government spending would lower the treasury's borrowing needs. Under such conditions, long-dated OFZ bonds might well rally. Yet détente has a downside: an accompanying appreciation of the rouble could lock exporters' rouble revenues at levels disadvantageous to the Finance Ministry.",
+    "Hopes of offsetting commodity losses through non-resource domestic growth run into operational realities. Rosstat, the state statistics service, confirmed that third-quarter GDP in 2026 reached [60.8 trillion roubles](https://www.finmarket.ru/main/article/6781311), showing real volume growth of just 1.0% year on year. Economic momentum has slowed steadily following 1.3% growth in the second quarter and a 0.2% decline at the start of the year. Growth over the first nine months stood at a modest 0.8%, making government expectations of a jump to 1.4% in 2027 appear detached from facts.",
+    "Far more dangerous is a tectonic shift within the structure of gross domestic product itself. According to Rosstat, the labour share of GDP rose from 46.4% to 46.9% in the third quarter as employers competed fiercely for workers. The need to raise wages eroded corporate finances, squeezing the share of gross business profits from 44.6% to 44.4%. Net taxes on production and imports fell as a proportion of income, dropping from 9.0% to 8.7%. Domestic industry is losing free margin rapidly. The government will be unable to cover missing oil-and-gas trillions by taxing domestic enterprise.",
+    "To be sure, an exceptional commodity cushion helped preserve fiscal balance over the past year. Export revenues surged to $196bn, up 24% year on year, allowing the government to fund a ballooning deficit without slashing spending programmes. The Finance Ministry covered the 6.27 trillion rouble cash gap using accumulated liquidity, avoiding mid-year budget cuts. Yet this buffer has been exhausted, and peak revenues cannot be repeated in the coming year.",
+    "The government plan now relies on acceleration in the non-resource sector, a prospect questioned by key authorities. The Ministry of Economic Development budgeted GDP growth of 1.4% following a modest 0.6% expansion in 2026. The Bank of Russia is more cautious. In October the central bank narrowed its growth forecast to 0.5-1.0%, expecting an actual outcome of 0.7-0.8%. A survey of analysts by Interfax, a news agency, points to 0.7% growth for 2026 and just 1.1% in 2027.",
+    "This divergence highlights the vulnerability of the Finance Ministry's underlying calculations. To collect the planned 7 trillion roubles in hydrocarbon taxes and keep the deficit within 5.44 trillion roubles, the treasury requires a steady foreign-currency stream. International forecasts point to a drop of nearly a third in oil revenue, while shrinking corporate margins deprive the domestic sector of its cushion. Missing commodity trillions cannot be recovered from an overtaxed industrial sector.",
+    "The government's neat financial layout collides with physical limits. On paper, the 2027 deficit shrinks to 2.2% of GDP, with expenditure at 48.74 trillion roubles. Yet at export ports, Urals crude has already fallen below $50 a barrel, breaching the fiscal rule's cut-off price. Relying on rapid economic acceleration while oil prices decline leaves the government with little room to manoeuvre."
+   ],
+   "model": "gemini-3.6-flash",
+   "visuals": {
+    "blocks": [
+     {
+      "title": "Economic acceleration versus oil rent",
+      "a": {
+       "label": "",
+       "value": "0.6%",
+       "caption": "expected GDP growth in 2026"
+      },
+      "b": {
+       "label": "",
+       "value": "1.4%",
+       "caption": "GDP growth forecast for 2027"
+      },
+      "type": "vs",
+      "para": 1,
+      "source": "Official Ministry of Finance tables"
+     },
+     {
+      "title": "GDP growth forecasts for 2027",
+      "unit": "%",
+      "points": [
+       [
+        "Ministry of Economy",
+        1.4
+       ],
+       [
+        "Interfax",
+        1.1
+       ],
+       [
+        "Central Bank (upper bound)",
+        1.0
+       ]
+      ],
+      "highlight": 0,
+      "type": "compare",
+      "para": 15,
+      "source": "Ministry of Economic Development, Central Bank, Interfax"
+     }
+    ],
+    "place": null
+   },
+   "vis_key": "[[{\"a\": {\"caption\": \"ожидаемый рост ВВП в 2026 году\", \"label\": \"\", \"value\": \"0,6%\"}, \"b\": {\"caption\": \"прогноз роста ВВП в 2027 году\", \"label\": \"\", \"value\": \"1,4%\"}, \"para\": 1, \"source\": \"Официальные таблицы Минфина\", \"title\": \"Ускорение экономики против нефтяной ренты\", \"type\": \"vs\"}, {\"highlight\": 0, \"para\": 15, \"points\": [[\"Минэк\", 1.4], [\"Интерфакс\", 1.1], [\"ЦБ (верхняя граница)\", 1.0]], \"source\": \"Минэкономразвития, ЦБ, Интерфакс\", \"title\": \"Прогнозы роста ВВП на 2027 год\", \"type\": \"compare\", \"unit\": \"%\"}], null]"
+  }
+ },
+ {
   "kind": "position",
   "time_iso": "2026-12-31T13:55:38.455542+03:00",
   "rubric": "",
@@ -34208,9 +34381,9 @@
    "blocks": [],
    "places": [
     {
-     "name": "НАССАУ",
-     "lat": 25.048,
-     "lon": -77.3554,
+     "name": "GRAND CAYMAN",
+     "lat": 19.2869,
+     "lon": -81.3674,
      "scale": "country"
     },
     {
