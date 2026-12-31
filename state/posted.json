@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-24T17:11:54.913908+03:00",
-  "time": "24.12 17:11",
-  "rubric": "tech",
-  "form": "абсурд как явление",
-  "layout": "от цифры",
-  "optics": [
-   "сдвиг горизонта",
-   "жертвенная бухгалтерия"
-  ],
-  "topic_key": "importozameschenie-ii-zatraty",
-  "headline": "Российский бизнес заплатит триллион рублей за суверенные нейросети",
-  "fly": "Своим умом",
-  "subhead": "Отдача от технологий сдвигается на пять лет, а расходы вырастут на треть.",
-  "final": "",
-  "actor": "mintsifra",
-  "main_title": "Российская ИИ-индустрия может недополучить до 1,3 трлн рублей к 2030 году из-за ограничений доступа к зарубежным нейросетям",
-  "sources": [
-   "https://novayagazeta.eu/articles/2026/12/24/rossiiskaia-ii-industriia-mozhet-nedopoluchit-do-13-trln-rublei-k-2030-godu-iz-za-ogranichenii-dostupa-k-zarubezhnym-neirosetiam-news",
-   "https://www.cnews.ru/news/line/2026-12-24_just_ai_agent_platform_otkryvaet_funktsional"
-  ],
-  "message_id": 542,
-  "slot": "2026-12-24 7 14 * * *"
- },
- {
   "time_iso": "2026-12-24T19:47:18.649041+03:00",
   "time": "24.12 19:47",
   "rubric": "economy",
@@ -1734,5 +1710,30 @@
   ],
   "message_id": 615,
   "slot": "2026-12-31 7 14 * * *"
+ },
+ {
+  "time_iso": "2026-12-31T19:50:48.396411+03:00",
+  "time": "31.12 19:50",
+  "rubric": "postsoviet",
+  "form": "невозможный факт",
+  "layout": "от цифры",
+  "optics": [
+   "метрика-оборотень",
+   "лестница власти"
+  ],
+  "topic_key": "uzbekistan-samozanyatye-soc-nalog",
+  "headline": "Лишь каждый десятый самозанятый Узбекистана добровольно платил налог",
+  "fly": "Бумажная занятость",
+  "subhead": "С 1 апреля платёж в 440 тысяч сумов делают обязательным для 5,66 млн человек — даже для тех, кого записали в реестр ради красивой статистики.",
+  "final": "",
+  "actor": "tashkent",
+  "main_title": "Самозанятых в Узбекистане с 1 апреля обяжут платить социальный налог",
+  "sources": [
+   "https://www.gazeta.uz/ru/2026/12/31/self-employed-individuals/",
+   "https://www.gazeta.uz/ru/2026/12/31/migration-centers/",
+   "https://www.gazeta.uz/ru/2026/12/31/migration/"
+  ],
+  "message_id": 616,
+  "slot": "2026-12-31 37 16 * * *"
  }
 ]
