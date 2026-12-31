@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-24T08:40:59.759069+03:00",
-  "time": "24.12 08:40",
-  "rubric": "regions",
-  "form": "сухой тренд",
-  "layout": "от предмета",
-  "optics": [
-   "обменник",
-   "предел физики"
-  ],
-  "topic_key": "regional-income-gap-2026",
-  "headline": "Разрыв в доходах регионов России достиг рекорда",
-  "fly": "Дистанционная работа",
-  "subhead": "Половина скромного заработка в депрессивных субъектах уходит на покупку еды",
-  "final": "",
-  "actor": "frank media",
-  "main_title": "Разрыв в доходах между регионами России достиг рекордных 237 тысяч рублей",
-  "sources": [
-   "https://frankmedia.ru/323399",
-   "https://www.fontanka.ru/2026/12/24/76854590/",
-   "https://www.chita.ru/text/politics/2026/12/24/76854383/"
-  ],
-  "message_id": 537,
-  "slot": "2026-12-24 37 5 * * *"
- },
- {
   "time_iso": "2026-12-24T10:40:22.086436+03:00",
   "time": "24.12 10:40",
   "rubric": "finance",
@@ -1736,5 +1711,31 @@
   ],
   "message_id": 610,
   "slot": "2026-12-31 7 2 * * *"
+ },
+ {
+  "time_iso": "2026-12-31T10:41:33.423955+03:00",
+  "time": "31.12 10:41",
+  "rubric": "usa",
+  "form": "абсурд как явление",
+  "layout": "от предмета",
+  "optics": [
+   "козёл отпущения",
+   "обратный эффект"
+  ],
+  "topic_key": "trump-ban-chinese-cars-2042",
+  "headline": "Дональд Трамп запретил ввоз китайских автомобилей до 2042 года",
+  "fly": "Железный занавес на колесах",
+  "subhead": "Заградительные пошлины уже блокировали импорт. Теперь запрет на продажу и технологии закрепили в законе.",
+  "final": "",
+  "actor": "donald trump",
+  "main_title": "Трамп запретил ввоз в США машин из России и Китая до 2042 года",
+  "sources": [
+   "https://www.rbc.ru/technology_and_media/22/09/2024/66ef746a9a79471d5e2300b6",
+   "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+   "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "https://t.me/banksta/108752"
+  ],
+  "message_id": 611,
+  "slot": "2026-12-31 37 7 * * *"
  }
 ]
