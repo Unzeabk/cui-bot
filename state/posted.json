@@ -1,23 +1,5 @@
 [
  {
-  "time_iso": "2026-12-24T20:58:12.045291+03:00",
-  "time": "24.12 20:58",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "budget",
-  "headline": "АСВ снижает отчисления по длинным вкладам ради спасения сбережений",
-  "fly": "Короткий рубль",
-  "final": "",
-  "main_title": "АСВ пытается повысить привлекательность длинных депозитов",
-  "sources": [
-   "https://www.kommersant.ru/doc/9208494",
-   "https://www.rbc.ru/rbcfreenews/6b0eec7e4e607a0871593bec"
-  ],
-  "message_id": 544,
-  "slot": "2026-12-24 52 17 * * *"
- },
- {
   "time_iso": "2026-12-24T22:17:23.778312+03:00",
   "time": "24.12 22:17",
   "rubric": "world",
@@ -1730,5 +1712,30 @@
   ],
   "message_id": 617,
   "slot": "2026-12-31 52 17 * * *"
+ },
+ {
+  "time_iso": "2026-12-31T22:15:06.474635+03:00",
+  "time": "31.12 22:15",
+  "rubric": "world",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "rekordnye-zhertvy-i-obmen-plennymi-2026",
+  "headline": "Как рекордные удары года сошлись с крупнейшим обменным фондом",
+  "fly": "Закон сохранения",
+  "subhead": "Пока стороны подводят итоги самого кровавого периода, Москва и Киев завершают серию масштабных обменов",
+  "final": "",
+  "actor": "mfa",
+  "main_title": "В МИД назвали 2026 год рекордным по жертвам среди мирных жителей от атак ВСУ",
+  "sources": [
+   "https://lenta.ru/news/2027/01/01/v-mid-nazvali-2026-god-rekordnym-po-zhertvam-sredi-mirnyh-zhiteley-ot-atak-vsu/",
+   "https://ura.news/news/1053158019",
+   "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
+  ],
+  "message_id": 618,
+  "slot": "2026-12-31 7 19 * * *"
  }
 ]
