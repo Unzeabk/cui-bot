@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-25T08:39:53.984497+03:00",
-  "time": "25.12 08:39",
-  "rubric": "sanctions",
-  "form": "странная мелочь",
-  "layout": "от предмета",
-  "optics": [
-   "лестница власти",
-   "предел физики"
-  ],
-  "topic_key": "zaderzhka-gazovozov-yamal-spg-strahovka",
-  "headline": "Британские ограничения затормозили танкеры «Ямал СПГ»",
-  "fly": "Круговая порука",
-  "subhead": "Переход к японскому страховщику не гарантирует защиту от убытков и допуск в порты.",
-  "final": "",
-  "actor": "novatek",
-  "main_title": "Kpler: четыре газовоза «Ямал СПГ» замедлились или остановились на маршрутах",
-  "sources": [
-   "https://www.bfm.ru/news/628034",
-   "https://www.kommersant.ru/doc/9208427"
-  ],
-  "message_id": 549,
-  "slot": "2026-12-25 37 5 * * *"
- },
- {
   "time_iso": "2026-12-25T10:42:58.007673+03:00",
   "time": "25.12 10:42",
   "rubric": "regions",
@@ -1710,5 +1686,29 @@
   ],
   "message_id": 621,
   "slot": "2027-01-01 37 5 * * *"
+ },
+ {
+  "time_iso": "2027-01-01T10:39:36.543151+03:00",
+  "time": "01.01 10:39",
+  "rubric": "sanctions",
+  "form": "неожиданная география",
+  "layout": "от предмета",
+  "optics": [
+   "предел физики",
+   "теневой двойник"
+  ],
+  "topic_key": "yamal-spg-marokko-perevalka",
+  "headline": "Ямальский сжиженный газ теперь перегружают у берегов Марокко",
+  "fly": "Кругосветка поневоле",
+  "subhead": "Европа забирала четыре пятых арктического топлива. На обходной маршрут в Азию не хватает ледоколов.",
+  "final": "",
+  "actor": "novatek",
+  "main_title": "Крупнейший СПГ-завод России столкнулся с перебоями в отгрузках перед эмбарго ЕС",
+  "sources": [
+   "https://t.me/agentstvonews/19001",
+   "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/"
+  ],
+  "message_id": 622,
+  "slot": "2027-01-01 37 7 * * *"
  }
 ]
