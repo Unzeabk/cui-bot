@@ -1,26 +1,5 @@
 [
  {
-  "time_iso": "2026-12-25T11:32:42.009591+03:00",
-  "time": "25.12 11:32",
-  "rubric": "analysis",
-  "form": "разбор",
-  "optics": [
-   "Жертвенная бухгалтерия",
-   "Предел физики"
-  ],
-  "topic_key": "newmarkets",
-  "headline": "Япония раздувает бюджет до рекордных $938 млрд",
-  "fly": "Печатать до последнего",
-  "final": "",
-  "main_title": "Japan's fiscal 2027 budget to jump a quarter to record $938bn",
-  "sources": [
-   "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-spend-record-78-5-billion-on-defense-in-fy2027",
-   "https://asia.nikkei.com/economy/japan-s-fiscal-2027-budget-to-jump-a-quarter-to-record-938bn"
-  ],
-  "message_id": 551,
-  "slot": "2026-12-25 22 8 * * *"
- },
- {
   "time_iso": "2026-12-25T12:41:12.090183+03:00",
   "time": "25.12 12:41",
   "rubric": "newmarkets",
@@ -1707,5 +1686,30 @@
   ],
   "message_id": 623,
   "slot": "2027-01-01 22 8 * * *"
+ },
+ {
+  "time_iso": "2027-01-01T12:39:47.108173+03:00",
+  "time": "01.01 12:39",
+  "rubric": "finance",
+  "form": "конец явления",
+  "layout": "от развязки",
+  "optics": [
+   "пузырь веры",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "bitcoin-krah-kriptografii-ai",
+  "headline": "Биткоин потерял статус вечной математической крепости",
+  "fly": "Ключ без права передачи",
+  "subhead": "Под угрозой оказалась треть монет, а обновить защиту без раскола сети невозможно.",
+  "final": "",
+  "actor": "frank media",
+  "main_title": "Биткоин завершает худший год со времен краха FTX",
+  "sources": [
+   "https://frankmedia.ru/325019",
+   "https://t.me/markettwits/398863",
+   "https://t.me/AK47pfl/22005"
+  ],
+  "message_id": 624,
+  "slot": "2027-01-01 37 9 * * *"
  }
 ]
