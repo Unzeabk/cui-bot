@@ -1,24 +1,5 @@
 [
  {
-  "time_iso": "2026-12-25T20:57:24.534375+03:00",
-  "time": "25.12 20:57",
-  "rubric": "position",
-  "form": "позиция",
-  "optics": [],
-  "topic_key": "finance",
-  "headline": "ЦБ зря наращивает лимиты цифрового рубля",
-  "fly": "Без процента не растет",
-  "final": "",
-  "main_title": "Банк России с 1 января поднимет лимит пополнения счета цифрового рубля",
-  "sources": [
-   "https://t.me/markettwits/398451",
-   "https://www.cbr.ru/press/PR/?file=639336386686038830NPS.htm",
-   "https://www.rbc.ru/rbcfreenews/6af72911eac7a7bfa1343a3e"
-  ],
-  "message_id": 556,
-  "slot": "2026-12-25 52 17 * * *"
- },
- {
   "time_iso": "2026-12-25T22:11:28.377496+03:00",
   "time": "25.12 22:11",
   "rubric": "europe",
@@ -1708,5 +1689,30 @@
   ],
   "message_id": 628,
   "slot": "2027-01-01 52 17 * * *"
+ },
+ {
+  "time_iso": "2027-01-01T22:12:41.313624+03:00",
+  "time": "01.01 22:12",
+  "rubric": "europe",
+  "form": "чему учит",
+  "layout": "от цифры",
+  "optics": [
+   "обратный эффект",
+   "метрика-оборотень"
+  ],
+  "topic_key": "uk-tobacco-ban-2027",
+  "headline": "Чему пожизненный запрет табака учит производителей синтетического никотина",
+  "fly": "Дым без огня",
+  "subhead": "Ограничения на продажу сигарет родившимся после 2008 года не затронули электронные устройства и подушечки.",
+  "final": "",
+  "actor": "parliament",
+  "main_title": "В Великобритании людям, родившимся после 2008 года, пожизненно запретили покупать сигареты",
+  "sources": [
+   "https://meduza.io/news/2027/01/01/v-velikobritanii-lyudyam-rodivshimsya-posle-2008-goda-pozhiznenno-zapretili-pokupat-sigarety",
+   "https://t.me/banksta/108842",
+   "https://thebell.io/v-velikobritanii-vstupil-v-silu-zapret-na-pokupku-tabaka-dlya-vsekh-kto-rodilsya-pozzhe-2008-goda"
+  ],
+  "message_id": 629,
+  "slot": "2027-01-01 7 19 * * *"
  }
 ]
