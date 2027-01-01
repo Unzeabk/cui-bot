@@ -8,7 +8,7 @@
 <url><loc>https://cuibono.press/r/regions</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/r/budget</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://cuibono.press/r/property</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://cuibono.press/r/finance</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://cuibono.press/r/finance</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/r/economy</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://cuibono.press/r/business</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://cuibono.press/r/sanctions</loc><lastmod>2027-01-01</lastmod></url>
@@ -28,6 +28,9 @@
 <url><loc>https://cuibono.press/a/2027-01</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-12</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-11</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://cuibono.press/t/bitkoin</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://cuibono.press/t/ssha</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://cuibono.press/t/iskusstvennyy-intellekt</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/t/minfin</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/t/anton-siluanov</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/t/fond-natsionalnogo-blagosostoyaniya</loc><lastmod>2027-01-01</lastmod></url>
@@ -37,7 +40,6 @@
 <url><loc>https://cuibono.press/t/szhizhennyy-prirodnyy-gaz</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/t/moskva</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/t/evropeyskiy-tsentralnyy-bank</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://cuibono.press/t/iskusstvennyy-intellekt</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/t/bank-rossii</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/t/uzbekistan</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/t/klyuchevaya-stavka</loc><lastmod>2026-12-31</lastmod></url>
@@ -47,7 +49,6 @@
 <url><loc>https://cuibono.press/t/tsentralnaya-aziya</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/t/turkmenistan</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/t/donald-tramp</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://cuibono.press/t/ssha</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/t/avtoprom</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/t/turtsiya</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/t/indoneziya</loc><lastmod>2026-12-31</lastmod></url>
@@ -154,7 +155,6 @@
 <url><loc>https://cuibono.press/t/defitsit-byudzheta</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://cuibono.press/t/mintrans</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://cuibono.press/t/brent</loc><lastmod>2026-12-12</lastmod></url>
-<url><loc>https://cuibono.press/t/bitkoin</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://cuibono.press/t/apple</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://cuibono.press/t/lukoyl</loc><lastmod>2026-12-11</lastmod></url>
 <url><loc>https://cuibono.press/t/ofac</loc><lastmod>2026-12-11</lastmod></url>
@@ -172,6 +172,7 @@
 <url><loc>https://cuibono.press/t/minfin-ssha</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/npz</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/nizhegorodskaya-oblast</loc><lastmod>2026-11-02</lastmod></url>
+<url><loc>https://cuibono.press/p/2027-01-01-bitcoin-krah-kriptografii-ai</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/p/2027-01-01-budget</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/p/2027-01-01-yamal-spg-marokko-perevalka</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/p/2027-01-01-moskva-patent-migranty-2027</loc><lastmod>2027-01-01</lastmod></url>
