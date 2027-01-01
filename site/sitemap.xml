@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://cuibono.press/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/r/analysis</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://cuibono.press/r/position</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://cuibono.press/r/position</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/r/week</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://cuibono.press/r/russia</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://cuibono.press/r/regions</loc><lastmod>2027-01-01</lastmod></url>
@@ -28,6 +28,7 @@
 <url><loc>https://cuibono.press/a/2027-01</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-12</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-11</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://cuibono.press/t/fns</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/t/bitkoin</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/t/ssha</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/t/iskusstvennyy-intellekt</loc><lastmod>2027-01-01</lastmod></url>
@@ -70,7 +71,6 @@
 <url><loc>https://cuibono.press/t/urals</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://cuibono.press/t/indiya</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://cuibono.press/t/ormuzskiy-proliv</loc><lastmod>2026-12-29</lastmod></url>
-<url><loc>https://cuibono.press/t/fns</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://cuibono.press/t/ndfl</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://cuibono.press/t/vtb</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://cuibono.press/t/wildberries</loc><lastmod>2026-12-29</lastmod></url>
@@ -172,6 +172,7 @@
 <url><loc>https://cuibono.press/t/minfin-ssha</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/npz</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/nizhegorodskaya-oblast</loc><lastmod>2026-11-02</lastmod></url>
+<url><loc>https://cuibono.press/p/2027-01-01-regulation</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/p/2027-01-01-bitcoin-krah-kriptografii-ai</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/p/2027-01-01-budget</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/p/2027-01-01-yamal-spg-marokko-perevalka</loc><lastmod>2027-01-01</lastmod></url>
