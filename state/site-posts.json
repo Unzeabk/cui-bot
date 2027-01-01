@@ -1,5 +1,210 @@
 [
  {
+  "kind": "analysis",
+  "time_iso": "2027-01-01T11:36:08.020353+03:00",
+  "rubric": "",
+  "fly": "Долг платежом красен",
+  "headline": "Минфин потерял право диктовать условия кредиторам",
+  "subhead": "Резервы тают, а граждане не спешат отдавать сбережения в казну.",
+  "paragraphs": [
+   "Накануне Нового года министр финансов Антон Силуанов сделал нехарактерное для высшего чиновника признание: внутренний финансовый рынок перестал безоговорочно верить бюджетным ориентирам государства. По словам главы Минфина, держатели крупного капитала открыто заявляют правительству о неизбежности уступок, напоминая, что власти всё равно придут занимать недостающие триллионы и согласятся на любые продиктованные банками условия. Прежняя суверенная модель, в которой чиновники единолично определяли стоимость внутреннего долга, прекратила работать. Доверие инвесторов к финансовой дисциплине пошатнулось, прямой расплатой за это стал болезненный рост доходностей государственных облигаций.",
+   "Откровения министра фиксируют фундаментальный сдвиг в отношениях между казной и кредиторами. Долгие годы Минфин опирался на массивные накопленные резервы и мог позволить себе игнорировать завышенные требования покупателей облигаций федерального займа, спокойно отменяя неудачные аукционы. Однако систематическое расширение расходных статей свело прежнюю автономию на нет. Когда фактические государственные траты раз за разом отрываются от парламентских планов, финансовые институты перестают принимать чиновничьи обещания на веру. Банки занимают выжидательную позицию и закладывают в стоимость каждого займа растущую премию за бюджетную непредсказуемость.",
+   "Этот разбор отвечает на три главных вопроса о сложившемся финансовом тупике. Почему правительство окончательно утратило независимость от кредитных ставок и оказалось в заложниках у держателей свободной ликвидности? Каким образом иссякла подушка безопасности суверенных фондов и почему провалилась попытка профинансировать казенный разрыв за счет частных сбережений граждан? Наконец, из каких источников казна собирается извлекать [1,5 трлн рублей](https://www.finmarket.ru/main/article/6780762) для закрытия структурного дефицита 2027 года в условиях, когда рынок диктует чиновникам всё более жесткие правила игры?",
+   "Внешне доходная часть выглядела безупречно: фискальная машина выжала из внешней торговли исторический максимум. Федеральная таможенная служба на совещании с руководством правительства отрапортовала о перечислении в казну рекордных [7,027 трлн рублей](https://t.me/minfin/9727), выполнив годовое задание на 106,24%. Прирост сборов составил более 1,1 трлн рублей, увеличив итоговые поступления почти на 20% к уровню прошлого года. Глава ведомства Валерий Пикалев объяснил успех запуском Ситуационного центра и механизма СПОТ, который обеспечил обратный переток таможенного декларирования из стран ЕАЭС обратно в Россию.",
+   "Однако рекордная мобилизация платежей на границе не спасла государственную бухгалтерию от развала. Первоначальный парламентский план фиксировал дефицит федерального бюджета на 2026 год на умеренном уровне 1,6% ВВП. Уже в первом полугодии взрывной рост фактических государственных ассигнований вынудил чиновников удвоить ориентир, подняв прогноз казенной дыры до 3,2% ВВП. Лишь в конце года на фоне запоздалого притока доходов дефицит удалось удержать на отметке 2,7% ВВП, но фактическое расхождение с плановым заданием все равно превысило целый процентный пункт национального дохода.",
+   "Главным источником этого перекоса стали аппетиты военного сектора, которые привычно сломали установленные законом рамки. Из 4,5 трлн рублей возникших по ходу года дополнительных расходов львиную долю составили запросы армии и смежных силовых ведомств. По признанию Антона Силуанова, ровно половину этих колоссальных трат Минфин видел заранее, тогда как оставшиеся триллионы возникли стихийно прямо в процессе исполнения бюджета. Любая финансовая стратегия теряет смысл, когда силовики требуют немедленного закрытия растущих счетов, вынуждая казну искать экстренные источники покрытия кассовых разрывов.",
+   "{\n  \"result\": \"Привычная подушка безопасности перестала спасать казну от разрывов. По расчетам аналитиков MMI на основе данных Банка России, чистые инвестиции из Фонда национального благосостояния в 2026 году сжались до [307 млрд рублей](https://t.me/russianmacro/23958). Для сравнения: в 2022–2025 годах фонд ежегодно вливал в проекты в среднем по 1 трлн рублей. Ликвидная часть кубышки к концу года опустилась до 4,4 трлн рублей, что составляет скромные 1,8% ВВП следующего года. Этого остатка едва хватит на покрытие всего одной кризисной ситуации, поэтому продолжать щедро тратить суверенные запасы правительство больше не рискует.\"\n}",
+   "Попытка заместить государственные резервы деньгами населения тоже натолкнулась на глухое сопротивление. Программа долгосрочных сбережений, запущенная ради привлечения длинного частного капитала, к 1 декабря аккумулировала [1,28 трлн рублей](https://www.finmarket.ru/main/article/6780765) с начала своего действия. Президент Национальной ассоциации негосударственных пенсионных фондов Сергей Беляков констатировал, что результат составил лишь 56% от президентского ориентира. В декабре 2024 года Владимир Путин требовал привлечь в систему не менее 1% ВВП, то есть 2,3 трлн рублей. Отставание от планки превысило триллион рублей, несмотря на 16 млн заключенных договоров.",
+   "{\n  \"result\": \"Частные вкладчики отказываются связывать свои деньги вдолгую без гарантий реальной доходности. Хотя объем привлечения в программу формально вырос на 43,8% к уровню 2025 года с его 464 млрд рублей, львиную долю прироста обеспечила конвертация старых замороженных накоплений. Гендиректор фонда «Согласие» Виктор Дубровин прямо указывает, что без регулярных личных взносов граждан система долго не проживет. Участники лишены возможности рассчитывать на двузначную отдачу, и правила не позволяют тратить накопленное на жилье или образование. В итоге расчет переложить бремя дефицита на карманы населения не сработал, оставив Минфин наедине с диктатом коммерческих банков.\"\n}",
+   "План Минфина по выходу из долгового капкана строится на стремительном сокращении бюджетного разрыва. Чиновники прогнозируют структурный дефицит федеральной казны в 2027 году на уровне 1,5 трлн рублей, или 0,6% ВВП, а к 2028 году намерены урезать его до 500 млрд рублей, что составит скромные 0,2% ВВП. На бумаге министерская траектория выглядит спасительной, однако вся конструкция опирается на исключительно хрупкие допущения. Ведомство заложило в финансовую модель среднюю ключевую ставку Банка России ровно в 13%, взяв середину прогнозного диапазона регулятора в 12,5–13,5%. Любое отклонение ставки вверх немедленно ударит по стоимости обслуживания казенных обязательств и сломает запланированный график снижения дисбаланса.",
+   "Компенсировать процентные риски за счет ужесточения фискального нажима вечно невозможно. Таможенная служба получила на 2027 год установку обеспечить перечисление почти 7,5 трлн рублей, прибавив еще полтриллиона к своему историческому рекорду. Руководство службы рассчитывает выжать эту сумму за счет алгоритмов Ситуационного центра и цифрового контроля. Однако ресурс разовых побед исчерпан: принудительный переток товарных деклараций из партнеров по ЕАЭС обратно в Россию уже состоялся и больше не принесет взрывного скачка. Внутренний рынок встречает пределы платежеспособности, перекладывая таможенные сборы в конечную потребительскую инфляцию.",
+   "В результате в долговой системе окончательно закрепляется смена хозяина положения. Правительство декларирует намерение выйти на нулевой структурный баланс только к 2029 году, подтверждая, что казна будет остро нуждаться в заемных деньгах еще минимум три года подряд. Крупнейшие коммерческие банки отлично видят эту связанность рук и методично выкручивают регулятору условия кредитования. Держатели капитала больше не покупают государственные бумаги из лояльности или под формальным давлением директив. Они хладнокровно требуют рекордную надбавку за риск, вынуждая власть переплачивать за собственную неспособность обуздать растущие военные статьи.",
+   "У Минфина остается теоретический шанс удержать баланс в рамках утвержденного плана. Антон Силуанов настаивает, что бюджет на 2027 год и последующую трехлетку сверстан предельно жестко, «без каких-либо дыр и зазоров». Базовые государственные ассигнования на оборону и безопасность изначально увеличены до пикового уровня 2026 года, поэтому экстренно раздувать военные статьи по ходу исполнения правительству больше не придется. Если геополитическая конъюнктура позволит избежать новых непредвиденных счетов, а средняя ключевая ставка Банка России действительно удержится внутри прогнозного коридора 12,5–13,5%, первичное бюджетное давление удастся сдержать без катастрофического разрастания государственного долга.",
+   "Однако кредиторы оценивают перспективы по сухим урокам недавнего прошлого, игнорируя оптимистичные министерские заверения. В 2026 году финансовые власти точно так же обещали рынку строгое исполнение дефицита в пределах 1,6% ВВП, но закончили финансовый цикл взрывным пересмотром планов из-за дополнительных 4,5 трлн рублей расходов. Когда казна исчерпала ликвидность суверенных резервов и не сумела наполнить государственные фонды длинными деньгами граждан, коммерческие банки превратились в безальтернативного кредитора последней инстанции. В такой системе координат любая попытка чиновников принудительно диктовать комфортную для бюджета доходность неизбежно наталкивается на скоординированное сопротивление держателей капитала.",
+   "Поэтому дальнейшая драматургия отношений между правительством и рынком на ближайшие годы предопределена. Задекларированный Минфином ориентир на нулевой структурный дефицит к 2029 году означает, что казна будет остро зависеть от долгового рынка еще минимум три года подряд. Финансовые институты прекрасно это осознают и продолжат методично выкручивать руки заемщику на аукционах государственных облигаций. Они знают главное: у государства не осталось альтернативных источников средств, и оно неизбежно придет за новыми займами. Только платить за закрытие казенных разрывов теперь придется по чужим правилам — ровно по той ставке, которую хладнокровно назначит кредитор."
+  ],
+  "final": "",
+  "topic_key": "budget",
+  "message_id": 623,
+  "cover": "cover-analysis-20270101-1133.jpg",
+  "telegraph": "https://cuibono.press/p/2027-01-01-budget",
+  "place": {
+   "name": "Москва",
+   "lat": 55.75,
+   "lon": 37.62,
+   "scale": "country"
+  },
+  "seo_title": "Минфин потерял контроль над кредиторами и внутренним долгом",
+  "seo_description": "Минфин признал потерю контроля над внутренним рынком госдолга из-за роста дефицита бюджета, истощения резервов и жестких условий банков.",
+  "entities": [
+   {
+    "name": "Минфин",
+    "type": "org"
+   },
+   {
+    "name": "Антон Силуанов",
+    "type": "person"
+   },
+   {
+    "name": "Фонд национального благосостояния",
+    "type": "instrument"
+   },
+   {
+    "name": "Федеральная таможенная служба",
+    "type": "org"
+   }
+  ],
+  "visuals": {
+   "blocks": [
+    {
+     "title": "Удвоение дефицита бюджета в течение года",
+     "unit": "% ВВП",
+     "points": [
+      [
+       "План на год",
+       1.6
+      ],
+      [
+       "Оценка полугодия",
+       3.2
+      ],
+      [
+       "Итог года",
+       2.7
+      ]
+     ],
+     "highlight": 1,
+     "kind": "bar",
+     "type": "chart",
+     "para": 4,
+     "source": "Минфин России"
+    },
+    {
+     "title": "Недобор средств в программе сбережений",
+     "a": {
+      "label": "",
+      "value": "2,3 трлн ₽",
+      "caption": "требование президента"
+     },
+     "b": {
+      "label": "",
+      "value": "1,28 трлн ₽",
+      "caption": "привлечено к 1 декабря"
+     },
+     "type": "vs",
+     "para": 7,
+     "source": "НАПФ"
+    },
+    {
+     "title": "Кто диктует условия на долговом рынке",
+     "wins": [
+      {
+       "name": "Коммерческие банки",
+       "why": "выкручивают регулятору условия кредитования и требуют надбавку"
+      }
+     ],
+     "pays": [
+      {
+       "name": "Правительство",
+       "why": "переплачивает за заемные деньги и зависит от рынка"
+      }
+     ],
+     "type": "players",
+     "para": 11,
+     "source": ""
+    }
+   ],
+   "v": 11,
+   "r": 6
+  },
+  "en": {
+   "title": "The Finance Ministry loses the power to dictate terms to creditors",
+   "subtitle": "Reserves are dwindling and citizens are in no rush to lend their savings to the state.",
+   "description": "Russia's Finance Ministry has lost leverage over bond markets as sovereign reserves shrink, domestic savings stay untapped, and military spending surges.",
+   "paragraphs": [
+    "Just before the New Year, the finance minister, Anton Siluanov, made an admission uncharacteristic of a senior official: the domestic financial market no longer unconditionally trusts the government's fiscal targets. According to Mr Siluanov, major capital holders are openly telling the government that concessions are inevitable. They remind officials that the state will eventually have to borrow the missing trillions and accept whatever terms the banks dictate. The old sovereign model, under which officials unilaterally set the cost of domestic debt, has ceased to function. Investor confidence in fiscal discipline has faltered, resulting in a painful surge in government bond yields.",
+    "The minister's disclosures reflect a fundamental shift in the relationship between the treasury and its creditors. For years, the Finance Ministry relied on massive accumulated reserves. It could ignore high yield demands from buyers of federal loan bonds (OFZs) and comfortably cancel unsuccessful auctions. Yet systematic spending expansion has eroded that autonomy. When actual state expenditure repeatedly diverges from parliamentary plans, financial institutions stop taking official promises at face value. Banks adopt a wait-and-see stance, embedding a rising risk premium for fiscal unpredictability into every loan.",
+    "This analysis addresses three main questions about the current financial impasse. Why has the government lost its independence from credit rates and become hostage to holders of surplus liquidity? How did the sovereign fund buffer run dry, and why did the attempt to plug the fiscal gap with citizens' private savings fail? Finally, where does the treasury intend to find [1.5trn roubles](https://www.finmarket.ru/main/article/6780762) to cover the structural deficit in 2027, at a time when the market is setting increasingly harsh rules?",
+    "On the surface, revenue collection looked impeccable: the tax machinery squeezed an all-time high from foreign trade. At a government meeting, the Federal Customs Service reported transferring a record [7.027trn roubles](https://t.me/minfin/9727) to the treasury, meeting its annual target by 106.24%. Revenue grew by over 1.1trn roubles, up nearly 20% compared with the previous year. The head of the service, Valery Pikalev, attributed the success to the launch of a Situational Centre and a new mechanism that redirected customs declarations from EAEU member states back to Russia.",
+    "Yet record border collections could not prevent fiscal accounting from unravelling. The initial parliamentary plan set the 2026 federal budget deficit at a modest 1.6% of GDP. By the first half of the year, explosive growth in actual spending forced officials to double their forecast to 3.2% of GDP. Only late in the year, helped by delayed revenue inflows, was the deficit contained at 2.7% of GDP. Even so, the shortfall exceeded the planned target by more than a full percentage point of national income.",
+    "The primary driver of this discrepancy was the appetite of the defence sector, which routinely broke statutory bounds. Of the 4.5trn roubles in additional expenditure during the year, the lion's share came from requests by the armed forces and security agencies. Mr Siluanov admitted that the Finance Ministry foresaw only half of this spending. The remaining trillions emerged spontaneously as the budget was executed. Any financial strategy loses meaning when security officials demand immediate settlement of ballooning bills, forcing the treasury to scramble for emergency cash.",
+    "The traditional cushion no longer protects the treasury from shortfalls. According to calculations by MMI analysts based on Bank of Russia data, net investments from the National Wealth Fund shrank to [307bn roubles](https://t.me/russianmacro/23958) in 2026. By comparison, between 2022 and 2025 the fund injected an average of 1trn roubles into projects each year. The liquid portion of the nest-egg dropped to 4.4trn roubles by the end of the year, representing a modest 1.8% of next year's GDP. This reserve is barely enough to cover a single crisis, so the government no longer risks spending its sovereign reserves freely.",
+    "The attempt to replace state reserves with household savings also met stiff resistance. The Long-Term Savings Programme, launched to attract long-term private capital, accumulated [1.28trn roubles](https://www.finmarket.ru/main/article/6780765) by December 1st since its inception. Sergei Belyakov, president of the National Association of Non-State Pension Funds, noted that this represented just 56% of the presidential target. In December 2024 Vladimir Putin demanded that at least 1% of GDP (2.3trn roubles) be drawn into the system. The shortfall exceeded 1trn roubles, despite 16m signed contracts.",
+    "Private depositors refuse to tie up their money for the long term without guaranteed real returns. Although funds drawn into the programme formally grew by 43.8% compared with 464bn roubles in 2025, the lion's share of the increase came from converting old, frozen savings. Viktor Dubrovin, general director of the Soglasie pension fund, points out that the system will not survive long without regular personal contributions. Participants cannot count on double-digit returns, and rules prohibit spending accrued funds on housing or education. In the end, relying on households to fund the deficit failed, leaving the Finance Ministry at the mercy of commercial banks.",
+    "The Finance Ministry's exit plan from the debt trap relies on a rapid reduction of the fiscal gap. Officials project the structural federal budget deficit at 1.5trn roubles (0.6% of GDP) in 2027, intending to trim it to 500bn roubles (0.2% of GDP) by 2028. On paper, this trajectory looks promising, but the entire edifice rests on fragile assumptions. The ministry's model assumes an average Bank of Russia key interest rate of 13%, taking the midpoint of the central bank's forecast range of 12.5–13.5%. Any upward rate divergence will immediately raise debt-servicing costs and derail the planned reduction of the fiscal imbalance.",
+    "Offsetting interest-rate risk through continuous fiscal pressure is unsustainable. The customs service has been tasked with collecting nearly 7.5trn roubles in 2027, adding another half-trillion to its record high. Officials hope to extract this sum using algorithms and digital monitoring. Yet the scope for one-off gains is exhausted: the diversion of customs declarations back to Russia from EAEU partners has already occurred. The domestic market is hitting solvency limits, passing higher customs levies directly into consumer inflation.",
+    "Consequently, the balance of power in the debt market has shifted decisively. The government plans to reach a zero structural balance only by 2029, confirming that the treasury will rely heavily on borrowed funds for at least three more years. Commercial banks recognise this dependence and are tightening lending terms accordingly. Investors no longer buy government paper out of loyalty or regulatory pressure. Instead, they demand record risk premiums, forcing the authorities to pay dearly for their inability to curb rising military spending.",
+    "The Finance Ministry retains a theoretical chance of staying on plan. Mr Siluanov insists that the budget for 2027 and the following three years is strictly balanced, \"without any gaps or holes\". Baseline spending on defence and security was initially raised to the peak 2026 level, meaning the government should not need to expand military lines mid-year. If geopolitical conditions prevent unexpected bills and the central bank's average key rate remains within the 12.5–13.5% corridor, primary fiscal pressure can be contained without a catastrophic surge in public debt.",
+    "Creditors, however, judge prospects based on recent history rather than optimistic assurances. In 2026 financial authorities similarly promised a strict deficit cap of 1.6% of GDP, only to revise plans dramatically after 4.5trn roubles in unexpected spending. Having exhausted sovereign reserves and failed to attract long-term household money, the treasury left commercial banks as the sole lender of last resort. In this environment, any attempt by officials to dictate lower yields meets coordinated resistance from investors.",
+    "The dynamic between the government and the market over the coming years is thus set. The target of a zero structural deficit by 2029 means the treasury will remain dependent on the debt market for at least three more years. Financial institutions understand this and will continue to press their advantage at government bond auctions. They know the state has no alternative sources of funds and will inevitably return to borrow. The treasury will have to fund its shortfalls on the market's terms—at whatever rates creditors demand."
+   ],
+   "model": "gemini-3.6-flash",
+   "visuals": {
+    "blocks": [
+     {
+      "title": "Budget deficit doubles within the year",
+      "unit": "% of GDP",
+      "points": [
+       [
+        "Full-year plan",
+        1.6
+       ],
+       [
+        "H1 estimate",
+        3.2
+       ],
+       [
+        "Full-year result",
+        2.7
+       ]
+      ],
+      "highlight": 1,
+      "kind": "bar",
+      "type": "chart",
+      "para": 4,
+      "source": "Russian Finance Ministry"
+     },
+     {
+      "title": "Savings scheme falls short of targets",
+      "a": {
+       "label": "",
+       "value": "₽2.3trn",
+       "caption": "presidential mandate"
+      },
+      "b": {
+       "label": "",
+       "value": "₽1.28trn",
+       "caption": "raised by December 1st"
+      },
+      "type": "vs",
+      "para": 7,
+      "source": "NAPF"
+     },
+     {
+      "title": "Who dictates terms in the debt market",
+      "wins": [
+       {
+        "name": "Commercial banks",
+        "why": "twist the regulator's arm on lending terms and demand a premium"
+       }
+      ],
+      "pays": [
+       {
+        "name": "Government",
+        "why": "overpays for borrowed money and depends on the market"
+       }
+      ],
+      "type": "players",
+      "para": 11,
+      "source": ""
+     }
+    ],
+    "place": null
+   },
+   "vis_key": "[[{\"highlight\": 1, \"kind\": \"bar\", \"para\": 4, \"points\": [[\"План на год\", 1.6], [\"Оценка полугодия\", 3.2], [\"Итог года\", 2.7]], \"source\": \"Минфин России\", \"title\": \"Удвоение дефицита бюджета в течение года\", \"type\": \"chart\", \"unit\": \"% ВВП\"}, {\"a\": {\"caption\": \"требование президента\", \"label\": \"\", \"value\": \"2,3 трлн ₽\"}, \"b\": {\"caption\": \"привлечено к 1 декабря\", \"label\": \"\", \"value\": \"1,28 трлн ₽\"}, \"para\": 7, \"source\": \"НАПФ\", \"title\": \"Недобор средств в программе сбережений\", \"type\": \"vs\"}, {\"para\": 11, \"pays\": [{\"name\": \"Правительство\", \"why\": \"переплачивает за заемные деньги и зависит от рынка\"}], \"source\": \"\", \"title\": \"Кто диктует условия на долговом рынке\", \"type\": \"players\", \"wins\": [{\"name\": \"Коммерческие банки\", \"why\": \"выкручивают регулятору условия кредитования и требуют надбавку\"}]}], null]"
+  }
+ },
+ {
   "kind": "note",
   "time_iso": "2027-01-01T10:39:33.547419+03:00",
   "rubric": "sanctions",
@@ -34808,8 +35013,8 @@
    "places": [
     {
      "name": "НАССАУ",
-     "lat": 25.0582,
-     "lon": -77.3343,
+     "lat": 25.048,
+     "lon": -77.3554,
      "scale": "country"
     },
     {
