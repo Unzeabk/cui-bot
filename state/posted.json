@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-12-25T10:42:58.007673+03:00",
-  "time": "25.12 10:42",
-  "rubric": "regions",
-  "form": "вопрос",
-  "layout": "от развязки",
-  "optics": [
-   "жертвенная бухгалтерия",
-   "слепое пятно"
-  ],
-  "topic_key": "kommunalnaya-avariya-dudinka-2026",
-  "headline": "Кто оплатит ремонт размороженных домов в Дудинке",
-  "fly": "Спасение замерзающих",
-  "subhead": "Губернатор Красноярского края приехал к замерзающим жителям после критики из Кремля, но пообещал бюджетные деньги только на внешние сети.",
-  "final": "",
-  "actor": "kotyukov",
-  "main_title": "Губернатор Красноярского края заявил жителям Дудинки, что трубы (которые прорвало в мороз) — это их собственность. Он приехал в город после заявления Путина",
-  "sources": [
-   "https://meduza.io/news/2026/12/25/gubernator-krasnoyarskogo-kraya-zayavil-zhitelyam-dudinki-chto-truby-kotorye-prorvalo-v-moroz-eto-ih-sobstvennost",
-   "https://www.rbc.ru/rbcfreenews/6b2d257012f4e2798969e288",
-   "https://www.bfm.ru/news/628042",
-   "https://novayagazeta.eu/articles/2026/12/25/truby-v-podezde-vasha-sobstvennost-krasnoiarskii-gubernator-otvetil-na-zhaloby-zhitelei-zamerzaiushchei-dudinki-posle-avarii-news"
-  ],
-  "message_id": 550,
-  "slot": "2026-12-25 37 7 * * *"
- },
- {
   "time_iso": "2026-12-25T11:32:42.009591+03:00",
   "time": "25.12 11:32",
   "rubric": "analysis",
@@ -1710,5 +1684,28 @@
   ],
   "message_id": 622,
   "slot": "2027-01-01 37 7 * * *"
+ },
+ {
+  "time_iso": "2027-01-01T11:36:09.289923+03:00",
+  "time": "01.01 11:36",
+  "rubric": "analysis",
+  "form": "разбор",
+  "optics": [
+   "Лестница власти",
+   "Жертвенная бухгалтерия"
+  ],
+  "topic_key": "budget",
+  "headline": "Минфин потерял право диктовать условия кредиторам",
+  "fly": "Долг платежом красен",
+  "final": "",
+  "main_title": "Объем средств в ПДС не достиг поставленной президентом цели",
+  "sources": [
+   "https://www.finmarket.ru/main/article/6780765",
+   "https://t.me/russianmacro/23958",
+   "https://t.me/minfin/9727",
+   "https://www.finmarket.ru/main/article/6780762"
+  ],
+  "message_id": 623,
+  "slot": "2027-01-01 22 8 * * *"
  }
 ]
