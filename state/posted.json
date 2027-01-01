@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-25T19:39:22.446152+03:00",
-  "time": "25.12 19:39",
-  "rubric": "abroad",
-  "form": "сухой тренд",
-  "layout": "от цифры",
-  "optics": [
-   "обменник",
-   "слепое пятно"
-  ],
-  "topic_key": "spotify-otmenyaet-podpiski-rossiyan",
-  "headline": "Spotify окончательно обрезал россиянам обходные премиум-подписки",
-  "fly": "Конец связи",
-  "subhead": "Стриминг переводит пользователей на бесплатный тариф с рекламой",
-  "final": "",
-  "actor": "spotify",
-  "main_title": "Spotify начал отменять премиум-подписки россиян",
-  "sources": [
-   "https://meduza.io/news/2026/12/25/spotify-nachal-otmenyat-premium-podpiski-rossiyan"
-  ],
-  "message_id": 555,
-  "slot": "2026-12-25 37 16 * * *"
- },
- {
   "time_iso": "2026-12-25T20:57:24.534375+03:00",
   "time": "25.12 20:57",
   "rubric": "position",
@@ -1712,5 +1689,24 @@
   ],
   "message_id": 627,
   "slot": "2027-01-01 37 16 * * *"
+ },
+ {
+  "time_iso": "2027-01-01T20:58:10.595904+03:00",
+  "time": "01.01 20:58",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "finance",
+  "headline": "Тридцать миллионов защиты эскроу гарантируют новый виток цен",
+  "fly": "Цена вопроса",
+  "final": "",
+  "main_title": "Страховые выплаты по счетам эскроу вырастут до 30 млн рублей с 2027 года",
+  "sources": [
+   "https://t.me/russianmacro/23969",
+   "https://www.vedomosti.ru/finance/news/2026/12/30/1425086-strahovie-viplati",
+   "https://tass.ru/nedvizhimost/28471193"
+  ],
+  "message_id": 628,
+  "slot": "2027-01-01 52 17 * * *"
  }
 ]
