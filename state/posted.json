@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-25T22:11:28.377496+03:00",
-  "time": "25.12 22:11",
-  "rubric": "europe",
-  "form": "странная мелочь",
-  "layout": "от предмета",
-  "optics": [
-   "разумные по одному",
-   "сдвиг горизонта"
-  ],
-  "topic_key": "finskie-vvs-sbili-rossiyskuyu-raketu-x101",
-  "headline": "Диспетчеры из Петербурга предупредили Финляндию о российской ракете",
-  "fly": "Звонок из Центра",
-  "subhead": "Хельсинки перехватил ракету у армейского склада, не дав техническому сбою превратиться в прямой конфликт.",
-  "final": "",
-  "actor": "stubb",
-  "main_title": "Финляндия заявила, что сбила российскую крылатую ракету, запущенную с самолета",
-  "sources": [
-   "https://www.bbc.com/russian/articles/cqn77rr4l8m1o?at_medium=RSS&at_campaign=rss",
-   "https://ru.themoscowtimes.com/2026/12/25/finskie-voennye-zayavili-chto-rossiya-predupredila-ih-o-prilete-rakety-i-pri-a815030",
-   "https://t.me/agentstvonews/18923"
-  ],
-  "message_id": 557,
-  "slot": "2026-12-25 7 19 * * *"
- },
- {
   "time_iso": "2026-12-26T00:42:41.290682+03:00",
   "time": "26.12 00:42",
   "rubric": "labour",
@@ -1714,5 +1689,29 @@
   ],
   "message_id": 629,
   "slot": "2027-01-01 7 19 * * *"
+ },
+ {
+  "time_iso": "2027-01-02T00:40:35.028877+03:00",
+  "time": "02.01 00:40",
+  "rubric": "china",
+  "form": "сухой тренд",
+  "layout": "от развязки",
+  "optics": [
+   "обменник",
+   "предел физики"
+  ],
+  "topic_key": "south-korea-exports-chip-boom-ai",
+  "headline": "Экспорт Южной Кореи растет девятнадцатый месяц подряд",
+  "fly": "Кремниевая выплата",
+  "subhead": "Бум искусственного интеллекта перемалывает цепочки поставок быстрее, чем сырьевые рынки успевают реагировать на дефицит",
+  "final": "",
+  "actor": "south korea",
+  "main_title": "South Korea Exports Rise for 19th Month as Chip Boom Endures",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2027-01-01/south-korea-exports-rise-for-19th-month-on-historic-chip-boom",
+   "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  ],
+  "message_id": 630,
+  "slot": "2027-01-02 37 21 * * *"
  }
 ]
