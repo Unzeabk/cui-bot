@@ -1,30 +1,5 @@
 [
  {
-  "time_iso": "2026-12-25T17:10:33.660574+03:00",
-  "time": "25.12 17:10",
-  "rubric": "russia",
-  "form": "невозможный факт",
-  "layout": "от развязки",
-  "optics": [
-   "предел физики",
-   "слепое пятно"
-  ],
-  "topic_key": "prizyv-2027-uvelichenie-shtatov",
-  "headline": "Кремль закрывает армейские штаты вторым по масштабу призывом",
-  "fly": "Круглый год под ружьём",
-  "subhead": "Военкоматы получили право непрерывно рассылать повестки и проводить медосмотры весь календарный год.",
-  "final": "",
-  "actor": "kremlin",
-  "main_title": "Putin Orders Conscription of 286,000 New Recruits in 2027",
-  "sources": [
-   "https://www.themoscowtimes.com/2026/12/25/putin-orders-conscription-of-286-000-new-recruits-in-2027-a812618",
-   "https://www.dw.com/ru/путин-издал-указ-о-воинском-призыве-286-000-человек-в-2027-году/a-80295721?maca=rus-rss-ru-all-1126-rdf",
-   "https://t.me/agentstvonews/18921"
-  ],
-  "message_id": 554,
-  "slot": "2026-12-25 7 14 * * *"
- },
- {
   "time_iso": "2026-12-25T19:39:22.446152+03:00",
   "time": "25.12 19:39",
   "rubric": "abroad",
@@ -1712,5 +1687,30 @@
   ],
   "message_id": 626,
   "slot": "2027-01-01 7 14 * * *"
+ },
+ {
+  "time_iso": "2027-01-01T19:40:51.053701+03:00",
+  "time": "01.01 19:40",
+  "rubric": "property",
+  "form": "абсурд как явление",
+  "layout": "от развязки",
+  "optics": [
+   "лестница власти",
+   "сдвиг горизонта"
+  ],
+  "topic_key": "putin-razreshil-sdelki-rosseti-prosperity",
+  "headline": "Кремль открыл торговлю стратегическими сетями ради старого долга",
+  "fly": "Свои люди сочлись",
+  "subhead": "Под исключение из президентского запрета попали пакеты акций сразу двух сетевых операторов",
+  "final": "",
+  "actor": "rosseti",
+  "main_title": "Путин разрешил сделки с пакетами акций двух «дочек» «Россетей»",
+  "sources": [
+   "https://www.kommersant.ru/doc/9227835",
+   "https://www.interfax.ru/business/1140068",
+   "https://ria.ru/20270101/putin-2142849633.html"
+  ],
+  "message_id": 627,
+  "slot": "2027-01-01 37 16 * * *"
  }
 ]
