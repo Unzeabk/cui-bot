@@ -1,27 +1,5 @@
 [
  {
-  "time_iso": "2026-12-26T12:58:53.836843+03:00",
-  "time": "26.12 12:58",
-  "rubric": "week",
-  "form": "неделя",
-  "optics": [],
-  "topic_key": "nedelya-2026-52",
-  "headline": "Неделя: ВТБ, Минцифры, Сеул, Мурманск, Ozon, Сбербанк",
-  "fly": "",
-  "final": "",
-  "main_title": "Хорошие новости для тех, кто планирует в новом году больше откладывать и копить: Сбер повысил ставки по накопительному счёту до 15%…",
-  "sources": [
-   "https://meduza.io/news/2026/12/26/mintsifry-hochet-obyazat-shkoly-i-bolnitsy-ispolzovat-suverennyy-ii-yandeks-vystupil-protiv",
-   "https://t.me/banksta/108464",
-   "https://t.me/banksta/108463",
-   "https://www.interfax.ru/russia/1139082",
-   "https://www.ng.ru/news/853685.html",
-   "https://t.me/thebell_io/40381"
-  ],
-  "message_id": 564,
-  "slot": "2026-12-26 52 9 * * 6"
- },
- {
   "time_iso": "2026-12-26T13:57:09.516028+03:00",
   "time": "26.12 13:57",
   "rubric": "position",
@@ -1740,5 +1718,25 @@
   ],
   "message_id": 637,
   "slot": "2027-01-02 52 9 * * 6"
+ },
+ {
+  "time_iso": "2027-01-02T13:55:34.404117+03:00",
+  "time": "02.01 13:55",
+  "rubric": "position",
+  "form": "позиция",
+  "optics": [],
+  "topic_key": "world",
+  "headline": "Белый дом разрушил судоходство ради его спасения",
+  "fly": "Благими намерениями",
+  "final": "",
+  "main_title": "США и Израиль проводят операцию \"Истинный союз\" против Ирана",
+  "sources": [
+   "https://t.me/markettwits/398880",
+   "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat",
+   "https://www.dw.com/ru/сша-и-израиль-проводят-операцию-истинный-союз-против-ирана/live-80334825?maca=rus-rss-ru-all-1126-rdf",
+   "https://novayagazeta.eu/articles/2027/01/02/ssha-priostanovili-soprovozhdenie-sudov-v-ormuzskom-prolive-news"
+  ],
+  "message_id": 638,
+  "slot": "2027-01-02 52 10 * * *"
  }
 ]
