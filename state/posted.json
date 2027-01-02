@@ -1,29 +1,5 @@
 [
  {
-  "time_iso": "2026-12-26T12:42:09.801579+03:00",
-  "time": "26.12 12:42",
-  "rubric": "china",
-  "form": "абсурд как явление",
-  "layout": "от цифры",
-  "optics": [
-   "пузырь веры",
-   "предел физики"
-  ],
-  "topic_key": "kitayskie-laboratornye-almazy-tseny",
-  "headline": "Китайский наплыв синтетических алмазов обвалил цены на мировом рынке",
-  "fly": "Бриллиантовый дым",
-  "subhead": "Синтетические камни продаются с дисконтом до 95%. АЛРОСА тем временем отчитывается о находке редкого голубого кристалла в Якутии.",
-  "final": "",
-  "actor": "beijing",
-  "main_title": "Reuters рассказал о двойном ударе Китая по мировому рынку алмазов",
-  "sources": [
-   "https://www.rbc.ru/rbcfreenews/6aedbb92127f0434d87ff98f",
-   "https://t.me/markettwits/398472"
-  ],
-  "message_id": 563,
-  "slot": "2026-12-26 37 9 * * *"
- },
- {
   "time_iso": "2026-12-26T12:58:53.836843+03:00",
   "time": "26.12 12:58",
   "rubric": "week",
@@ -1742,5 +1718,27 @@
   ],
   "message_id": 636,
   "slot": "2027-01-02 37 9 * * *"
+ },
+ {
+  "time_iso": "2027-01-02T13:01:23.398456+03:00",
+  "time": "02.01 13:01",
+  "rubric": "week",
+  "form": "неделя",
+  "optics": [],
+  "topic_key": "nedelya-2027-01",
+  "headline": "Неделя: Катар, Узбекистан, Китай, США, Сахалин, Евросоюз",
+  "fly": "",
+  "final": "",
+  "main_title": "США и Израиль нанесли новый массированный удар по Ирану и атаковали бункер аятоллы Хаменеи",
+  "sources": [
+   "https://www.economist.com/europe/2026/12/30/the-eu-is-taking-aim-at-outside-car-manufacturers",
+   "http://government.ru/news/60936/",
+   "https://www.interfax.ru/business/1140162",
+   "https://www.scmp.com/business/china-evs/article/3380064/chinas-car-industry-braces-perilous-2027-no-demand-spark-sight",
+   "https://eurasianet.org/american-firm-announces-dawn-of-small-modular-atomic-age-in-uzbekistan",
+   "https://ru.themoscowtimes.com/2027/01/02/ssha-i-izrail-nanesli-novyy-massirovannyy-udar-po-iranu-i-atakovali-bunker-a815309"
+  ],
+  "message_id": 637,
+  "slot": "2027-01-02 52 9 * * 6"
  }
 ]
