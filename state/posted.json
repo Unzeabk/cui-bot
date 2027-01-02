@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-12-26T17:11:11.954456+03:00",
-  "time": "26.12 17:11",
-  "rubric": "postsoviet",
-  "form": "вопрос",
-  "layout": "от развязки",
-  "optics": [
-   "сдвиг горизонта",
-   "лестница власти"
-  ],
-  "topic_key": "uzbekistan-nefteprovod-omsk-buhara",
-  "headline": "Зачем Ташкенту строить нефтепровод из Омска в Бухару?",
-  "fly": "Труба на полвека",
-  "subhead": "Узбекистан удвоит переработку за $2 млрд, закрепив импорт российской нефти на 50 лет.",
-  "final": "",
-  "actor": "gazprom",
-  "main_title": "Узбекистан планирует построить нефтепровод из российского Омска в Бухару",
-  "sources": [
-   "https://24.kg/article/uzbekistan-planiruet-postroit-nefteprovod-iz-rossijskogo-omska-v-buharu",
-   "https://ura.news/news/1053156583",
-   "https://www.interfax.ru/business/1139102",
-   "https://news.am/ru/news/1083768"
-  ],
-  "message_id": 566,
-  "slot": "2026-12-26 7 14 * * *"
- },
- {
   "time_iso": "2026-12-26T19:41:36.204167+03:00",
   "time": "26.12 19:41",
   "rubric": "economy",
@@ -1743,5 +1717,28 @@
   ],
   "message_id": 639,
   "slot": "2027-01-02 7 14 * * *"
+ },
+ {
+  "time_iso": "2027-01-02T19:44:56.313156+03:00",
+  "time": "02.01 19:44",
+  "rubric": "postsoviet",
+  "form": "неожиданная география",
+  "layout": "от предмета",
+  "optics": [
+   "слепое пятно",
+   "предел физики"
+  ],
+  "topic_key": "burkina-faso-data-repatriation",
+  "headline": "Буркина-Фасо вернула больше половины государственных данных из-за границы",
+  "fly": "В родные пенаты",
+  "subhead": "Запуск двух национальных дата-центров позволил властям забрать информацию у зарубежных облачных провайдеров.",
+  "final": "",
+  "actor": "ouagadougou",
+  "main_title": "Burkina Faso repatriates over half of government data hosted abroad",
+  "sources": [
+   "https://www.intellinews.com/burkina-faso-repatriates-over-half-of-government-data-hosted-abroad/"
+  ],
+  "message_id": 640,
+  "slot": "2027-01-02 37 16 * * *"
  }
 ]
