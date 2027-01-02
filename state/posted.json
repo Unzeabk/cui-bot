@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-26T02:41:46.744522+03:00",
-  "time": "26.12 02:41",
-  "rubric": "regulation",
-  "form": "вопрос",
-  "layout": "от предмета",
-  "optics": [
-   "обратный эффект",
-   "лестница власти"
-  ],
-  "topic_key": "antifrod-shest-chasov-zaderzhka",
-  "headline": "Банкам разрешат игнорировать распоряжения клиентов о переводах",
-  "fly": "Шесть часов на раздумья",
-  "subhead": "С марта 2027 года принудительная задержка сомнительных операций продлится шесть часов, а финансовая ответственность за обман ляжет на систему.",
-  "final": "",
-  "actor": "gosduma",
-  "main_title": "Банки смогут на шесть часов задерживать мошеннические переводы",
-  "sources": [
-   "https://www.vedomosti.ru/finance/news/2026/12/24/1423567-shest-chasov"
-  ],
-  "message_id": 559,
-  "slot": "2026-12-26 37 23 * * *"
- },
- {
   "time_iso": "2026-12-26T05:11:30.711168+03:00",
   "time": "26.12 05:11",
   "rubric": "world",
@@ -1712,5 +1689,29 @@
   ],
   "message_id": 631,
   "slot": "2027-01-02 37 23 * * *"
+ },
+ {
+  "time_iso": "2027-01-02T05:12:17.343630+03:00",
+  "time": "02.01 05:12",
+  "rubric": "newmarkets",
+  "form": "невозможный факт",
+  "layout": "от цифры",
+  "optics": [
+   "обратный эффект",
+   "предел физики"
+  ],
+  "topic_key": "rbi-forex-swaps-india-debt",
+  "headline": "Индия набрала рекордных долгов благодаря дешевым валютным свопам",
+  "fly": "В долг под льготу",
+  "subhead": "Из 166,9 млрд долларов, привлеченных для спасения рупии, льготные банковские гарантии прикрыли лишь пятую часть.",
+  "final": "",
+  "actor": "rbi",
+  "main_title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+   "https://economictimes.indiatimes.com/news/company/corporate-trends/rbis-cheaper-forex-swaps-help-india-inc-raise-33-9-billion-overseas/articleshow/137224862.cms"
+  ],
+  "message_id": 632,
+  "slot": "2027-01-02 7 2 * * *"
  }
 ]
