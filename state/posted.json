@@ -1,28 +1,5 @@
 [
  {
-  "time_iso": "2026-12-26T08:41:39.955361+03:00",
-  "time": "26.12 08:41",
-  "rubric": "budget",
-  "form": "абсурд как явление",
-  "layout": "от предмета",
-  "optics": [
-   "жертвенная бухгалтерия",
-   "лестница власти"
-  ],
-  "topic_key": "sekvestr-sotskontraktov-2027",
-  "headline": "Соцконтракт на открытие бизнеса стал привилегией ветеранов",
-  "fly": "Бедность не порок",
-  "subhead": "Остальным малоимущим предложено искать деньги у регионов, чей трансферт из Москвы упал до 15-летнего минимума.",
-  "final": "",
-  "actor": "minfin",
-  "main_title": "В России втрое урежут средства на борьбу с бедностью ради поддержки «ветеранов СВО» и членов их семей",
-  "sources": [
-   "https://ru.themoscowtimes.com/2026/12/25/v-rossii-vtroe-urezhut-sredstva-na-borbu-s-bednostyu-radi-podderzhki-veteranov-a815033"
-  ],
-  "message_id": 561,
-  "slot": "2026-12-26 37 5 * * *"
- },
- {
   "time_iso": "2026-12-26T10:44:04.347152+03:00",
   "time": "26.12 10:44",
   "rubric": "usa",
@@ -1713,5 +1690,29 @@
   ],
   "message_id": 633,
   "slot": "2027-01-02 37 5 * * *"
+ },
+ {
+  "time_iso": "2027-01-02T10:40:55.091674+03:00",
+  "time": "02.01 10:40",
+  "rubric": "postsoviet",
+  "form": "вопрос",
+  "layout": "от развязки",
+  "optics": [
+   "спектакль",
+   "лестница власти"
+  ],
+  "topic_key": "kazahstan-moratorij-proverki-biznesa",
+  "headline": "Кому в Казахстане поможет трехлетний мораторий на проверки?",
+  "fly": "Ревизор не придет",
+  "subhead": "Власти пообещали бизнесу паузу от ревизий, но начнется она только в 2027 году и обойдет ключевые сферы.",
+  "final": "",
+  "actor": "tokayev",
+  "main_title": "В Казахстане указом президента введен мораторий на проверки малого бизнеса",
+  "sources": [
+   "https://24.kg/article/v-kazahstane-ukazom-prezidenta-vveden-moratorij-na-proverki-malogo-biznesa",
+   "https://tengrinews.kz/news/trehletniy-moratoriy-vveli-v-kazahstane-tokaev-podpisal-ukaz-616524/"
+  ],
+  "message_id": 634,
+  "slot": "2027-01-02 37 7 * * *"
  }
 ]
