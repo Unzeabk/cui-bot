@@ -1,5 +1,88 @@
 [
  {
+  "kind": "week",
+  "time_iso": "2027-01-02T13:01:22.646366+03:00",
+  "rubric": "",
+  "fly": "",
+  "headline": "Неделя: 27 декабря — 2 января",
+  "subhead": "",
+  "paragraphs": [
+   "**Катар.** Приостановил движение танкеров и газовозов из портов Рас-Лаффан и Месаид после предупреждения КСИР о запрете на судоходство с [16:30](https://www.interfax.ru/business/1140162) по Москве.",
+   "**Узбекистан.** Подписал соглашение о техническом сотрудничестве с американской Holtec International для подготовки к строительству малой АЭС мощностью [680](https://eurasianet.org/american-firm-announces-dawn-of-small-modular-atomic-age-in-uzbekistan) МВт.",
+   "**Китай.** Ожидает стагнации авторынка после падения продаж более чем на [20%](https://www.scmp.com/business/china-evs/article/3380064/chinas-car-industry-braces-perilous-2027-no-demand-spark-sight) по итогам прошлого года.",
+   "**США.** Возобновили удары по Ирану, а Трамп оценил вероятность гибели верховного лидера страны и главы КСИР в атакованном бункере в [50](https://ru.themoscowtimes.com/2027/01/02/ssha-i-izrail-nanesli-novyy-massirovannyy-udar-po-iranu-i-atakovali-bunker-a815309) процентов.",
+   "**Сахалин.** Отметил [80](http://government.ru/news/60936/) лет со дня основания региона на фоне модернизации морского порта Корсаков.",
+   "**Евросоюз.** Готовит протекционистские меры против внешних [автопроизводителей](https://www.economist.com/europe/2026/12/30/the-eu-is-taking-aim-at-outside-car-manufacturers) для защиты внутреннего рынка."
+  ],
+  "final": "",
+  "topic_key": "nedelya-2027-01",
+  "message_id": 637,
+  "cover": "cover-week-20270102-1301.jpg",
+  "telegraph": "",
+  "place": null,
+  "places": [
+   {
+    "name": "Рас-Лаффан",
+    "lat": 25.92,
+    "lon": 51.54
+   },
+   {
+    "name": "Ташкент",
+    "lat": 41.31,
+    "lon": 69.24
+   },
+   {
+    "name": "Шанхай",
+    "lat": 31.23,
+    "lon": 121.47
+   },
+   {
+    "name": "Вашингтон",
+    "lat": 38.9,
+    "lon": -77.03
+   },
+   {
+    "name": "Корсаков",
+    "lat": 46.63,
+    "lon": 142.77
+   },
+   {
+    "name": "Брюссель",
+    "lat": 50.85,
+    "lon": 4.35
+   }
+  ],
+  "seo_title": "Главные новости экономики и политики: Катар, США и Китай",
+  "seo_description": "Катар остановил танкеры, США возобновили удары по Ирану, а Узбекистан подписал соглашение с Holtec International по АЭС. Итоги недели.",
+  "entities": [
+   {
+    "name": "Катар",
+    "type": "place"
+   },
+   {
+    "name": "США",
+    "type": "place"
+   },
+   {
+    "name": "Китай",
+    "type": "place"
+   },
+   {
+    "name": "Узбекистан",
+    "type": "place"
+   },
+   {
+    "name": "Holtec International",
+    "type": "org"
+   }
+  ],
+  "visuals": {
+   "blocks": [],
+   "v": 11,
+   "r": 6
+  }
+ },
+ {
   "kind": "note",
   "time_iso": "2027-01-02T12:46:29.910986+03:00",
   "rubric": "world",
@@ -35872,13 +35955,13 @@
    "blocks": [],
    "places": [
     {
-     "name": "НАССАУ",
-     "lat": 25.0343,
-     "lon": -77.3963,
+     "name": "GRAND CAYMAN",
+     "lat": 19.2869,
+     "lon": -81.3674,
      "scale": "country"
     },
     {
-     "name": "БЕЛГРАД",
+     "name": "BELGRADE",
      "lat": 44.7866,
      "lon": 20.4489,
      "scale": "country"
@@ -35896,13 +35979,13 @@
      "scale": "country"
     },
     {
-     "name": "ТАШКЕНТ",
+     "name": "TASHKENT",
      "lat": 41.2995,
      "lon": 69.2401,
      "scale": "country"
     },
     {
-     "name": "АНКАРА",
+     "name": "ANKARA",
      "lat": 39.9334,
      "lon": 32.8597,
      "scale": "country"
