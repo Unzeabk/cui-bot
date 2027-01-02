@@ -15,7 +15,7 @@
 <url><loc>https://cuibono.press/r/labour</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://cuibono.press/r/postsoviet</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/r/china</loc><lastmod>2027-01-02</lastmod></url>
-<url><loc>https://cuibono.press/r/newmarkets</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://cuibono.press/r/newmarkets</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/r/europe</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/r/usa</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/r/world</loc><lastmod>2026-12-31</lastmod></url>
@@ -28,6 +28,7 @@
 <url><loc>https://cuibono.press/a/2027-01</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-12</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-11</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://cuibono.press/t/indiya</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/t/federalnaya-nalogovaya-sluzhba</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/t/pravitelstvo-rossii</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/t/inflyatsiya</loc><lastmod>2027-01-02</lastmod></url>
@@ -77,7 +78,6 @@
 <url><loc>https://cuibono.press/t/benzin</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://cuibono.press/t/pravitelstvo</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://cuibono.press/t/urals</loc><lastmod>2026-12-29</lastmod></url>
-<url><loc>https://cuibono.press/t/indiya</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://cuibono.press/t/ormuzskiy-proliv</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://cuibono.press/t/ndfl</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://cuibono.press/t/vtb</loc><lastmod>2026-12-29</lastmod></url>
@@ -173,6 +173,7 @@
 <url><loc>https://cuibono.press/t/minfin-ssha</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/npz</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/nizhegorodskaya-oblast</loc><lastmod>2026-11-02</lastmod></url>
+<url><loc>https://cuibono.press/p/2027-01-02-rbi-forex-swaps-india-debt</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/p/2027-01-02-gosudarstvennyj-monitoring-cen-na-edy-nalogovaya</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/p/2027-01-02-south-korea-exports-chip-boom-ai</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/p/2027-01-01-uk-tobacco-ban-2027</loc><lastmod>2027-01-01</lastmod></url>
@@ -674,7 +675,7 @@
 <url><loc>https://cuibono.press/p/2026-11-01-nedelya-2026-44</loc><lastmod>2026-11-01</lastmod></url>
 <url><loc>https://cuibono.press/p/2026-11-01-bankrotstvo-alta-banka-v-serbii</loc><lastmod>2026-11-01</lastmod></url>
 <url><loc>https://cuibono.press/about</loc></url>
-<url><loc>https://cuibono.press/data/klyuchevaya-stavka</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://cuibono.press/data/klyuchevaya-stavka</loc></url>
 <url><loc>https://cuibono.press/data/kurs-dollara</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/data/kurs-evro</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/data/kurs-yuanya</loc><lastmod>2026-12-31</lastmod></url>
