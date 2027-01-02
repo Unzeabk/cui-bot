@@ -1716,5 +1716,31 @@
   ],
   "message_id": 635,
   "slot": "2027-01-02 22 8 * * *"
+ },
+ {
+  "time_iso": "2027-01-02T12:46:30.750437+03:00",
+  "time": "02.01 12:46",
+  "rubric": "world",
+  "form": "неожиданная география",
+  "layout": "от предмета",
+  "optics": [
+   "предел физики",
+   "теневой двойник"
+  ],
+  "topic_key": "ras-laffan-ormuz-hyperliquid-2027",
+  "headline": "Катар приостановил работу портов Рас-Лаффан и Месаид",
+  "fly": "Проливные дожди",
+  "subhead": "США прекратили сопровождение логистики в Ормузском проливе, а Иран запретил танкерам заходить в терминалы Залива.",
+  "final": "",
+  "actor": "ksir",
+  "main_title": "Корпус стражей исламской революции Ирана (КСИР) запретил нефтяным танкерам заходить в нефтетерминалы в Персидском и Оманском заливах,…",
+  "sources": [
+   "https://t.me/banksta/108868",
+   "https://meduza.io/feature/2027/01/02/novyy-vitok-voyny-na-blizhnem-vostoke-fotografii-iz-irana-izrailya-iraka",
+   "https://tass.ru/mezhdunarodnaya-panorama/28472447",
+   "https://www.bloomberg.com/news/articles/2027-01-02/oil-perpetual-futures-soar-on-crypto-platform-after-iran-strikes"
+  ],
+  "message_id": 636,
+  "slot": "2027-01-02 37 9 * * *"
  }
 ]
