@@ -1,31 +1,5 @@
 [
  {
-  "time_iso": "2026-12-26T05:11:30.711168+03:00",
-  "time": "26.12 05:11",
-  "rubric": "world",
-  "form": "неожиданная география",
-  "layout": "от развязки",
-  "optics": [
-   "метрика-оборотень",
-   "обменник"
-  ],
-  "topic_key": "ataki-na-tankery-v-omane",
-  "headline": "Удары у берегов Омана вернули нефти военную премию",
-  "fly": "У синего моря",
-  "subhead": "Иранский конфликт сместился на внешние рейды, но рост цен гасят американские запасы сырья.",
-  "final": "",
-  "actor": "ukmto",
-  "main_title": "Two Tankers Attacked Off Oman, UKMTO Says",
-  "sources": [
-   "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
-   "https://www.kommersant.ru/doc/9224827",
-   "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
-   "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1"
-  ],
-  "message_id": 560,
-  "slot": "2026-12-26 7 2 * * *"
- },
- {
   "time_iso": "2026-12-26T08:41:39.955361+03:00",
   "time": "26.12 08:41",
   "rubric": "budget",
@@ -1713,5 +1687,31 @@
   ],
   "message_id": 632,
   "slot": "2027-01-02 7 2 * * *"
+ },
+ {
+  "time_iso": "2027-01-02T08:39:34.332710+03:00",
+  "time": "02.01 08:39",
+  "rubric": "world",
+  "form": "странная мелочь",
+  "layout": "от предмета",
+  "optics": [
+   "предел физики",
+   "лестница власти"
+  ],
+  "topic_key": "ssha-izrail-udary-iran-2027",
+  "headline": "Как ночные удары по Ирану сошлись с пусками ракет",
+  "fly": "Закон сохранения войны",
+  "subhead": "Дипломатия сменилась применением девятитонных бомб, а ответные рои дронов поднялись над всем регионом",
+  "final": "",
+  "actor": "centcom",
+  "main_title": "US and Israel Reignite Iran Conflict",
+  "sources": [
+   "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video",
+   "https://www.bbc.com/russian/articles/cqzeelry8gn6o?at_medium=RSS&at_campaign=rss",
+   "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+   "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main"
+  ],
+  "message_id": 633,
+  "slot": "2027-01-02 37 5 * * *"
  }
 ]
