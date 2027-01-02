@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://cuibono.press/</loc><lastmod>2027-01-02</lastmod></url>
-<url><loc>https://cuibono.press/r/analysis</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://cuibono.press/r/analysis</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/r/position</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/r/week</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://cuibono.press/r/russia</loc><lastmod>2026-12-27</lastmod></url>
@@ -28,11 +28,15 @@
 <url><loc>https://cuibono.press/a/2027-01</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-12</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/a/2026-11</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://cuibono.press/t/donald-tramp</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://cuibono.press/t/pentagon</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://cuibono.press/t/iran</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://cuibono.press/t/ormuzskiy-proliv</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://cuibono.press/t/kongress-ssha</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/t/kazakhstan</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/t/kasym-zhomart-tokaev</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/t/ssha</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/t/izrail</loc><lastmod>2027-01-02</lastmod></url>
-<url><loc>https://cuibono.press/t/iran</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/t/indiya</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/t/federalnaya-nalogovaya-sluzhba</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/t/pravitelstvo-rossii</loc><lastmod>2027-01-02</lastmod></url>
@@ -63,12 +67,10 @@
 <url><loc>https://cuibono.press/t/rossiya</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/t/tsentralnaya-aziya</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/t/turkmenistan</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://cuibono.press/t/donald-tramp</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/t/avtoprom</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/t/turtsiya</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/t/indoneziya</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/t/s-400</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://cuibono.press/t/pentagon</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/t/anthropic</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/t/spacex</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/t/sberbank</loc><lastmod>2026-12-30</lastmod></url>
@@ -81,7 +83,6 @@
 <url><loc>https://cuibono.press/t/benzin</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://cuibono.press/t/pravitelstvo</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://cuibono.press/t/urals</loc><lastmod>2026-12-29</lastmod></url>
-<url><loc>https://cuibono.press/t/ormuzskiy-proliv</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://cuibono.press/t/ndfl</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://cuibono.press/t/vtb</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://cuibono.press/t/wildberries</loc><lastmod>2026-12-29</lastmod></url>
@@ -113,7 +114,6 @@
 <url><loc>https://cuibono.press/t/mintsifry</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://cuibono.press/t/kreml</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://cuibono.press/t/nato</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://cuibono.press/t/kongress-ssha</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://cuibono.press/t/kriptovalyuta</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://cuibono.press/t/rosstat</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://cuibono.press/t/minekonomrazvitiya</loc><lastmod>2026-12-24</lastmod></url>
@@ -174,6 +174,7 @@
 <url><loc>https://cuibono.press/t/minfin-ssha</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/npz</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://cuibono.press/t/nizhegorodskaya-oblast</loc><lastmod>2026-11-02</lastmod></url>
+<url><loc>https://cuibono.press/p/2027-01-02-world</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/p/2027-01-02-kazahstan-moratorij-proverki-biznesa</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/p/2027-01-02-ssha-izrail-udary-iran-2027</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/p/2027-01-02-rbi-forex-swaps-india-debt</loc><lastmod>2027-01-02</lastmod></url>
@@ -685,6 +686,7 @@
 <url><loc>https://cuibono.press/data/indeks-mosbirzhi</loc></url>
 <url><loc>https://cuibono.press/data/zoloto</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/data</loc></url>
+<url><loc>https://cuibono.press/en/2027-01-02-world</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/en/2027-01-01-budget</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://cuibono.press/en/2026-12-31-budget</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/en/2026-12-29-finance</loc><lastmod>2026-12-29</lastmod></url>
@@ -724,7 +726,7 @@
 <url><loc>https://cuibono.press/en/2026-11-05-usa</loc><lastmod>2026-11-05</lastmod></url>
 <url><loc>https://cuibono.press/en/2026-11-03-usa</loc><lastmod>2026-11-03</lastmod></url>
 <url><loc>https://cuibono.press/en/2026-11-02-tech</loc><lastmod>2026-11-02</lastmod></url>
-<url><loc>https://cuibono.press/en/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://cuibono.press/en/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://cuibono.press/data/igra</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://cuibono.press/perepechatka</loc></url>
 <url><loc>https://cuibono.press/data/zhestkost-cb</loc><lastmod>2026-12-30</lastmod></url>
